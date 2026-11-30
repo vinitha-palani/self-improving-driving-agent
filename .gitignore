@@ -1,0 +1,26 @@
+.venv-metadrive/
+metadrive-src/
+__pycache__/
+
+.venv-vlm/
+.model-cache/
+
+# Generated data, reports, run logs, and local scratch files
+.DS_Store
+.env
+.env.*
+env.txt
+runs/
+datasets/
+deliverables/
+output/
+tmp/
+*.log
+benchmarks/*.json
+demos/*.json
+feasibility/*.json
+feasibility/images/
+vlm-tests/*.json
+vlm-tests/images/
+
+benchmarks/*.png
