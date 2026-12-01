@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "n": 4,
+    "success": 4,
+    "contacts": 0,
+    "timeouts": 0
+  },
+  "memory": {
+    "n": 4,
+    "success": 3,
+    "contacts": 1,
+    "timeouts": 0
+  },
+  "paired_completion_time_delta_s": -2.866666666666667,
+  "jointly_completed": 3,
+  "accepted": false,
+  "gained": [],
+  "lost": [
+    "g004_1"
+  ],
+  "status": "rejected",
+  "completed_episodes": 4,
+  "planned_episodes": 24,
+  "validation_run": false,
+  "test_run": false
+}

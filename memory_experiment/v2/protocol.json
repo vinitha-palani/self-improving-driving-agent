@@ -1,0 +1,22 @@
+{
+  "candidate_sha256": "574771ebb5885feee0c29b7ebdf2b7ed558c5d7d00f40a55c3141acdbba2727a",
+  "development_groups": [
+    0,
+    4,
+    13,
+    20,
+    42,
+    63,
+    66,
+    69,
+    78,
+    81,
+    90,
+    99
+  ],
+  "criterion": "No new contacts; more completions or equal completions with lower paired completion time.",
+  "early_reject_on_contact": true,
+  "validation_scenarios": 40,
+  "test_scenarios": 40,
+  "note": "Second candidate generated using explicitly framed development feedback; no validation/test feedback used."
+}

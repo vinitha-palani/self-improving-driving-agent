@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "candidate_sha256": "dba8afce70af35d3292bd81824739d46e399ee1a7d49bceeba2a5fb495a11715",
+  "development_groups": [
+    0,
+    4,
+    13,
+    20,
+    42,
+    63,
+    66,
+    69,
+    78,
+    81,
+    90,
+    99
+  ],
+  "candidates": 1,
+  "criterion": "No increase in contacts; more completions, or equal completions and lower paired completion time.",
+  "validation_selection": "Compare frozen baseline and development-verified lesson on all 40 validation scenarios; use same criterion.",
+  "test": "Freeze selection before running all 40 test scenarios. No revisions after test.",
+  "note": "One model-generated lesson from a manually selected and explicitly framed development failure. No weight updates."
+}

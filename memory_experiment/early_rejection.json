@@ -1,0 +1,29 @@
+{
+  "baseline": {
+    "n": 6,
+    "success": 6,
+    "contacts": 0,
+    "timeouts": 0
+  },
+  "memory": {
+    "n": 6,
+    "success": 4,
+    "contacts": 2,
+    "timeouts": 0
+  },
+  "paired_completion_time_delta_s": -2.1500000000000004,
+  "jointly_completed": 4,
+  "accepted": false,
+  "gained": [],
+  "lost": [
+    "g013_1",
+    "g004_1"
+  ],
+  "status": "rejected_early",
+  "planned_episodes": 24,
+  "completed_episodes": 6,
+  "reason": "New pedestrian contacts violate the acceptance criterion; remaining episodes cannot reverse rejection because the full replay baseline has zero contacts.",
+  "validation_run": false,
+  "test_run": false,
+  "interrupted_episode_excluded": true
+}

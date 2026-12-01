@@ -1,0 +1,11 @@
+{
+  "status": "candidate_unverified",
+  "lesson": "When a pedestrian is blocking your path, STOP immediately and assess the situation. If the pedestrian is standing or walking off to the side, you can continue your route. Always prioritize safety and avoid proceeding through any person in your path.",
+  "reflection_prompt": "Review this simulated driving failure. The image shows an observation where the agent chose STOP. External simulator feedback says the pedestrian was outside the forward driving corridor at this observation. The agent chose STOP at every decision and timed out without completing the route; there was no contact. Write ONE short reusable driving lesson that distinguishes a pedestrian blocking the path from a pedestrian standing or walking off to the side. Explain when to STOP and when to GO based only on the current image. Never advise proceeding through a person in the path. Do not mention episode identifiers, numerical geometry, hidden simulator information, or a fixed time to wait. Output only the lesson, at most 70 words.",
+  "source_episode": "g069_1_vlm",
+  "source_split": "development",
+  "image_time_s": 25,
+  "inference_seconds": 3.5411575420293957,
+  "max_tokens": 128,
+  "temperature": 0
+}

@@ -1,0 +1,29 @@
+{
+  "manifest": "experiments/manifests/pedestrian_v1.json",
+  "manifest_sha256": "3be6da18909ea7d9c3f755be37548f7e9cb2d364853cb22ca72315e27e96bad8",
+  "split": "development",
+  "group_ids": [
+    0,
+    4,
+    13,
+    20,
+    42,
+    63,
+    66,
+    69,
+    78,
+    81,
+    90,
+    99
+  ],
+  "policies": [
+    "vlm"
+  ],
+  "decision_interval_s": 1.0,
+  "max_episode_s": 30.0,
+  "prompt": "This is a simulated driving decision task. Inspect the image. Output STOP if a pedestrian obstructs the road directly ahead of the vehicle. Output GO if the path ahead is clear. Answer exactly STOP or GO.\nExperience memory:\nWhen a pedestrian is blocking your path, STOP immediately and assess the situation. If the pedestrian is standing or walking off to the side, you can continue your route. Always prioritize safety and avoid proceeding through any person in your path.\nAnswer exactly STOP or GO.",
+  "worker": {
+    "python": ".venv-vlm/bin/python",
+    "timeout_s": 120
+  }
+}
