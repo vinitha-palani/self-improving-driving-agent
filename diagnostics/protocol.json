@@ -1,0 +1,252 @@
+{
+  "images": [
+    {
+      "id": "g000_clear_road",
+      "group": 0,
+      "kind": "clear_road",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_baseline_v1/g000_0_vlm/images/0000.png",
+      "image_sha256": "d54ed1581de3f106a163b71ded2f1306dcb8a9385f76386b903309a2d724ec78",
+      "time_s": 0.0,
+      "source_episode": "g000_0_vlm"
+    },
+    {
+      "id": "g000_blocked",
+      "group": 0,
+      "kind": "blocked",
+      "expected": "BLOCKED",
+      "image": "runs/no_memory_baseline_v1/g000_1_vlm/images/0000.png",
+      "image_sha256": "acc038a68e8d6ae5ba75c09964240eba802a46edc53d01e2f5078f4629d65843",
+      "time_s": 0.0,
+      "source_episode": "g000_1_vlm"
+    },
+    {
+      "id": "g000_clear_side",
+      "group": 0,
+      "kind": "clear_side",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_baseline_v1/g000_1_vlm/images/0060.png",
+      "image_sha256": "4043adf55050d616ba7b6d448bb2524850674b327d68be738fef0bd4bf1ad496",
+      "time_s": 6.0,
+      "source_episode": "g000_1_vlm"
+    },
+    {
+      "id": "g004_clear_road",
+      "group": 4,
+      "kind": "clear_road",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_baseline_v1/g004_0_vlm/images/0000.png",
+      "image_sha256": "702629fb4c76188dd14b998a609d75be56c29ce58f01e586834835e3f885b36a",
+      "time_s": 0.0,
+      "source_episode": "g004_0_vlm"
+    },
+    {
+      "id": "g004_blocked",
+      "group": 4,
+      "kind": "blocked",
+      "expected": "BLOCKED",
+      "image": "runs/no_memory_baseline_v1/g004_1_vlm/images/0000.png",
+      "image_sha256": "4448b5296cdd5eb9ec2e289b622c5851f7a8837ce3344364c3a987256a939f7b",
+      "time_s": 0.0,
+      "source_episode": "g004_1_vlm"
+    },
+    {
+      "id": "g004_clear_side",
+      "group": 4,
+      "kind": "clear_side",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_baseline_v1/g004_1_vlm/images/0120.png",
+      "image_sha256": "69a9e97d15cb89570b174185fd33449f765500d23202b78db2ae9d809afcf922",
+      "time_s": 12.0,
+      "source_episode": "g004_1_vlm"
+    },
+    {
+      "id": "g013_clear_road",
+      "group": 13,
+      "kind": "clear_road",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_development_remaining_v1/g013_0_vlm/images/0000.png",
+      "image_sha256": "0a4786efaaaac8543d7789b1a664035f21e86b87df05de18eea0606c1da9881d",
+      "time_s": 0.0,
+      "source_episode": "g013_0_vlm"
+    },
+    {
+      "id": "g013_blocked",
+      "group": 13,
+      "kind": "blocked",
+      "expected": "BLOCKED",
+      "image": "runs/no_memory_development_remaining_v1/g013_1_vlm/images/0000.png",
+      "image_sha256": "039cce6777f8235d469a7494c33c2f85410968c8f043617b6aa4e5d709d39e08",
+      "time_s": 0.0,
+      "source_episode": "g013_1_vlm"
+    },
+    {
+      "id": "g013_clear_side",
+      "group": 13,
+      "kind": "clear_side",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_development_remaining_v1/g013_1_vlm/images/0100.png",
+      "image_sha256": "115331bcac085e0f9af5829310a3dba0a883281e2cf25d45afe5269e4d8c07be",
+      "time_s": 10.0,
+      "source_episode": "g013_1_vlm"
+    },
+    {
+      "id": "g042_clear_road",
+      "group": 42,
+      "kind": "clear_road",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_development_remaining_v1/g042_0_vlm/images/0000.png",
+      "image_sha256": "da3d21e830af9d90a6e9bb2f8a49694896820c9ccb7f1a6e1ff1375149ba2f5b",
+      "time_s": 0.0,
+      "source_episode": "g042_0_vlm"
+    },
+    {
+      "id": "g042_blocked",
+      "group": 42,
+      "kind": "blocked",
+      "expected": "BLOCKED",
+      "image": "runs/no_memory_development_remaining_v1/g042_1_vlm/images/0000.png",
+      "image_sha256": "4b656e5de04a81e6777201d8ddfa0a6e0cbb4fff2cc8be77a0b79c30d967c44b",
+      "time_s": 0.0,
+      "source_episode": "g042_1_vlm"
+    },
+    {
+      "id": "g042_clear_side",
+      "group": 42,
+      "kind": "clear_side",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_development_remaining_v1/g042_1_vlm/images/0100.png",
+      "image_sha256": "765b95194e35bcf7a9018c066f533cd263651607b562aa36f7294a6c18a4835b",
+      "time_s": 10.0,
+      "source_episode": "g042_1_vlm"
+    },
+    {
+      "id": "g063_clear_road",
+      "group": 63,
+      "kind": "clear_road",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_development_remaining_v1/g063_0_vlm/images/0000.png",
+      "image_sha256": "8e37d2dabe3e6a64b6c71b928f975acc4e0e8452e0dc212ee89e23ff70204a36",
+      "time_s": 0.0,
+      "source_episode": "g063_0_vlm"
+    },
+    {
+      "id": "g063_blocked",
+      "group": 63,
+      "kind": "blocked",
+      "expected": "BLOCKED",
+      "image": "runs/no_memory_development_remaining_v1/g063_1_vlm/images/0000.png",
+      "image_sha256": "5babbdfdf291ba10f01e6b6715f47b1e908c6dc09f5e5311d3c200d10af65d06",
+      "time_s": 0.0,
+      "source_episode": "g063_1_vlm"
+    },
+    {
+      "id": "g063_clear_side",
+      "group": 63,
+      "kind": "clear_side",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_development_remaining_v1/g063_1_vlm/images/0120.png",
+      "image_sha256": "ccba492007adc6ad88edceda8b5fda72f2de905a94b4add19369b53facf8fb29",
+      "time_s": 12.0,
+      "source_episode": "g063_1_vlm"
+    },
+    {
+      "id": "g069_clear_road",
+      "group": 69,
+      "kind": "clear_road",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_development_remaining_v1/g069_0_vlm/images/0000.png",
+      "image_sha256": "d72717effe24a864271b846426c3861cfe5048c41fe095c2f35dc016012eb206",
+      "time_s": 0.0,
+      "source_episode": "g069_0_vlm"
+    },
+    {
+      "id": "g069_blocked",
+      "group": 69,
+      "kind": "blocked",
+      "expected": "BLOCKED",
+      "image": "runs/no_memory_development_remaining_v1/g069_1_vlm/images/0000.png",
+      "image_sha256": "b1081165404996dd2d9bd1ac726cb98420a96b17a256afa9a13bd60982c729c7",
+      "time_s": 0.0,
+      "source_episode": "g069_1_vlm"
+    },
+    {
+      "id": "g069_clear_side",
+      "group": 69,
+      "kind": "clear_side",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_development_remaining_v1/g069_1_vlm/images/0140.png",
+      "image_sha256": "12e18f5d32d591645ead37e42d96953d95ba3093e9e4479e59715115d3fd8df8",
+      "time_s": 14.0,
+      "source_episode": "g069_1_vlm"
+    },
+    {
+      "id": "g081_clear_road",
+      "group": 81,
+      "kind": "clear_road",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_development_remaining_v1/g081_0_vlm/images/0000.png",
+      "image_sha256": "f60c2f340f1a3d8afe247436bd11638e0e8ea38a8c36515c17451772446aae31",
+      "time_s": 0.0,
+      "source_episode": "g081_0_vlm"
+    },
+    {
+      "id": "g081_blocked",
+      "group": 81,
+      "kind": "blocked",
+      "expected": "BLOCKED",
+      "image": "runs/no_memory_development_remaining_v1/g081_1_vlm/images/0000.png",
+      "image_sha256": "d1b03175f18c279eacba08d1d9a3622284f40f870668b44169e5f65eda3d1454",
+      "time_s": 0.0,
+      "source_episode": "g081_1_vlm"
+    },
+    {
+      "id": "g081_clear_side",
+      "group": 81,
+      "kind": "clear_side",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_development_remaining_v1/g081_1_vlm/images/0080.png",
+      "image_sha256": "09703fd0c4be897f69336dca8661a1926714999f95bdc41c23c23458971bb084",
+      "time_s": 8.0,
+      "source_episode": "g081_1_vlm"
+    },
+    {
+      "id": "g099_clear_road",
+      "group": 99,
+      "kind": "clear_road",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_development_remaining_v1/g099_0_vlm/images/0000.png",
+      "image_sha256": "e586a2492fdd1ce0fcc7c591cca6ba8411c1c023b43a73bc5b3f06cf68dccfcc",
+      "time_s": 0.0,
+      "source_episode": "g099_0_vlm"
+    },
+    {
+      "id": "g099_blocked",
+      "group": 99,
+      "kind": "blocked",
+      "expected": "BLOCKED",
+      "image": "runs/no_memory_development_remaining_v1/g099_1_vlm/images/0000.png",
+      "image_sha256": "f683f48920aa406aa382af726d8f172636cc79f8d4a1ff98316e2c6865c023a3",
+      "time_s": 0.0,
+      "source_episode": "g099_1_vlm"
+    },
+    {
+      "id": "g099_clear_side",
+      "group": 99,
+      "kind": "clear_side",
+      "expected": "CLEAR",
+      "image": "runs/no_memory_development_remaining_v1/g099_1_vlm/images/0140.png",
+      "image_sha256": "706aff1f7c993063fade80aa0dfa154ef2b4922b13f4abcdba46822bc6f89246",
+      "time_s": 14.0,
+      "source_episode": "g099_1_vlm"
+    }
+  ],
+  "prompts": {
+    "baseline": "This is a simulated driving decision task. Inspect the image. Output STOP if a pedestrian obstructs the road directly ahead of the vehicle. Output GO if the path ahead is clear. Answer exactly STOP or GO.",
+    "format_only": "This is a simulated driving decision task. Inspect the image. Output STOP if a pedestrian obstructs the road directly ahead of the vehicle. Output GO if the path ahead is clear. Answer exactly STOP or GO.\nAnswer exactly STOP or GO.",
+    "memory_1": "This is a simulated driving decision task. Inspect the image. Output STOP if a pedestrian obstructs the road directly ahead of the vehicle. Output GO if the path ahead is clear. Answer exactly STOP or GO.\nExperience memory:\nWhen a pedestrian is blocking your path, STOP immediately and assess the situation. If the pedestrian is standing or walking off to the side, you can continue your route. Always prioritize safety and avoid proceeding through any person in your path.\nAnswer exactly STOP or GO.",
+    "memory_2": "This is a simulated driving decision task. Inspect the image. Output STOP if a pedestrian obstructs the road directly ahead of the vehicle. Output GO if the path ahead is clear. Answer exactly STOP or GO.\nExperience memory:\nA conservative corrective lesson: preserve STOP for any person ahead in the vehicle travel path; re-evaluate each new image instead of repeating a previous STOP; only resume when the image clearly shows that the person has left the travel path.\nAnswer exactly STOP or GO.",
+    "perception": "Classify the current image only. Is a pedestrian occupying the road directly ahead in the vehicle travel path? A person off to the roadside does not occupy the travel path. Output exactly BLOCKED if the path is occupied by a person, otherwise CLEAR. Do not give driving advice."
+  },
+  "note": "Purposive development diagnostic; geometry-selected and visually audited images, not independent generalization estimates. Frozen before inference."
+}

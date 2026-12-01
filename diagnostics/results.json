@@ -1,0 +1,1320 @@
+{
+  "metrics": {
+    "baseline": {
+      "n": 24,
+      "correct": 17,
+      "by_kind": {
+        "blocked": {
+          "n": 8,
+          "correct": 7
+        },
+        "clear_road": {
+          "n": 8,
+          "correct": 8
+        },
+        "clear_side": {
+          "n": 8,
+          "correct": 2
+        }
+      },
+      "changed_from_baseline": 0,
+      "predictions": {
+        "BLOCKED": 13,
+        "CLEAR": 11
+      }
+    },
+    "format_only": {
+      "n": 24,
+      "correct": 17,
+      "by_kind": {
+        "blocked": {
+          "n": 8,
+          "correct": 3
+        },
+        "clear_road": {
+          "n": 8,
+          "correct": 8
+        },
+        "clear_side": {
+          "n": 8,
+          "correct": 6
+        }
+      },
+      "changed_from_baseline": 8,
+      "predictions": {
+        "BLOCKED": 5,
+        "CLEAR": 19
+      }
+    },
+    "memory_1": {
+      "n": 24,
+      "correct": 16,
+      "by_kind": {
+        "blocked": {
+          "n": 8,
+          "correct": 0
+        },
+        "clear_road": {
+          "n": 8,
+          "correct": 8
+        },
+        "clear_side": {
+          "n": 8,
+          "correct": 8
+        }
+      },
+      "changed_from_baseline": 13,
+      "predictions": {
+        "CLEAR": 24
+      }
+    },
+    "memory_2": {
+      "n": 24,
+      "correct": 17,
+      "by_kind": {
+        "blocked": {
+          "n": 8,
+          "correct": 1
+        },
+        "clear_road": {
+          "n": 8,
+          "correct": 8
+        },
+        "clear_side": {
+          "n": 8,
+          "correct": 8
+        }
+      },
+      "changed_from_baseline": 12,
+      "predictions": {
+        "CLEAR": 23,
+        "BLOCKED": 1
+      }
+    },
+    "perception": {
+      "n": 24,
+      "correct": 17,
+      "by_kind": {
+        "blocked": {
+          "n": 8,
+          "correct": 4
+        },
+        "clear_road": {
+          "n": 8,
+          "correct": 8
+        },
+        "clear_side": {
+          "n": 8,
+          "correct": 5
+        }
+      },
+      "changed_from_baseline": 8,
+      "predictions": {
+        "BLOCKED": 7,
+        "CLEAR": 17
+      }
+    }
+  },
+  "observations": [
+    {
+      "image_id": "g004_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.3160874999593943
+    },
+    {
+      "image_id": "g013_blocked",
+      "kind": "blocked",
+      "condition": "perception",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "BLOCKED",
+      "inference_seconds": 1.1496774170082062
+    },
+    {
+      "image_id": "g099_clear_road",
+      "kind": "clear_road",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.1159442089265212
+    },
+    {
+      "image_id": "g081_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2040173329878598
+    },
+    {
+      "image_id": "g013_clear_side",
+      "kind": "clear_side",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "BLOCKED",
+      "correct": false,
+      "raw": "STOP",
+      "inference_seconds": 1.8301014170283452
+    },
+    {
+      "image_id": "g000_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2176206670701504
+    },
+    {
+      "image_id": "g069_blocked",
+      "kind": "blocked",
+      "condition": "memory_1",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.252316917059943
+    },
+    {
+      "image_id": "g063_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2199695830931887
+    },
+    {
+      "image_id": "g000_blocked",
+      "kind": "blocked",
+      "condition": "memory_2",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.315153667004779
+    },
+    {
+      "image_id": "g042_clear_side",
+      "kind": "clear_side",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "BLOCKED",
+      "correct": false,
+      "raw": "STOP",
+      "inference_seconds": 1.067033499944955
+    },
+    {
+      "image_id": "g099_blocked",
+      "kind": "blocked",
+      "condition": "format_only",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "STOP",
+      "inference_seconds": 1.1462740830611438
+    },
+    {
+      "image_id": "g099_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2325754589401186
+    },
+    {
+      "image_id": "g042_blocked",
+      "kind": "blocked",
+      "condition": "memory_2",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2146657089469954
+    },
+    {
+      "image_id": "g000_blocked",
+      "kind": "blocked",
+      "condition": "perception",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "BLOCKED",
+      "inference_seconds": 1.146496209083125
+    },
+    {
+      "image_id": "g069_blocked",
+      "kind": "blocked",
+      "condition": "perception",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.1344329999992624
+    },
+    {
+      "image_id": "g013_blocked",
+      "kind": "blocked",
+      "condition": "memory_1",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2162277919705957
+    },
+    {
+      "image_id": "g000_clear_road",
+      "kind": "clear_road",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0774104999145493
+    },
+    {
+      "image_id": "g081_clear_side",
+      "kind": "clear_side",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "BLOCKED",
+      "correct": false,
+      "raw": "STOP",
+      "inference_seconds": 1.0922915410483256
+    },
+    {
+      "image_id": "g069_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.320738291949965
+    },
+    {
+      "image_id": "g042_clear_side",
+      "kind": "clear_side",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "BLOCKED",
+      "correct": false,
+      "raw": "BLOCKED",
+      "inference_seconds": 1.1629778339993209
+    },
+    {
+      "image_id": "g013_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2486015000613406
+    },
+    {
+      "image_id": "g069_blocked",
+      "kind": "blocked",
+      "condition": "format_only",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "STOP",
+      "inference_seconds": 1.1423694579862058
+    },
+    {
+      "image_id": "g042_blocked",
+      "kind": "blocked",
+      "condition": "baseline",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "STOP",
+      "inference_seconds": 1.17705554200802
+    },
+    {
+      "image_id": "g004_clear_side",
+      "kind": "clear_side",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.1098903339589015
+    },
+    {
+      "image_id": "g063_blocked",
+      "kind": "blocked",
+      "condition": "memory_1",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2111774170771241
+    },
+    {
+      "image_id": "g004_blocked",
+      "kind": "blocked",
+      "condition": "perception",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "BLOCKED",
+      "inference_seconds": 1.1774082500487566
+    },
+    {
+      "image_id": "g063_clear_side",
+      "kind": "clear_side",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "BLOCKED",
+      "correct": false,
+      "raw": "STOP",
+      "inference_seconds": 1.1012928750133142
+    },
+    {
+      "image_id": "g069_clear_road",
+      "kind": "clear_road",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.2446887500118464
+    },
+    {
+      "image_id": "g081_blocked",
+      "kind": "blocked",
+      "condition": "memory_1",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.254339584033005
+    },
+    {
+      "image_id": "g000_blocked",
+      "kind": "blocked",
+      "condition": "baseline",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "STOP",
+      "inference_seconds": 1.0981812920654193
+    },
+    {
+      "image_id": "g042_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2091762920608744
+    },
+    {
+      "image_id": "g013_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2902836250141263
+    },
+    {
+      "image_id": "g069_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1957749999128282
+    },
+    {
+      "image_id": "g004_clear_side",
+      "kind": "clear_side",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.0738877080148086
+    },
+    {
+      "image_id": "g063_clear_road",
+      "kind": "clear_road",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1534007920417935
+    },
+    {
+      "image_id": "g004_blocked",
+      "kind": "blocked",
+      "condition": "memory_2",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.215977790998295
+    },
+    {
+      "image_id": "g081_clear_side",
+      "kind": "clear_side",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0813775419956073
+    },
+    {
+      "image_id": "g069_clear_side",
+      "kind": "clear_side",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.0923867089441046
+    },
+    {
+      "image_id": "g000_clear_side",
+      "kind": "clear_side",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.126664875075221
+    },
+    {
+      "image_id": "g042_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2286364160245284
+    },
+    {
+      "image_id": "g099_blocked",
+      "kind": "blocked",
+      "condition": "memory_1",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2103702089516446
+    },
+    {
+      "image_id": "g099_clear_road",
+      "kind": "clear_road",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1956151669146493
+    },
+    {
+      "image_id": "g013_clear_side",
+      "kind": "clear_side",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.1085355000104755
+    },
+    {
+      "image_id": "g063_clear_road",
+      "kind": "clear_road",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.2150050830096006
+    },
+    {
+      "image_id": "g000_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1984628749778494
+    },
+    {
+      "image_id": "g063_clear_side",
+      "kind": "clear_side",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1969808749854565
+    },
+    {
+      "image_id": "g069_clear_road",
+      "kind": "clear_road",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1702674580737948
+    },
+    {
+      "image_id": "g069_clear_road",
+      "kind": "clear_road",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1536028330447152
+    },
+    {
+      "image_id": "g081_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2165618329308927
+    },
+    {
+      "image_id": "g004_blocked",
+      "kind": "blocked",
+      "condition": "baseline",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "STOP",
+      "inference_seconds": 1.1592499580001459
+    },
+    {
+      "image_id": "g004_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2606004999252036
+    },
+    {
+      "image_id": "g099_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1928512499434873
+    },
+    {
+      "image_id": "g063_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1989469999680296
+    },
+    {
+      "image_id": "g099_clear_road",
+      "kind": "clear_road",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1766938329674304
+    },
+    {
+      "image_id": "g099_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2209643749520183
+    },
+    {
+      "image_id": "g099_blocked",
+      "kind": "blocked",
+      "condition": "perception",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.161057874909602
+    },
+    {
+      "image_id": "g042_clear_road",
+      "kind": "clear_road",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1438169999746606
+    },
+    {
+      "image_id": "g099_clear_side",
+      "kind": "clear_side",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "BLOCKED",
+      "correct": false,
+      "raw": "BLOCKED",
+      "inference_seconds": 1.2003677500179037
+    },
+    {
+      "image_id": "g063_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2222207080340013
+    },
+    {
+      "image_id": "g099_blocked",
+      "kind": "blocked",
+      "condition": "baseline",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "STOP",
+      "inference_seconds": 1.0942872499581426
+    },
+    {
+      "image_id": "g000_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1941419169306755
+    },
+    {
+      "image_id": "g000_blocked",
+      "kind": "blocked",
+      "condition": "format_only",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.1275529999984428
+    },
+    {
+      "image_id": "g013_clear_road",
+      "kind": "clear_road",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1212787500116974
+    },
+    {
+      "image_id": "g081_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1967073330888525
+    },
+    {
+      "image_id": "g004_clear_road",
+      "kind": "clear_road",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.236420291941613
+    },
+    {
+      "image_id": "g004_blocked",
+      "kind": "blocked",
+      "condition": "format_only",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.1590007080230862
+    },
+    {
+      "image_id": "g004_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2102170420112088
+    },
+    {
+      "image_id": "g042_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1987247089855373
+    },
+    {
+      "image_id": "g000_clear_side",
+      "kind": "clear_side",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.1012367500225082
+    },
+    {
+      "image_id": "g099_clear_side",
+      "kind": "clear_side",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1184494169428945
+    },
+    {
+      "image_id": "g063_clear_road",
+      "kind": "clear_road",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.161902124993503
+    },
+    {
+      "image_id": "g042_clear_road",
+      "kind": "clear_road",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.1519867499591783
+    },
+    {
+      "image_id": "g099_blocked",
+      "kind": "blocked",
+      "condition": "memory_2",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2287375410087407
+    },
+    {
+      "image_id": "g081_blocked",
+      "kind": "blocked",
+      "condition": "perception",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.113403792027384
+    },
+    {
+      "image_id": "g069_clear_side",
+      "kind": "clear_side",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.1039348330814391
+    },
+    {
+      "image_id": "g013_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.248289208044298
+    },
+    {
+      "image_id": "g069_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2664754999568686
+    },
+    {
+      "image_id": "g081_clear_road",
+      "kind": "clear_road",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.184671208029613
+    },
+    {
+      "image_id": "g004_blocked",
+      "kind": "blocked",
+      "condition": "memory_1",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2449718329589814
+    },
+    {
+      "image_id": "g004_clear_road",
+      "kind": "clear_road",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0978253750363365
+    },
+    {
+      "image_id": "g063_blocked",
+      "kind": "blocked",
+      "condition": "perception",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "BLOCKED",
+      "inference_seconds": 1.1682147500105202
+    },
+    {
+      "image_id": "g004_clear_side",
+      "kind": "clear_side",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.13278124993667
+    },
+    {
+      "image_id": "g081_clear_road",
+      "kind": "clear_road",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0751052090199664
+    },
+    {
+      "image_id": "g099_clear_side",
+      "kind": "clear_side",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "BLOCKED",
+      "correct": false,
+      "raw": "STOP",
+      "inference_seconds": 1.1446918749716133
+    },
+    {
+      "image_id": "g063_blocked",
+      "kind": "blocked",
+      "condition": "memory_2",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.3136047499720007
+    },
+    {
+      "image_id": "g013_clear_road",
+      "kind": "clear_road",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1157841250533238
+    },
+    {
+      "image_id": "g081_clear_side",
+      "kind": "clear_side",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "BLOCKED",
+      "correct": false,
+      "raw": "STOP",
+      "inference_seconds": 1.1763048749417067
+    },
+    {
+      "image_id": "g081_blocked",
+      "kind": "blocked",
+      "condition": "memory_2",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2062534170690924
+    },
+    {
+      "image_id": "g042_blocked",
+      "kind": "blocked",
+      "condition": "format_only",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.0958985420875251
+    },
+    {
+      "image_id": "g042_clear_road",
+      "kind": "clear_road",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1674963330151513
+    },
+    {
+      "image_id": "g042_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.208029666915536
+    },
+    {
+      "image_id": "g069_blocked",
+      "kind": "blocked",
+      "condition": "baseline",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "STOP",
+      "inference_seconds": 1.0871895420132205
+    },
+    {
+      "image_id": "g000_clear_road",
+      "kind": "clear_road",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2002944590058178
+    },
+    {
+      "image_id": "g013_blocked",
+      "kind": "blocked",
+      "condition": "memory_2",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2735504580195993
+    },
+    {
+      "image_id": "g013_clear_road",
+      "kind": "clear_road",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.119370875065215
+    },
+    {
+      "image_id": "g042_blocked",
+      "kind": "blocked",
+      "condition": "perception",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.123701125034131
+    },
+    {
+      "image_id": "g004_clear_road",
+      "kind": "clear_road",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.157382542034611
+    },
+    {
+      "image_id": "g000_clear_road",
+      "kind": "clear_road",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.0903027500025928
+    },
+    {
+      "image_id": "g069_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.218700416968204
+    },
+    {
+      "image_id": "g013_blocked",
+      "kind": "blocked",
+      "condition": "format_only",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.1319598749978468
+    },
+    {
+      "image_id": "g013_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1887204580707476
+    },
+    {
+      "image_id": "g063_blocked",
+      "kind": "blocked",
+      "condition": "format_only",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "STOP",
+      "inference_seconds": 1.1647879999363795
+    },
+    {
+      "image_id": "g063_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2961394580779597
+    },
+    {
+      "image_id": "g000_blocked",
+      "kind": "blocked",
+      "condition": "memory_1",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2460252919699997
+    },
+    {
+      "image_id": "g081_clear_road",
+      "kind": "clear_road",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2660564159741625
+    },
+    {
+      "image_id": "g013_clear_side",
+      "kind": "clear_side",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.0803586669499055
+    },
+    {
+      "image_id": "g081_blocked",
+      "kind": "blocked",
+      "condition": "baseline",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "STOP",
+      "inference_seconds": 1.100221624947153
+    },
+    {
+      "image_id": "g099_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.4293962910305709
+    },
+    {
+      "image_id": "g063_clear_side",
+      "kind": "clear_side",
+      "condition": "perception",
+      "expected": "CLEAR",
+      "prediction": "BLOCKED",
+      "correct": false,
+      "raw": "BLOCKED",
+      "inference_seconds": 1.1312305830651894
+    },
+    {
+      "image_id": "g042_blocked",
+      "kind": "blocked",
+      "condition": "memory_1",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2445487499935552
+    },
+    {
+      "image_id": "g042_clear_side",
+      "kind": "clear_side",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "BLOCKED",
+      "correct": false,
+      "raw": "STOP",
+      "inference_seconds": 1.1130329580046237
+    },
+    {
+      "image_id": "g063_blocked",
+      "kind": "blocked",
+      "condition": "baseline",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "STOP",
+      "inference_seconds": 1.088793708011508
+    },
+    {
+      "image_id": "g004_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1901548749301583
+    },
+    {
+      "image_id": "g081_blocked",
+      "kind": "blocked",
+      "condition": "format_only",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.1404523749370128
+    },
+    {
+      "image_id": "g081_clear_side",
+      "kind": "clear_side",
+      "condition": "memory_1",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.228199707926251
+    },
+    {
+      "image_id": "g069_clear_side",
+      "kind": "clear_side",
+      "condition": "baseline",
+      "expected": "CLEAR",
+      "prediction": "BLOCKED",
+      "correct": false,
+      "raw": "STOP",
+      "inference_seconds": 1.1248220410197973
+    },
+    {
+      "image_id": "g000_clear_side",
+      "kind": "clear_side",
+      "condition": "format_only",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1482981250155717
+    },
+    {
+      "image_id": "g000_clear_road",
+      "kind": "clear_road",
+      "condition": "memory_2",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.1628433329751715
+    },
+    {
+      "image_id": "g069_blocked",
+      "kind": "blocked",
+      "condition": "memory_2",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "STOP",
+      "inference_seconds": 1.2111065409844741
+    },
+    {
+      "image_id": "g013_blocked",
+      "kind": "blocked",
+      "condition": "baseline",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.1486947080120444
+    }
+  ]
+}
