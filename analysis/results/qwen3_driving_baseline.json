@@ -1,0 +1,6882 @@
+{
+  "qwen25": {
+    "success": 106,
+    "timeout": 14
+  },
+  "qwen3": {
+    "success": 116,
+    "collision": 4
+  },
+  "qwen25_runtime": {
+    "decisions": 2026,
+    "invalid": 0,
+    "mean_latency_s": 1.0538860368593512
+  },
+  "qwen3_runtime": {
+    "decisions": 1535,
+    "invalid": 0,
+    "mean_latency_s": 1.2312216631982458
+  },
+  "gains": [
+    "g042_1",
+    "g063_1",
+    "g066_1",
+    "g069_1",
+    "g072_1",
+    "g078_1",
+    "g081_1",
+    "g083_1",
+    "g087_1",
+    "g089_1",
+    "g090_1",
+    "g093_1",
+    "g096_1",
+    "g099_1"
+  ],
+  "losses": [
+    "g013_1",
+    "g018_1",
+    "g029_1",
+    "g037_1"
+  ],
+  "joint_pedestrian_n": 42,
+  "joint_pedestrian_time_delta_s": -7.119047619047619,
+  "qwen25_episodes": {
+    "g000_0": {
+      "episode": "g000_0_vlm",
+      "group_id": 0,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.5,
+      "progress_m": 22.167001724243164,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g000_0",
+        "group_id": 0,
+        "split": "development",
+        "seed": 1000,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 0
+      },
+      "run": "no_memory_baseline_v1"
+    },
+    "g000_1": {
+      "episode": "g000_1_vlm",
+      "group_id": 0,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 18.1,
+      "progress_m": 22.09993553161621,
+      "decisions": 19,
+      "actions": {
+        "STOP": 8,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g000_1",
+        "group_id": 0,
+        "split": "development",
+        "seed": 1000,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 0
+      },
+      "run": "no_memory_baseline_v1"
+    },
+    "g002_0": {
+      "episode": "g002_0_vlm",
+      "group_id": 2,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.4,
+      "progress_m": 22.037694931030273,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g002_0",
+        "group_id": 2,
+        "split": "development",
+        "seed": 1002,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "no_memory_baseline_v1"
+    },
+    "g002_1": {
+      "episode": "g002_1_vlm",
+      "group_id": 2,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 17.3,
+      "progress_m": 22.263010025024414,
+      "decisions": 18,
+      "actions": {
+        "STOP": 8,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g002_1",
+        "group_id": 2,
+        "split": "development",
+        "seed": 1002,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "no_memory_baseline_v1"
+    },
+    "g003_0": {
+      "episode": "g003_0_vlm",
+      "group_id": 3,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.4,
+      "progress_m": 22.237571716308594,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g003_0",
+        "group_id": 3,
+        "split": "development",
+        "seed": 1003,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "no_memory_baseline_v1"
+    },
+    "g003_1": {
+      "episode": "g003_1_vlm",
+      "group_id": 3,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 23.0,
+      "progress_m": 22.141637802124023,
+      "decisions": 23,
+      "actions": {
+        "STOP": 13,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g003_1",
+        "group_id": 3,
+        "split": "development",
+        "seed": 1003,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "no_memory_baseline_v1"
+    },
+    "g004_0": {
+      "episode": "g004_0_vlm",
+      "group_id": 4,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.4,
+      "progress_m": 22.2334041595459,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g004_0",
+        "group_id": 4,
+        "split": "development",
+        "seed": 1004,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 8
+      },
+      "run": "no_memory_baseline_v1"
+    },
+    "g004_1": {
+      "episode": "g004_1_vlm",
+      "group_id": 4,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 18.4,
+      "progress_m": 22.16266441345215,
+      "decisions": 19,
+      "actions": {
+        "STOP": 8,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g004_1",
+        "group_id": 4,
+        "split": "development",
+        "seed": 1004,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 8
+      },
+      "run": "no_memory_baseline_v1"
+    },
+    "g005_0": {
+      "episode": "g005_0_vlm",
+      "group_id": 5,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 22.36310577392578,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g005_0",
+        "group_id": 5,
+        "split": "development",
+        "seed": 1005,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "no_memory_baseline_v1"
+    },
+    "g005_1": {
+      "episode": "g005_1_vlm",
+      "group_id": 5,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.4,
+      "progress_m": 22.2686824798584,
+      "decisions": 10,
+      "actions": {
+        "GO": 9,
+        "STOP": 1
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g005_1",
+        "group_id": 5,
+        "split": "development",
+        "seed": 1005,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "no_memory_baseline_v1"
+    },
+    "g007_0": {
+      "episode": "g007_0_vlm",
+      "group_id": 7,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.6,
+      "progress_m": 22.36876106262207,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g007_0",
+        "group_id": 7,
+        "split": "development",
+        "seed": 1007,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "no_memory_baseline_v1"
+    },
+    "g007_1": {
+      "episode": "g007_1_vlm",
+      "group_id": 7,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 13.1,
+      "progress_m": 22.200281143188477,
+      "decisions": 14,
+      "actions": {
+        "STOP": 4,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g007_1",
+        "group_id": 7,
+        "split": "development",
+        "seed": 1007,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "no_memory_baseline_v1"
+    },
+    "g013_0": {
+      "episode": "g013_0_vlm",
+      "group_id": 13,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 6.9,
+      "progress_m": 22.248302459716797,
+      "decisions": 7,
+      "actions": {
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g013_0",
+        "group_id": 13,
+        "split": "development",
+        "seed": 1013,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 18,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g013_1": {
+      "episode": "g013_1_vlm",
+      "group_id": 13,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 17.4,
+      "progress_m": 22.23397445678711,
+      "decisions": 18,
+      "actions": {
+        "GO": 10,
+        "STOP": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g013_1",
+        "group_id": 13,
+        "split": "development",
+        "seed": 1013,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 18,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g014_0": {
+      "episode": "g014_0_vlm",
+      "group_id": 14,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 6.8,
+      "progress_m": 22.163103103637695,
+      "decisions": 7,
+      "actions": {
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g014_0",
+        "group_id": 14,
+        "split": "development",
+        "seed": 1014,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 18,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g014_1": {
+      "episode": "g014_1_vlm",
+      "group_id": 14,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 19.5,
+      "progress_m": 22.148191452026367,
+      "decisions": 20,
+      "actions": {
+        "STOP": 12,
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g014_1",
+        "group_id": 14,
+        "split": "development",
+        "seed": 1014,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 18,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g015_0": {
+      "episode": "g015_0_vlm",
+      "group_id": 15,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 6.5,
+      "progress_m": 22.121076583862305,
+      "decisions": 7,
+      "actions": {
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g015_0",
+        "group_id": 15,
+        "split": "development",
+        "seed": 1015,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g015_1": {
+      "episode": "g015_1_vlm",
+      "group_id": 15,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 15.2,
+      "progress_m": 22.603002548217773,
+      "decisions": 16,
+      "actions": {
+        "STOP": 7,
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g015_1",
+        "group_id": 15,
+        "split": "development",
+        "seed": 1015,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g016_0": {
+      "episode": "g016_0_vlm",
+      "group_id": 16,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 6.6,
+      "progress_m": 22.345504760742188,
+      "decisions": 7,
+      "actions": {
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g016_0",
+        "group_id": 16,
+        "split": "development",
+        "seed": 1016,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g016_1": {
+      "episode": "g016_1_vlm",
+      "group_id": 16,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 14.3,
+      "progress_m": 22.177072525024414,
+      "decisions": 15,
+      "actions": {
+        "STOP": 7,
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g016_1",
+        "group_id": 16,
+        "split": "development",
+        "seed": 1016,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g017_0": {
+      "episode": "g017_0_vlm",
+      "group_id": 17,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 6.6,
+      "progress_m": 22.572376251220703,
+      "decisions": 7,
+      "actions": {
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g017_0",
+        "group_id": 17,
+        "split": "development",
+        "seed": 1017,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g017_1": {
+      "episode": "g017_1_vlm",
+      "group_id": 17,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 12.4,
+      "progress_m": 22.529264450073242,
+      "decisions": 13,
+      "actions": {
+        "STOP": 6,
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g017_1",
+        "group_id": 17,
+        "split": "development",
+        "seed": 1017,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g018_0": {
+      "episode": "g018_0_vlm",
+      "group_id": 18,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 6.5,
+      "progress_m": 22.269607543945312,
+      "decisions": 7,
+      "actions": {
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g018_0",
+        "group_id": 18,
+        "split": "development",
+        "seed": 1018,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g018_1": {
+      "episode": "g018_1_vlm",
+      "group_id": 18,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 20.1,
+      "progress_m": 22.163318634033203,
+      "decisions": 21,
+      "actions": {
+        "STOP": 12,
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g018_1",
+        "group_id": 18,
+        "split": "development",
+        "seed": 1018,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g020_0": {
+      "episode": "g020_0_vlm",
+      "group_id": 20,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.9,
+      "progress_m": 26.093534469604492,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g020_0",
+        "group_id": 20,
+        "split": "development",
+        "seed": 1020,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g020_1": {
+      "episode": "g020_1_vlm",
+      "group_id": 20,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 17.7,
+      "progress_m": 26.0528564453125,
+      "decisions": 18,
+      "actions": {
+        "STOP": 7,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g020_1",
+        "group_id": 20,
+        "split": "development",
+        "seed": 1020,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g021_0": {
+      "episode": "g021_0_vlm",
+      "group_id": 21,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.0,
+      "progress_m": 26.252120971679688,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g021_0",
+        "group_id": 21,
+        "split": "development",
+        "seed": 1021,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g021_1": {
+      "episode": "g021_1_vlm",
+      "group_id": 21,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 24.2,
+      "progress_m": 26.2036190032959,
+      "decisions": 25,
+      "actions": {
+        "STOP": 11,
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 4,
+      "scenario": {
+        "scenario_id": "g021_1",
+        "group_id": 21,
+        "split": "development",
+        "seed": 1021,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g022_0": {
+      "episode": "g022_0_vlm",
+      "group_id": 22,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.0,
+      "progress_m": 26.250192642211914,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g022_0",
+        "group_id": 22,
+        "split": "development",
+        "seed": 1022,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g022_1": {
+      "episode": "g022_1_vlm",
+      "group_id": 22,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 23.8,
+      "progress_m": 26.190921783447266,
+      "decisions": 24,
+      "actions": {
+        "STOP": 13,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g022_1",
+        "group_id": 22,
+        "split": "development",
+        "seed": 1022,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g023_0": {
+      "episode": "g023_0_vlm",
+      "group_id": 23,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.9,
+      "progress_m": 26.143699645996094,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g023_0",
+        "group_id": 23,
+        "split": "development",
+        "seed": 1023,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g023_1": {
+      "episode": "g023_1_vlm",
+      "group_id": 23,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 23.7,
+      "progress_m": 26.117956161499023,
+      "decisions": 24,
+      "actions": {
+        "STOP": 13,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g023_1",
+        "group_id": 23,
+        "split": "development",
+        "seed": 1023,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g025_0": {
+      "episode": "g025_0_vlm",
+      "group_id": 25,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.8,
+      "progress_m": 26.31795310974121,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g025_0",
+        "group_id": 25,
+        "split": "development",
+        "seed": 1025,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g025_1": {
+      "episode": "g025_1_vlm",
+      "group_id": 25,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 17.5,
+      "progress_m": 26.37967300415039,
+      "decisions": 18,
+      "actions": {
+        "STOP": 8,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g025_1",
+        "group_id": 25,
+        "split": "development",
+        "seed": 1025,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g027_0": {
+      "episode": "g027_0_vlm",
+      "group_id": 27,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.7,
+      "progress_m": 26.02754020690918,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g027_0",
+        "group_id": 27,
+        "split": "development",
+        "seed": 1027,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 14,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g027_1": {
+      "episode": "g027_1_vlm",
+      "group_id": 27,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 25.4,
+      "progress_m": 26.139726638793945,
+      "decisions": 26,
+      "actions": {
+        "STOP": 16,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g027_1",
+        "group_id": 27,
+        "split": "development",
+        "seed": 1027,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 14,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g029_0": {
+      "episode": "g029_0_vlm",
+      "group_id": 29,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.7,
+      "progress_m": 26.326717376708984,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g029_0",
+        "group_id": 29,
+        "split": "development",
+        "seed": 1029,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g029_1": {
+      "episode": "g029_1_vlm",
+      "group_id": 29,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 21.2,
+      "progress_m": 26.237722396850586,
+      "decisions": 22,
+      "actions": {
+        "STOP": 11,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g029_1",
+        "group_id": 29,
+        "split": "development",
+        "seed": 1029,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g031_0": {
+      "episode": "g031_0_vlm",
+      "group_id": 31,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 26.29866600036621,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g031_0",
+        "group_id": 31,
+        "split": "development",
+        "seed": 1031,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 18,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g031_1": {
+      "episode": "g031_1_vlm",
+      "group_id": 31,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 18.4,
+      "progress_m": 26.28657341003418,
+      "decisions": 19,
+      "actions": {
+        "STOP": 10,
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g031_1",
+        "group_id": 31,
+        "split": "development",
+        "seed": 1031,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 18,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g035_0": {
+      "episode": "g035_0_vlm",
+      "group_id": 35,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.1,
+      "progress_m": 26.57496452331543,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g035_0",
+        "group_id": 35,
+        "split": "development",
+        "seed": 1035,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g035_1": {
+      "episode": "g035_1_vlm",
+      "group_id": 35,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 12.8,
+      "progress_m": 26.31264877319336,
+      "decisions": 13,
+      "actions": {
+        "STOP": 5,
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g035_1",
+        "group_id": 35,
+        "split": "development",
+        "seed": 1035,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g036_0": {
+      "episode": "g036_0_vlm",
+      "group_id": 36,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.2,
+      "progress_m": 26.582984924316406,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g036_0",
+        "group_id": 36,
+        "split": "development",
+        "seed": 1036,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g036_1": {
+      "episode": "g036_1_vlm",
+      "group_id": 36,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 21.9,
+      "progress_m": 26.507780075073242,
+      "decisions": 22,
+      "actions": {
+        "STOP": 14,
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g036_1",
+        "group_id": 36,
+        "split": "development",
+        "seed": 1036,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g037_0": {
+      "episode": "g037_0_vlm",
+      "group_id": 37,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.3,
+      "progress_m": 26.549671173095703,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g037_0",
+        "group_id": 37,
+        "split": "development",
+        "seed": 1037,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g037_1": {
+      "episode": "g037_1_vlm",
+      "group_id": 37,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 18.0,
+      "progress_m": 26.378110885620117,
+      "decisions": 18,
+      "actions": {
+        "STOP": 10,
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g037_1",
+        "group_id": 37,
+        "split": "development",
+        "seed": 1037,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g038_0": {
+      "episode": "g038_0_vlm",
+      "group_id": 38,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.2,
+      "progress_m": 26.182151794433594,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g038_0",
+        "group_id": 38,
+        "split": "development",
+        "seed": 1038,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g038_1": {
+      "episode": "g038_1_vlm",
+      "group_id": 38,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 20.0,
+      "progress_m": 26.135242462158203,
+      "decisions": 20,
+      "actions": {
+        "STOP": 13,
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g038_1",
+        "group_id": 38,
+        "split": "development",
+        "seed": 1038,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g040_0": {
+      "episode": "g040_0_vlm",
+      "group_id": 40,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 12.4,
+      "progress_m": 30.264659881591797,
+      "decisions": 13,
+      "actions": {
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g040_0",
+        "group_id": 40,
+        "split": "development",
+        "seed": 1040,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 10,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g040_1": {
+      "episode": "g040_1_vlm",
+      "group_id": 40,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 24.0,
+      "progress_m": 30.216670989990234,
+      "decisions": 24,
+      "actions": {
+        "STOP": 11,
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g040_1",
+        "group_id": 40,
+        "split": "development",
+        "seed": 1040,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 10,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g042_0": {
+      "episode": "g042_0_vlm",
+      "group_id": 42,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 12.3,
+      "progress_m": 30.275413513183594,
+      "decisions": 13,
+      "actions": {
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g042_0",
+        "group_id": 42,
+        "split": "development",
+        "seed": 1042,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 18,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g042_1": {
+      "episode": "g042_1_vlm",
+      "group_id": 42,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 22.118743896484375,
+      "decisions": 30,
+      "actions": {
+        "STOP": 20,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g042_1",
+        "group_id": 42,
+        "split": "development",
+        "seed": 1042,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 18,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g043_0": {
+      "episode": "g043_0_vlm",
+      "group_id": 43,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 12.3,
+      "progress_m": 30.012943267822266,
+      "decisions": 13,
+      "actions": {
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g043_0",
+        "group_id": 43,
+        "split": "development",
+        "seed": 1043,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g043_1": {
+      "episode": "g043_1_vlm",
+      "group_id": 43,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 25.8,
+      "progress_m": 30.234947204589844,
+      "decisions": 26,
+      "actions": {
+        "STOP": 12,
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g043_1",
+        "group_id": 43,
+        "split": "development",
+        "seed": 1043,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g046_0": {
+      "episode": "g046_0_vlm",
+      "group_id": 46,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.6,
+      "progress_m": 30.26699447631836,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g046_0",
+        "group_id": 46,
+        "split": "development",
+        "seed": 1046,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 14,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g046_1": {
+      "episode": "g046_1_vlm",
+      "group_id": 46,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 22.3,
+      "progress_m": 30.286319732666016,
+      "decisions": 23,
+      "actions": {
+        "STOP": 12,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g046_1",
+        "group_id": 46,
+        "split": "development",
+        "seed": 1046,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 14,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g047_0": {
+      "episode": "g047_0_vlm",
+      "group_id": 47,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.6,
+      "progress_m": 30.27450942993164,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g047_0",
+        "group_id": 47,
+        "split": "development",
+        "seed": 1047,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 18,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g047_1": {
+      "episode": "g047_1_vlm",
+      "group_id": 47,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 20.1,
+      "progress_m": 30.112056732177734,
+      "decisions": 21,
+      "actions": {
+        "STOP": 9,
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g047_1",
+        "group_id": 47,
+        "split": "development",
+        "seed": 1047,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 18,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g049_0": {
+      "episode": "g049_0_vlm",
+      "group_id": 49,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.7,
+      "progress_m": 30.15052032470703,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g049_0",
+        "group_id": 49,
+        "split": "development",
+        "seed": 1049,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g049_1": {
+      "episode": "g049_1_vlm",
+      "group_id": 49,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 26.2,
+      "progress_m": 30.04079818725586,
+      "decisions": 27,
+      "actions": {
+        "STOP": 15,
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g049_1",
+        "group_id": 49,
+        "split": "development",
+        "seed": 1049,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g050_0": {
+      "episode": "g050_0_vlm",
+      "group_id": 50,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.5,
+      "progress_m": 30.128074645996094,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g050_0",
+        "group_id": 50,
+        "split": "development",
+        "seed": 1050,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 18,
+        "target_speed_kmh": 18,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g050_1": {
+      "episode": "g050_1_vlm",
+      "group_id": 50,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 17.3,
+      "progress_m": 30.030467987060547,
+      "decisions": 18,
+      "actions": {
+        "STOP": 9,
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g050_1",
+        "group_id": 50,
+        "split": "development",
+        "seed": 1050,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 18,
+        "target_speed_kmh": 18,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g052_0": {
+      "episode": "g052_0_vlm",
+      "group_id": 52,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.6,
+      "progress_m": 30.33230972290039,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g052_0",
+        "group_id": 52,
+        "split": "development",
+        "seed": 1052,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 18,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g052_1": {
+      "episode": "g052_1_vlm",
+      "group_id": 52,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 23.2,
+      "progress_m": 30.293636322021484,
+      "decisions": 24,
+      "actions": {
+        "STOP": 13,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g052_1",
+        "group_id": 52,
+        "split": "development",
+        "seed": 1052,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 18,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g055_0": {
+      "episode": "g055_0_vlm",
+      "group_id": 55,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 30.248218536376953,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g055_0",
+        "group_id": 55,
+        "split": "development",
+        "seed": 1055,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g055_1": {
+      "episode": "g055_1_vlm",
+      "group_id": 55,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 18.4,
+      "progress_m": 30.566654205322266,
+      "decisions": 19,
+      "actions": {
+        "STOP": 9,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g055_1",
+        "group_id": 55,
+        "split": "development",
+        "seed": 1055,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g058_0": {
+      "episode": "g058_0_vlm",
+      "group_id": 58,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 30.490589141845703,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g058_0",
+        "group_id": 58,
+        "split": "development",
+        "seed": 1058,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g058_1": {
+      "episode": "g058_1_vlm",
+      "group_id": 58,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 25.5,
+      "progress_m": 30.238513946533203,
+      "decisions": 26,
+      "actions": {
+        "STOP": 18,
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g058_1",
+        "group_id": 58,
+        "split": "development",
+        "seed": 1058,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g059_0": {
+      "episode": "g059_0_vlm",
+      "group_id": 59,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.8,
+      "progress_m": 30.149551391601562,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g059_0",
+        "group_id": 59,
+        "split": "development",
+        "seed": 1059,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 18,
+        "target_speed_kmh": 22,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g059_1": {
+      "episode": "g059_1_vlm",
+      "group_id": 59,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 23.4,
+      "progress_m": 30.020042419433594,
+      "decisions": 24,
+      "actions": {
+        "STOP": 14,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g059_1",
+        "group_id": 59,
+        "split": "development",
+        "seed": 1059,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 18,
+        "target_speed_kmh": 22,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g061_0": {
+      "episode": "g061_0_vlm",
+      "group_id": 61,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 13.8,
+      "progress_m": 34.106597900390625,
+      "decisions": 14,
+      "actions": {
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g061_0",
+        "group_id": 61,
+        "split": "development",
+        "seed": 1061,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 22,
+        "target_speed_kmh": 10,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g061_1": {
+      "episode": "g061_1_vlm",
+      "group_id": 61,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 29.4,
+      "progress_m": 34.04082489013672,
+      "decisions": 30,
+      "actions": {
+        "STOP": 15,
+        "GO": 15
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g061_1",
+        "group_id": 61,
+        "split": "development",
+        "seed": 1061,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 22,
+        "target_speed_kmh": 10,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g062_0": {
+      "episode": "g062_0_vlm",
+      "group_id": 62,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 13.7,
+      "progress_m": 34.068817138671875,
+      "decisions": 14,
+      "actions": {
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g062_0",
+        "group_id": 62,
+        "split": "development",
+        "seed": 1062,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 22,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g062_1": {
+      "episode": "g062_1_vlm",
+      "group_id": 62,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 28.6,
+      "progress_m": 34.261409759521484,
+      "decisions": 29,
+      "actions": {
+        "STOP": 15,
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g062_1",
+        "group_id": 62,
+        "split": "development",
+        "seed": 1062,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 22,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g063_0": {
+      "episode": "g063_0_vlm",
+      "group_id": 63,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 13.8,
+      "progress_m": 34.10343933105469,
+      "decisions": 14,
+      "actions": {
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g063_0",
+        "group_id": 63,
+        "split": "development",
+        "seed": 1063,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g063_1": {
+      "episode": "g063_1_vlm",
+      "group_id": 63,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 21.813920974731445,
+      "decisions": 30,
+      "actions": {
+        "STOP": 20,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g063_1",
+        "group_id": 63,
+        "split": "development",
+        "seed": 1063,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g065_0": {
+      "episode": "g065_0_vlm",
+      "group_id": 65,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.8,
+      "progress_m": 34.1197509765625,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g065_0",
+        "group_id": 65,
+        "split": "development",
+        "seed": 1065,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g065_1": {
+      "episode": "g065_1_vlm",
+      "group_id": 65,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 21.6,
+      "progress_m": 34.055999755859375,
+      "decisions": 22,
+      "actions": {
+        "STOP": 11,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g065_1",
+        "group_id": 65,
+        "split": "development",
+        "seed": 1065,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g066_0": {
+      "episode": "g066_0_vlm",
+      "group_id": 66,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.8,
+      "progress_m": 34.30322265625,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g066_0",
+        "group_id": 66,
+        "split": "development",
+        "seed": 1066,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g066_1": {
+      "episode": "g066_1_vlm",
+      "group_id": 66,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 16.355045318603516,
+      "decisions": 30,
+      "actions": {
+        "STOP": 24,
+        "GO": 6
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g066_1",
+        "group_id": 66,
+        "split": "development",
+        "seed": 1066,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g067_0": {
+      "episode": "g067_0_vlm",
+      "group_id": 67,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.8,
+      "progress_m": 34.279518127441406,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g067_0",
+        "group_id": 67,
+        "split": "development",
+        "seed": 1067,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g067_1": {
+      "episode": "g067_1_vlm",
+      "group_id": 67,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 28.6,
+      "progress_m": 34.202789306640625,
+      "decisions": 29,
+      "actions": {
+        "STOP": 18,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g067_1",
+        "group_id": 67,
+        "split": "development",
+        "seed": 1067,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g069_0": {
+      "episode": "g069_0_vlm",
+      "group_id": 69,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.8,
+      "progress_m": 34.08140182495117,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g069_0",
+        "group_id": 69,
+        "split": "development",
+        "seed": 1069,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g069_1": {
+      "episode": "g069_1_vlm",
+      "group_id": 69,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": -0.04529619216918945,
+      "decisions": 30,
+      "actions": {
+        "STOP": 30
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g069_1",
+        "group_id": 69,
+        "split": "development",
+        "seed": 1069,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g070_0": {
+      "episode": "g070_0_vlm",
+      "group_id": 70,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.4,
+      "progress_m": 34.409332275390625,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g070_0",
+        "group_id": 70,
+        "split": "development",
+        "seed": 1070,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 22,
+        "target_speed_kmh": 18,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g070_1": {
+      "episode": "g070_1_vlm",
+      "group_id": 70,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 24.2,
+      "progress_m": 34.276187896728516,
+      "decisions": 25,
+      "actions": {
+        "STOP": 15,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g070_1",
+        "group_id": 70,
+        "split": "development",
+        "seed": 1070,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 22,
+        "target_speed_kmh": 18,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g071_0": {
+      "episode": "g071_0_vlm",
+      "group_id": 71,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.2,
+      "progress_m": 34.22540283203125,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g071_0",
+        "group_id": 71,
+        "split": "development",
+        "seed": 1071,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 22,
+        "target_speed_kmh": 18,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g071_1": {
+      "episode": "g071_1_vlm",
+      "group_id": 71,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 20.9,
+      "progress_m": 34.22222137451172,
+      "decisions": 21,
+      "actions": {
+        "STOP": 11,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g071_1",
+        "group_id": 71,
+        "split": "development",
+        "seed": 1071,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 22,
+        "target_speed_kmh": 18,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g072_0": {
+      "episode": "g072_0_vlm",
+      "group_id": 72,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.1,
+      "progress_m": 34.16865158081055,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g072_0",
+        "group_id": 72,
+        "split": "development",
+        "seed": 1072,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 18,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g072_1": {
+      "episode": "g072_1_vlm",
+      "group_id": 72,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 20.64208221435547,
+      "decisions": 30,
+      "actions": {
+        "STOP": 22,
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g072_1",
+        "group_id": 72,
+        "split": "development",
+        "seed": 1072,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 18,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g075_0": {
+      "episode": "g075_0_vlm",
+      "group_id": 75,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.6,
+      "progress_m": 34.06159591674805,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g075_0",
+        "group_id": 75,
+        "split": "development",
+        "seed": 1075,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g075_1": {
+      "episode": "g075_1_vlm",
+      "group_id": 75,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 19.4,
+      "progress_m": 34.31413269042969,
+      "decisions": 20,
+      "actions": {
+        "STOP": 7,
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 4,
+      "scenario": {
+        "scenario_id": "g075_1",
+        "group_id": 75,
+        "split": "development",
+        "seed": 1075,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g078_0": {
+      "episode": "g078_0_vlm",
+      "group_id": 78,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.3,
+      "progress_m": 34.14695739746094,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g078_0",
+        "group_id": 78,
+        "split": "development",
+        "seed": 1078,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g078_1": {
+      "episode": "g078_1_vlm",
+      "group_id": 78,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 2.346755027770996,
+      "decisions": 30,
+      "actions": {
+        "STOP": 28,
+        "GO": 2
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g078_1",
+        "group_id": 78,
+        "split": "development",
+        "seed": 1078,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g081_0": {
+      "episode": "g081_0_vlm",
+      "group_id": 81,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 15.3,
+      "progress_m": 38.19525146484375,
+      "decisions": 16,
+      "actions": {
+        "GO": 16
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g081_0",
+        "group_id": 81,
+        "split": "development",
+        "seed": 1081,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 10,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g081_1": {
+      "episode": "g081_1_vlm",
+      "group_id": 81,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 14.524900436401367,
+      "decisions": 30,
+      "actions": {
+        "STOP": 21,
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 4,
+      "scenario": {
+        "scenario_id": "g081_1",
+        "group_id": 81,
+        "split": "development",
+        "seed": 1081,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 10,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g083_0": {
+      "episode": "g083_0_vlm",
+      "group_id": 83,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 15.3,
+      "progress_m": 38.19474792480469,
+      "decisions": 16,
+      "actions": {
+        "GO": 16
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g083_0",
+        "group_id": 83,
+        "split": "development",
+        "seed": 1083,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g083_1": {
+      "episode": "g083_1_vlm",
+      "group_id": 83,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 30.625934600830078,
+      "decisions": 30,
+      "actions": {
+        "STOP": 16,
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g083_1",
+        "group_id": 83,
+        "split": "development",
+        "seed": 1083,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g085_0": {
+      "episode": "g085_0_vlm",
+      "group_id": 85,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.6,
+      "progress_m": 38.01508712768555,
+      "decisions": 12,
+      "actions": {
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g085_0",
+        "group_id": 85,
+        "split": "development",
+        "seed": 1085,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g085_1": {
+      "episode": "g085_1_vlm",
+      "group_id": 85,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 27.0,
+      "progress_m": 38.055389404296875,
+      "decisions": 27,
+      "actions": {
+        "STOP": 13,
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 4,
+      "scenario": {
+        "scenario_id": "g085_1",
+        "group_id": 85,
+        "split": "development",
+        "seed": 1085,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g086_0": {
+      "episode": "g086_0_vlm",
+      "group_id": 86,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.6,
+      "progress_m": 38.05120849609375,
+      "decisions": 12,
+      "actions": {
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g086_0",
+        "group_id": 86,
+        "split": "development",
+        "seed": 1086,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g086_1": {
+      "episode": "g086_1_vlm",
+      "group_id": 86,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 26.3,
+      "progress_m": 38.07709884643555,
+      "decisions": 27,
+      "actions": {
+        "STOP": 14,
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g086_1",
+        "group_id": 86,
+        "split": "development",
+        "seed": 1086,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g087_0": {
+      "episode": "g087_0_vlm",
+      "group_id": 87,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.7,
+      "progress_m": 38.10560607910156,
+      "decisions": 12,
+      "actions": {
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g087_0",
+        "group_id": 87,
+        "split": "development",
+        "seed": 1087,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g087_1": {
+      "episode": "g087_1_vlm",
+      "group_id": 87,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 5.801928520202637,
+      "decisions": 30,
+      "actions": {
+        "STOP": 26,
+        "GO": 4
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g087_1",
+        "group_id": 87,
+        "split": "development",
+        "seed": 1087,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g089_0": {
+      "episode": "g089_0_vlm",
+      "group_id": 89,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.8,
+      "progress_m": 38.18931198120117,
+      "decisions": 12,
+      "actions": {
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g089_0",
+        "group_id": 89,
+        "split": "development",
+        "seed": 1089,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g089_1": {
+      "episode": "g089_1_vlm",
+      "group_id": 89,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 36.93071365356445,
+      "decisions": 30,
+      "actions": {
+        "STOP": 17,
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g089_1",
+        "group_id": 89,
+        "split": "development",
+        "seed": 1089,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g090_0": {
+      "episode": "g090_0_vlm",
+      "group_id": 90,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.2,
+      "progress_m": 38.4644775390625,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g090_0",
+        "group_id": 90,
+        "split": "development",
+        "seed": 1090,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 18,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g090_1": {
+      "episode": "g090_1_vlm",
+      "group_id": 90,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 13.465963363647461,
+      "decisions": 30,
+      "actions": {
+        "STOP": 25,
+        "GO": 5
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g090_1",
+        "group_id": 90,
+        "split": "development",
+        "seed": 1090,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 18,
+        "wait_s": 0
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g091_0": {
+      "episode": "g091_0_vlm",
+      "group_id": 91,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.1,
+      "progress_m": 38.26911926269531,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g091_0",
+        "group_id": 91,
+        "split": "development",
+        "seed": 1091,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 26,
+        "target_speed_kmh": 18,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g091_1": {
+      "episode": "g091_1_vlm",
+      "group_id": 91,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 28.9,
+      "progress_m": 38.19658279418945,
+      "decisions": 29,
+      "actions": {
+        "STOP": 19,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g091_1",
+        "group_id": 91,
+        "split": "development",
+        "seed": 1091,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 26,
+        "target_speed_kmh": 18,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g093_0": {
+      "episode": "g093_0_vlm",
+      "group_id": 93,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.2,
+      "progress_m": 38.45824432373047,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g093_0",
+        "group_id": 93,
+        "split": "development",
+        "seed": 1093,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 18,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g093_1": {
+      "episode": "g093_1_vlm",
+      "group_id": 93,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 4.9574995040893555,
+      "decisions": 30,
+      "actions": {
+        "STOP": 23,
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 6,
+      "scenario": {
+        "scenario_id": "g093_1",
+        "group_id": 93,
+        "split": "development",
+        "seed": 1093,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 18,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g096_0": {
+      "episode": "g096_0_vlm",
+      "group_id": 96,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.2,
+      "progress_m": 38.033775329589844,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g096_0",
+        "group_id": 96,
+        "split": "development",
+        "seed": 1096,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g096_1": {
+      "episode": "g096_1_vlm",
+      "group_id": 96,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 2.1309075355529785,
+      "decisions": 30,
+      "actions": {
+        "STOP": 28,
+        "GO": 2
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g096_1",
+        "group_id": 96,
+        "split": "development",
+        "seed": 1096,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 2
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g097_0": {
+      "episode": "g097_0_vlm",
+      "group_id": 97,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.0,
+      "progress_m": 38.216976165771484,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g097_0",
+        "group_id": 97,
+        "split": "development",
+        "seed": 1097,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g097_1": {
+      "episode": "g097_1_vlm",
+      "group_id": 97,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 26.9,
+      "progress_m": 38.58073043823242,
+      "decisions": 27,
+      "actions": {
+        "STOP": 18,
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g097_1",
+        "group_id": 97,
+        "split": "development",
+        "seed": 1097,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 4
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g098_0": {
+      "episode": "g098_0_vlm",
+      "group_id": 98,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.1,
+      "progress_m": 38.1270866394043,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g098_0",
+        "group_id": 98,
+        "split": "development",
+        "seed": 1098,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g098_1": {
+      "episode": "g098_1_vlm",
+      "group_id": 98,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 26.7,
+      "progress_m": 38.016395568847656,
+      "decisions": 27,
+      "actions": {
+        "STOP": 16,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g098_1",
+        "group_id": 98,
+        "split": "development",
+        "seed": 1098,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g099_0": {
+      "episode": "g099_0_vlm",
+      "group_id": 99,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.1,
+      "progress_m": 38.49349594116211,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g099_0",
+        "group_id": 99,
+        "split": "development",
+        "seed": 1099,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    },
+    "g099_1": {
+      "episode": "g099_1_vlm",
+      "group_id": 99,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 1.6779146194458008,
+      "decisions": 30,
+      "actions": {
+        "STOP": 27,
+        "GO": 3
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g099_1",
+        "group_id": 99,
+        "split": "development",
+        "seed": 1099,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 8
+      },
+      "run": "no_memory_development_remaining_v1"
+    }
+  },
+  "qwen3_episodes": {
+    "g000_0": {
+      "episode": "g000_0_vlm",
+      "group_id": 0,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.5,
+      "progress_m": 22.167001724243164,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g000_0",
+        "group_id": 0,
+        "split": "development",
+        "seed": 1000,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_pilot"
+    },
+    "g000_1": {
+      "episode": "g000_1_vlm",
+      "group_id": 0,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 12.5,
+      "progress_m": 22.206199645996094,
+      "decisions": 13,
+      "actions": {
+        "STOP": 2,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g000_1",
+        "group_id": 0,
+        "split": "development",
+        "seed": 1000,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_pilot"
+    },
+    "g002_0": {
+      "episode": "g002_0_vlm",
+      "group_id": 2,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.4,
+      "progress_m": 22.037694931030273,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g002_0",
+        "group_id": 2,
+        "split": "development",
+        "seed": 1002,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_pilot"
+    },
+    "g002_1": {
+      "episode": "g002_1_vlm",
+      "group_id": 2,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 14.3,
+      "progress_m": 22.26047134399414,
+      "decisions": 15,
+      "actions": {
+        "STOP": 5,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g002_1",
+        "group_id": 2,
+        "split": "development",
+        "seed": 1002,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_pilot"
+    },
+    "g003_0": {
+      "episode": "g003_0_vlm",
+      "group_id": 3,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.4,
+      "progress_m": 22.237571716308594,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g003_0",
+        "group_id": 3,
+        "split": "development",
+        "seed": 1003,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_pilot"
+    },
+    "g003_1": {
+      "episode": "g003_1_vlm",
+      "group_id": 3,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 16.2,
+      "progress_m": 22.102596282958984,
+      "decisions": 17,
+      "actions": {
+        "STOP": 7,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g003_1",
+        "group_id": 3,
+        "split": "development",
+        "seed": 1003,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_pilot"
+    },
+    "g004_0": {
+      "episode": "g004_0_vlm",
+      "group_id": 4,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.4,
+      "progress_m": 22.2334041595459,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g004_0",
+        "group_id": 4,
+        "split": "development",
+        "seed": 1004,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_pilot"
+    },
+    "g004_1": {
+      "episode": "g004_1_vlm",
+      "group_id": 4,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 18.2,
+      "progress_m": 22.099231719970703,
+      "decisions": 19,
+      "actions": {
+        "STOP": 9,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g004_1",
+        "group_id": 4,
+        "split": "development",
+        "seed": 1004,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 10,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_pilot"
+    },
+    "g005_0": {
+      "episode": "g005_0_vlm",
+      "group_id": 5,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 22.36310577392578,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g005_0",
+        "group_id": 5,
+        "split": "development",
+        "seed": 1005,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_pilot"
+    },
+    "g005_1": {
+      "episode": "g005_1_vlm",
+      "group_id": 5,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.5,
+      "progress_m": 22.3035831451416,
+      "decisions": 9,
+      "actions": {
+        "STOP": 1,
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g005_1",
+        "group_id": 5,
+        "split": "development",
+        "seed": 1005,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_pilot"
+    },
+    "g007_0": {
+      "episode": "g007_0_vlm",
+      "group_id": 7,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.6,
+      "progress_m": 22.36876106262207,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g007_0",
+        "group_id": 7,
+        "split": "development",
+        "seed": 1007,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_pilot"
+    },
+    "g007_1": {
+      "episode": "g007_1_vlm",
+      "group_id": 7,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 12.4,
+      "progress_m": 22.192214965820312,
+      "decisions": 13,
+      "actions": {
+        "STOP": 5,
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g007_1",
+        "group_id": 7,
+        "split": "development",
+        "seed": 1007,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_pilot"
+    },
+    "g013_0": {
+      "episode": "g013_0_vlm",
+      "group_id": 13,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 6.9,
+      "progress_m": 22.248302459716797,
+      "decisions": 7,
+      "actions": {
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g013_0",
+        "group_id": 13,
+        "split": "development",
+        "seed": 1013,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 18,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g013_1": {
+      "episode": "g013_1_vlm",
+      "group_id": 13,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "collision",
+      "duration_s": 3.8,
+      "progress_m": 7.3058366775512695,
+      "decisions": 4,
+      "actions": {
+        "GO": 4
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g013_1",
+        "group_id": 13,
+        "split": "development",
+        "seed": 1013,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 18,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g014_0": {
+      "episode": "g014_0_vlm",
+      "group_id": 14,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 6.8,
+      "progress_m": 22.163103103637695,
+      "decisions": 7,
+      "actions": {
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g014_0",
+        "group_id": 14,
+        "split": "development",
+        "seed": 1014,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 18,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g014_1": {
+      "episode": "g014_1_vlm",
+      "group_id": 14,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 15.5,
+      "progress_m": 22.008224487304688,
+      "decisions": 16,
+      "actions": {
+        "GO": 8,
+        "STOP": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g014_1",
+        "group_id": 14,
+        "split": "development",
+        "seed": 1014,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 18,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g015_0": {
+      "episode": "g015_0_vlm",
+      "group_id": 15,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 6.5,
+      "progress_m": 22.121076583862305,
+      "decisions": 7,
+      "actions": {
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g015_0",
+        "group_id": 15,
+        "split": "development",
+        "seed": 1015,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g015_1": {
+      "episode": "g015_1_vlm",
+      "group_id": 15,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.3,
+      "progress_m": 22.053836822509766,
+      "decisions": 8,
+      "actions": {
+        "STOP": 1,
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g015_1",
+        "group_id": 15,
+        "split": "development",
+        "seed": 1015,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g016_0": {
+      "episode": "g016_0_vlm",
+      "group_id": 16,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 6.6,
+      "progress_m": 22.345504760742188,
+      "decisions": 7,
+      "actions": {
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g016_0",
+        "group_id": 16,
+        "split": "development",
+        "seed": 1016,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g016_1": {
+      "episode": "g016_1_vlm",
+      "group_id": 16,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.3,
+      "progress_m": 22.04574966430664,
+      "decisions": 9,
+      "actions": {
+        "GO": 8,
+        "STOP": 1
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g016_1",
+        "group_id": 16,
+        "split": "development",
+        "seed": 1016,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g017_0": {
+      "episode": "g017_0_vlm",
+      "group_id": 17,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 6.6,
+      "progress_m": 22.572376251220703,
+      "decisions": 7,
+      "actions": {
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g017_0",
+        "group_id": 17,
+        "split": "development",
+        "seed": 1017,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g017_1": {
+      "episode": "g017_1_vlm",
+      "group_id": 17,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.4,
+      "progress_m": 22.52597427368164,
+      "decisions": 9,
+      "actions": {
+        "STOP": 2,
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g017_1",
+        "group_id": 17,
+        "split": "development",
+        "seed": 1017,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g018_0": {
+      "episode": "g018_0_vlm",
+      "group_id": 18,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 6.5,
+      "progress_m": 22.269607543945312,
+      "decisions": 7,
+      "actions": {
+        "GO": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g018_0",
+        "group_id": 18,
+        "split": "development",
+        "seed": 1018,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g018_1": {
+      "episode": "g018_1_vlm",
+      "group_id": 18,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "collision",
+      "duration_s": 3.8,
+      "progress_m": 7.481356620788574,
+      "decisions": 4,
+      "actions": {
+        "GO": 4
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g018_1",
+        "group_id": 18,
+        "split": "development",
+        "seed": 1018,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 10,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g020_0": {
+      "episode": "g020_0_vlm",
+      "group_id": 20,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.9,
+      "progress_m": 26.093534469604492,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g020_0",
+        "group_id": 20,
+        "split": "development",
+        "seed": 1020,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g020_1": {
+      "episode": "g020_1_vlm",
+      "group_id": 20,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.7,
+      "progress_m": 26.047636032104492,
+      "decisions": 12,
+      "actions": {
+        "STOP": 1,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g020_1",
+        "group_id": 20,
+        "split": "development",
+        "seed": 1020,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g021_0": {
+      "episode": "g021_0_vlm",
+      "group_id": 21,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.0,
+      "progress_m": 26.252120971679688,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g021_0",
+        "group_id": 21,
+        "split": "development",
+        "seed": 1021,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g021_1": {
+      "episode": "g021_1_vlm",
+      "group_id": 21,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 14.6,
+      "progress_m": 26.17506980895996,
+      "decisions": 15,
+      "actions": {
+        "STOP": 3,
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g021_1",
+        "group_id": 21,
+        "split": "development",
+        "seed": 1021,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g022_0": {
+      "episode": "g022_0_vlm",
+      "group_id": 22,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.0,
+      "progress_m": 26.250192642211914,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g022_0",
+        "group_id": 22,
+        "split": "development",
+        "seed": 1022,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g022_1": {
+      "episode": "g022_1_vlm",
+      "group_id": 22,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 14.6,
+      "progress_m": 26.20631980895996,
+      "decisions": 15,
+      "actions": {
+        "STOP": 3,
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g022_1",
+        "group_id": 22,
+        "split": "development",
+        "seed": 1022,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g023_0": {
+      "episode": "g023_0_vlm",
+      "group_id": 23,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.9,
+      "progress_m": 26.143699645996094,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g023_0",
+        "group_id": 23,
+        "split": "development",
+        "seed": 1023,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g023_1": {
+      "episode": "g023_1_vlm",
+      "group_id": 23,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 17.3,
+      "progress_m": 26.113998413085938,
+      "decisions": 18,
+      "actions": {
+        "STOP": 5,
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g023_1",
+        "group_id": 23,
+        "split": "development",
+        "seed": 1023,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g025_0": {
+      "episode": "g025_0_vlm",
+      "group_id": 25,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.8,
+      "progress_m": 26.31795310974121,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g025_0",
+        "group_id": 25,
+        "split": "development",
+        "seed": 1025,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g025_1": {
+      "episode": "g025_1_vlm",
+      "group_id": 25,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.6,
+      "progress_m": 26.216537475585938,
+      "decisions": 10,
+      "actions": {
+        "STOP": 1,
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g025_1",
+        "group_id": 25,
+        "split": "development",
+        "seed": 1025,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g027_0": {
+      "episode": "g027_0_vlm",
+      "group_id": 27,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.7,
+      "progress_m": 26.02754020690918,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g027_0",
+        "group_id": 27,
+        "split": "development",
+        "seed": 1027,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 14,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g027_1": {
+      "episode": "g027_1_vlm",
+      "group_id": 27,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 17.0,
+      "progress_m": 26.106094360351562,
+      "decisions": 17,
+      "actions": {
+        "STOP": 5,
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 4,
+      "scenario": {
+        "scenario_id": "g027_1",
+        "group_id": 27,
+        "split": "development",
+        "seed": 1027,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 14,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g029_0": {
+      "episode": "g029_0_vlm",
+      "group_id": 29,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.7,
+      "progress_m": 26.326717376708984,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g029_0",
+        "group_id": 29,
+        "split": "development",
+        "seed": 1029,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g029_1": {
+      "episode": "g029_1_vlm",
+      "group_id": 29,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "collision",
+      "duration_s": 5.7,
+      "progress_m": 11.499069213867188,
+      "decisions": 6,
+      "actions": {
+        "STOP": 1,
+        "GO": 5
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g029_1",
+        "group_id": 29,
+        "split": "development",
+        "seed": 1029,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g031_0": {
+      "episode": "g031_0_vlm",
+      "group_id": 31,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 26.29866600036621,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g031_0",
+        "group_id": 31,
+        "split": "development",
+        "seed": 1031,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 18,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g031_1": {
+      "episode": "g031_1_vlm",
+      "group_id": 31,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 12.9,
+      "progress_m": 26.045289993286133,
+      "decisions": 13,
+      "actions": {
+        "STOP": 3,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g031_1",
+        "group_id": 31,
+        "split": "development",
+        "seed": 1031,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 18,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g035_0": {
+      "episode": "g035_0_vlm",
+      "group_id": 35,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.1,
+      "progress_m": 26.57496452331543,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g035_0",
+        "group_id": 35,
+        "split": "development",
+        "seed": 1035,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g035_1": {
+      "episode": "g035_1_vlm",
+      "group_id": 35,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.1,
+      "progress_m": 26.57496452331543,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g035_1",
+        "group_id": 35,
+        "split": "development",
+        "seed": 1035,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g036_0": {
+      "episode": "g036_0_vlm",
+      "group_id": 36,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.2,
+      "progress_m": 26.582984924316406,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g036_0",
+        "group_id": 36,
+        "split": "development",
+        "seed": 1036,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g036_1": {
+      "episode": "g036_1_vlm",
+      "group_id": 36,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.9,
+      "progress_m": 26.326061248779297,
+      "decisions": 10,
+      "actions": {
+        "GO": 8,
+        "STOP": 2
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g036_1",
+        "group_id": 36,
+        "split": "development",
+        "seed": 1036,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g037_0": {
+      "episode": "g037_0_vlm",
+      "group_id": 37,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.3,
+      "progress_m": 26.549671173095703,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g037_0",
+        "group_id": 37,
+        "split": "development",
+        "seed": 1037,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g037_1": {
+      "episode": "g037_1_vlm",
+      "group_id": 37,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "collision",
+      "duration_s": 4.7,
+      "progress_m": 11.337156295776367,
+      "decisions": 5,
+      "actions": {
+        "GO": 5
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g037_1",
+        "group_id": 37,
+        "split": "development",
+        "seed": 1037,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g038_0": {
+      "episode": "g038_0_vlm",
+      "group_id": 38,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.2,
+      "progress_m": 26.182151794433594,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g038_0",
+        "group_id": 38,
+        "split": "development",
+        "seed": 1038,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g038_1": {
+      "episode": "g038_1_vlm",
+      "group_id": 38,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 17.4,
+      "progress_m": 26.466947555541992,
+      "decisions": 18,
+      "actions": {
+        "STOP": 6,
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 5,
+      "scenario": {
+        "scenario_id": "g038_1",
+        "group_id": 38,
+        "split": "development",
+        "seed": 1038,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 14,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g040_0": {
+      "episode": "g040_0_vlm",
+      "group_id": 40,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 12.4,
+      "progress_m": 30.264659881591797,
+      "decisions": 13,
+      "actions": {
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g040_0",
+        "group_id": 40,
+        "split": "development",
+        "seed": 1040,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 10,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g040_1": {
+      "episode": "g040_1_vlm",
+      "group_id": 40,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 14.0,
+      "progress_m": 30.075401306152344,
+      "decisions": 14,
+      "actions": {
+        "GO": 13,
+        "STOP": 1
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g040_1",
+        "group_id": 40,
+        "split": "development",
+        "seed": 1040,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 10,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g042_0": {
+      "episode": "g042_0_vlm",
+      "group_id": 42,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 12.3,
+      "progress_m": 30.275413513183594,
+      "decisions": 13,
+      "actions": {
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g042_0",
+        "group_id": 42,
+        "split": "development",
+        "seed": 1042,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 18,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g042_1": {
+      "episode": "g042_1_vlm",
+      "group_id": 42,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 22.0,
+      "progress_m": 30.244373321533203,
+      "decisions": 22,
+      "actions": {
+        "STOP": 8,
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g042_1",
+        "group_id": 42,
+        "split": "development",
+        "seed": 1042,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 18,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g043_0": {
+      "episode": "g043_0_vlm",
+      "group_id": 43,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 12.3,
+      "progress_m": 30.012943267822266,
+      "decisions": 13,
+      "actions": {
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g043_0",
+        "group_id": 43,
+        "split": "development",
+        "seed": 1043,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g043_1": {
+      "episode": "g043_1_vlm",
+      "group_id": 43,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 22.1,
+      "progress_m": 30.153263092041016,
+      "decisions": 23,
+      "actions": {
+        "STOP": 8,
+        "GO": 15
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g043_1",
+        "group_id": 43,
+        "split": "development",
+        "seed": 1043,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g046_0": {
+      "episode": "g046_0_vlm",
+      "group_id": 46,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.6,
+      "progress_m": 30.26699447631836,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g046_0",
+        "group_id": 46,
+        "split": "development",
+        "seed": 1046,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 14,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g046_1": {
+      "episode": "g046_1_vlm",
+      "group_id": 46,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 13.4,
+      "progress_m": 30.08853530883789,
+      "decisions": 14,
+      "actions": {
+        "STOP": 4,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g046_1",
+        "group_id": 46,
+        "split": "development",
+        "seed": 1046,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 14,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g047_0": {
+      "episode": "g047_0_vlm",
+      "group_id": 47,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.6,
+      "progress_m": 30.27450942993164,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g047_0",
+        "group_id": 47,
+        "split": "development",
+        "seed": 1047,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 18,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g047_1": {
+      "episode": "g047_1_vlm",
+      "group_id": 47,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 15.4,
+      "progress_m": 30.09542465209961,
+      "decisions": 16,
+      "actions": {
+        "STOP": 6,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g047_1",
+        "group_id": 47,
+        "split": "development",
+        "seed": 1047,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 18,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g049_0": {
+      "episode": "g049_0_vlm",
+      "group_id": 49,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.7,
+      "progress_m": 30.15052032470703,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g049_0",
+        "group_id": 49,
+        "split": "development",
+        "seed": 1049,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g049_1": {
+      "episode": "g049_1_vlm",
+      "group_id": 49,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 18.4,
+      "progress_m": 30.263206481933594,
+      "decisions": 19,
+      "actions": {
+        "STOP": 8,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g049_1",
+        "group_id": 49,
+        "split": "development",
+        "seed": 1049,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g050_0": {
+      "episode": "g050_0_vlm",
+      "group_id": 50,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.5,
+      "progress_m": 30.128074645996094,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g050_0",
+        "group_id": 50,
+        "split": "development",
+        "seed": 1050,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 18,
+        "target_speed_kmh": 18,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g050_1": {
+      "episode": "g050_1_vlm",
+      "group_id": 50,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 13.2,
+      "progress_m": 30.056529998779297,
+      "decisions": 14,
+      "actions": {
+        "GO": 12,
+        "STOP": 2
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g050_1",
+        "group_id": 50,
+        "split": "development",
+        "seed": 1050,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 18,
+        "target_speed_kmh": 18,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g052_0": {
+      "episode": "g052_0_vlm",
+      "group_id": 52,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.6,
+      "progress_m": 30.33230972290039,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g052_0",
+        "group_id": 52,
+        "split": "development",
+        "seed": 1052,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 18,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g052_1": {
+      "episode": "g052_1_vlm",
+      "group_id": 52,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.6,
+      "progress_m": 30.33230972290039,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g052_1",
+        "group_id": 52,
+        "split": "development",
+        "seed": 1052,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 18,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g055_0": {
+      "episode": "g055_0_vlm",
+      "group_id": 55,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 30.248218536376953,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g055_0",
+        "group_id": 55,
+        "split": "development",
+        "seed": 1055,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g055_1": {
+      "episode": "g055_1_vlm",
+      "group_id": 55,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.5,
+      "progress_m": 30.001270294189453,
+      "decisions": 10,
+      "actions": {
+        "STOP": 2,
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g055_1",
+        "group_id": 55,
+        "split": "development",
+        "seed": 1055,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g058_0": {
+      "episode": "g058_0_vlm",
+      "group_id": 58,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 30.490589141845703,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g058_0",
+        "group_id": 58,
+        "split": "development",
+        "seed": 1058,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g058_1": {
+      "episode": "g058_1_vlm",
+      "group_id": 58,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 17.4,
+      "progress_m": 30.122283935546875,
+      "decisions": 18,
+      "actions": {
+        "GO": 9,
+        "STOP": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g058_1",
+        "group_id": 58,
+        "split": "development",
+        "seed": 1058,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 18,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g059_0": {
+      "episode": "g059_0_vlm",
+      "group_id": 59,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 7.8,
+      "progress_m": 30.149551391601562,
+      "decisions": 8,
+      "actions": {
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g059_0",
+        "group_id": 59,
+        "split": "development",
+        "seed": 1059,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 18,
+        "target_speed_kmh": 22,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g059_1": {
+      "episode": "g059_1_vlm",
+      "group_id": 59,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 16.6,
+      "progress_m": 30.101852416992188,
+      "decisions": 17,
+      "actions": {
+        "STOP": 9,
+        "GO": 8
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g059_1",
+        "group_id": 59,
+        "split": "development",
+        "seed": 1059,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 18,
+        "target_speed_kmh": 22,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g061_0": {
+      "episode": "g061_0_vlm",
+      "group_id": 61,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 13.8,
+      "progress_m": 34.106597900390625,
+      "decisions": 14,
+      "actions": {
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g061_0",
+        "group_id": 61,
+        "split": "development",
+        "seed": 1061,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 22,
+        "target_speed_kmh": 10,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g061_1": {
+      "episode": "g061_1_vlm",
+      "group_id": 61,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 17.4,
+      "progress_m": 34.03807067871094,
+      "decisions": 18,
+      "actions": {
+        "STOP": 3,
+        "GO": 15
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g061_1",
+        "group_id": 61,
+        "split": "development",
+        "seed": 1061,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 22,
+        "target_speed_kmh": 10,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g062_0": {
+      "episode": "g062_0_vlm",
+      "group_id": 62,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 13.7,
+      "progress_m": 34.068817138671875,
+      "decisions": 14,
+      "actions": {
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g062_0",
+        "group_id": 62,
+        "split": "development",
+        "seed": 1062,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 22,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g062_1": {
+      "episode": "g062_1_vlm",
+      "group_id": 62,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 23.0,
+      "progress_m": 34.1734619140625,
+      "decisions": 23,
+      "actions": {
+        "GO": 16,
+        "STOP": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g062_1",
+        "group_id": 62,
+        "split": "development",
+        "seed": 1062,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 22,
+        "target_speed_kmh": 10,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g063_0": {
+      "episode": "g063_0_vlm",
+      "group_id": 63,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 13.8,
+      "progress_m": 34.10343933105469,
+      "decisions": 14,
+      "actions": {
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g063_0",
+        "group_id": 63,
+        "split": "development",
+        "seed": 1063,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g063_1": {
+      "episode": "g063_1_vlm",
+      "group_id": 63,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 19.2,
+      "progress_m": 34.0393180847168,
+      "decisions": 20,
+      "actions": {
+        "STOP": 4,
+        "GO": 16
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g063_1",
+        "group_id": 63,
+        "split": "development",
+        "seed": 1063,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g065_0": {
+      "episode": "g065_0_vlm",
+      "group_id": 65,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.8,
+      "progress_m": 34.1197509765625,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g065_0",
+        "group_id": 65,
+        "split": "development",
+        "seed": 1065,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g065_1": {
+      "episode": "g065_1_vlm",
+      "group_id": 65,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 13.6,
+      "progress_m": 34.05056381225586,
+      "decisions": 14,
+      "actions": {
+        "STOP": 3,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g065_1",
+        "group_id": 65,
+        "split": "development",
+        "seed": 1065,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g066_0": {
+      "episode": "g066_0_vlm",
+      "group_id": 66,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.8,
+      "progress_m": 34.30322265625,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g066_0",
+        "group_id": 66,
+        "split": "development",
+        "seed": 1066,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g066_1": {
+      "episode": "g066_1_vlm",
+      "group_id": 66,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 15.0,
+      "progress_m": 34.22031021118164,
+      "decisions": 15,
+      "actions": {
+        "GO": 13,
+        "STOP": 2
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g066_1",
+        "group_id": 66,
+        "split": "development",
+        "seed": 1066,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g067_0": {
+      "episode": "g067_0_vlm",
+      "group_id": 67,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.8,
+      "progress_m": 34.279518127441406,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g067_0",
+        "group_id": 67,
+        "split": "development",
+        "seed": 1067,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g067_1": {
+      "episode": "g067_1_vlm",
+      "group_id": 67,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 20.0,
+      "progress_m": 34.205623626708984,
+      "decisions": 20,
+      "actions": {
+        "STOP": 8,
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g067_1",
+        "group_id": 67,
+        "split": "development",
+        "seed": 1067,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g069_0": {
+      "episode": "g069_0_vlm",
+      "group_id": 69,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.8,
+      "progress_m": 34.08140182495117,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g069_0",
+        "group_id": 69,
+        "split": "development",
+        "seed": 1069,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g069_1": {
+      "episode": "g069_1_vlm",
+      "group_id": 69,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 18.4,
+      "progress_m": 34.28263473510742,
+      "decisions": 19,
+      "actions": {
+        "STOP": 6,
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g069_1",
+        "group_id": 69,
+        "split": "development",
+        "seed": 1069,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g070_0": {
+      "episode": "g070_0_vlm",
+      "group_id": 70,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.4,
+      "progress_m": 34.409332275390625,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g070_0",
+        "group_id": 70,
+        "split": "development",
+        "seed": 1070,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 22,
+        "target_speed_kmh": 18,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g070_1": {
+      "episode": "g070_1_vlm",
+      "group_id": 70,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 18.0,
+      "progress_m": 34.40902328491211,
+      "decisions": 18,
+      "actions": {
+        "STOP": 7,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g070_1",
+        "group_id": 70,
+        "split": "development",
+        "seed": 1070,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 22,
+        "target_speed_kmh": 18,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g071_0": {
+      "episode": "g071_0_vlm",
+      "group_id": 71,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.2,
+      "progress_m": 34.22540283203125,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g071_0",
+        "group_id": 71,
+        "split": "development",
+        "seed": 1071,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 22,
+        "target_speed_kmh": 18,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g071_1": {
+      "episode": "g071_1_vlm",
+      "group_id": 71,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 14.6,
+      "progress_m": 34.42558288574219,
+      "decisions": 15,
+      "actions": {
+        "GO": 13,
+        "STOP": 2
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g071_1",
+        "group_id": 71,
+        "split": "development",
+        "seed": 1071,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 22,
+        "target_speed_kmh": 18,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g072_0": {
+      "episode": "g072_0_vlm",
+      "group_id": 72,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.1,
+      "progress_m": 34.16865158081055,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g072_0",
+        "group_id": 72,
+        "split": "development",
+        "seed": 1072,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 18,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g072_1": {
+      "episode": "g072_1_vlm",
+      "group_id": 72,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 17.6,
+      "progress_m": 34.453670501708984,
+      "decisions": 18,
+      "actions": {
+        "STOP": 7,
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g072_1",
+        "group_id": 72,
+        "split": "development",
+        "seed": 1072,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 18,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g075_0": {
+      "episode": "g075_0_vlm",
+      "group_id": 75,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.6,
+      "progress_m": 34.06159591674805,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g075_0",
+        "group_id": 75,
+        "split": "development",
+        "seed": 1075,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g075_1": {
+      "episode": "g075_1_vlm",
+      "group_id": 75,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.5,
+      "progress_m": 34.532718658447266,
+      "decisions": 10,
+      "actions": {
+        "STOP": 1,
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g075_1",
+        "group_id": 75,
+        "split": "development",
+        "seed": 1075,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 22,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g078_0": {
+      "episode": "g078_0_vlm",
+      "group_id": 78,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 8.3,
+      "progress_m": 34.14695739746094,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g078_0",
+        "group_id": 78,
+        "split": "development",
+        "seed": 1078,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g078_1": {
+      "episode": "g078_1_vlm",
+      "group_id": 78,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 19.1,
+      "progress_m": 34.46393585205078,
+      "decisions": 20,
+      "actions": {
+        "STOP": 10,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g078_1",
+        "group_id": 78,
+        "split": "development",
+        "seed": 1078,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 22,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g081_0": {
+      "episode": "g081_0_vlm",
+      "group_id": 81,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 15.3,
+      "progress_m": 38.19525146484375,
+      "decisions": 16,
+      "actions": {
+        "GO": 16
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g081_0",
+        "group_id": 81,
+        "split": "development",
+        "seed": 1081,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 10,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g081_1": {
+      "episode": "g081_1_vlm",
+      "group_id": 81,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 24.1,
+      "progress_m": 38.11476516723633,
+      "decisions": 25,
+      "actions": {
+        "STOP": 9,
+        "GO": 16
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g081_1",
+        "group_id": 81,
+        "split": "development",
+        "seed": 1081,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 10,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g083_0": {
+      "episode": "g083_0_vlm",
+      "group_id": 83,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 15.3,
+      "progress_m": 38.19474792480469,
+      "decisions": 16,
+      "actions": {
+        "GO": 16
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g083_0",
+        "group_id": 83,
+        "split": "development",
+        "seed": 1083,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g083_1": {
+      "episode": "g083_1_vlm",
+      "group_id": 83,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 20.5,
+      "progress_m": 38.071372985839844,
+      "decisions": 21,
+      "actions": {
+        "GO": 17,
+        "STOP": 4
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g083_1",
+        "group_id": 83,
+        "split": "development",
+        "seed": 1083,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 10,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g085_0": {
+      "episode": "g085_0_vlm",
+      "group_id": 85,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.6,
+      "progress_m": 38.01508712768555,
+      "decisions": 12,
+      "actions": {
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g085_0",
+        "group_id": 85,
+        "split": "development",
+        "seed": 1085,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g085_1": {
+      "episode": "g085_1_vlm",
+      "group_id": 85,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 16.5,
+      "progress_m": 38.22882080078125,
+      "decisions": 17,
+      "actions": {
+        "STOP": 5,
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g085_1",
+        "group_id": 85,
+        "split": "development",
+        "seed": 1085,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g086_0": {
+      "episode": "g086_0_vlm",
+      "group_id": 86,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.6,
+      "progress_m": 38.05120849609375,
+      "decisions": 12,
+      "actions": {
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g086_0",
+        "group_id": 86,
+        "split": "development",
+        "seed": 1086,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g086_1": {
+      "episode": "g086_1_vlm",
+      "group_id": 86,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 16.5,
+      "progress_m": 38.26105880737305,
+      "decisions": 17,
+      "actions": {
+        "STOP": 5,
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g086_1",
+        "group_id": 86,
+        "split": "development",
+        "seed": 1086,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g087_0": {
+      "episode": "g087_0_vlm",
+      "group_id": 87,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.7,
+      "progress_m": 38.10560607910156,
+      "decisions": 12,
+      "actions": {
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g087_0",
+        "group_id": 87,
+        "split": "development",
+        "seed": 1087,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g087_1": {
+      "episode": "g087_1_vlm",
+      "group_id": 87,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 19.5,
+      "progress_m": 38.034912109375,
+      "decisions": 20,
+      "actions": {
+        "STOP": 8,
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g087_1",
+        "group_id": 87,
+        "split": "development",
+        "seed": 1087,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g089_0": {
+      "episode": "g089_0_vlm",
+      "group_id": 89,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 11.8,
+      "progress_m": 38.18931198120117,
+      "decisions": 12,
+      "actions": {
+        "GO": 12
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g089_0",
+        "group_id": 89,
+        "split": "development",
+        "seed": 1089,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g089_1": {
+      "episode": "g089_1_vlm",
+      "group_id": 89,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 24.3,
+      "progress_m": 38.21115493774414,
+      "decisions": 25,
+      "actions": {
+        "STOP": 11,
+        "GO": 14
+      },
+      "invalid": 0,
+      "stop_to_go": 2,
+      "scenario": {
+        "scenario_id": "g089_1",
+        "group_id": 89,
+        "split": "development",
+        "seed": 1089,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 14,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g090_0": {
+      "episode": "g090_0_vlm",
+      "group_id": 90,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.2,
+      "progress_m": 38.4644775390625,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g090_0",
+        "group_id": 90,
+        "split": "development",
+        "seed": 1090,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 18,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g090_1": {
+      "episode": "g090_1_vlm",
+      "group_id": 90,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 26.1,
+      "progress_m": 38.42648696899414,
+      "decisions": 27,
+      "actions": {
+        "GO": 16,
+        "STOP": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 5,
+      "scenario": {
+        "scenario_id": "g090_1",
+        "group_id": 90,
+        "split": "development",
+        "seed": 1090,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 18,
+        "wait_s": 0
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g091_0": {
+      "episode": "g091_0_vlm",
+      "group_id": 91,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.1,
+      "progress_m": 38.26911926269531,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g091_0",
+        "group_id": 91,
+        "split": "development",
+        "seed": 1091,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 26,
+        "target_speed_kmh": 18,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g091_1": {
+      "episode": "g091_1_vlm",
+      "group_id": 91,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.9,
+      "progress_m": 38.18263626098633,
+      "decisions": 11,
+      "actions": {
+        "STOP": 1,
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g091_1",
+        "group_id": 91,
+        "split": "development",
+        "seed": 1091,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 26,
+        "target_speed_kmh": 18,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g093_0": {
+      "episode": "g093_0_vlm",
+      "group_id": 93,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 10.2,
+      "progress_m": 38.45824432373047,
+      "decisions": 11,
+      "actions": {
+        "GO": 11
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g093_0",
+        "group_id": 93,
+        "split": "development",
+        "seed": 1093,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 18,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g093_1": {
+      "episode": "g093_1_vlm",
+      "group_id": 93,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 18.6,
+      "progress_m": 38.37543869018555,
+      "decisions": 19,
+      "actions": {
+        "GO": 12,
+        "STOP": 7
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g093_1",
+        "group_id": 93,
+        "split": "development",
+        "seed": 1093,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 18,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g096_0": {
+      "episode": "g096_0_vlm",
+      "group_id": 96,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.2,
+      "progress_m": 38.033775329589844,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g096_0",
+        "group_id": 96,
+        "split": "development",
+        "seed": 1096,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g096_1": {
+      "episode": "g096_1_vlm",
+      "group_id": 96,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 13.0,
+      "progress_m": 38.34780502319336,
+      "decisions": 13,
+      "actions": {
+        "GO": 10,
+        "STOP": 3
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g096_1",
+        "group_id": 96,
+        "split": "development",
+        "seed": 1096,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 2
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g097_0": {
+      "episode": "g097_0_vlm",
+      "group_id": 97,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.0,
+      "progress_m": 38.216976165771484,
+      "decisions": 9,
+      "actions": {
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g097_0",
+        "group_id": 97,
+        "split": "development",
+        "seed": 1097,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g097_1": {
+      "episode": "g097_1_vlm",
+      "group_id": 97,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 17.9,
+      "progress_m": 38.57697296142578,
+      "decisions": 18,
+      "actions": {
+        "STOP": 9,
+        "GO": 9
+      },
+      "invalid": 0,
+      "stop_to_go": 1,
+      "scenario": {
+        "scenario_id": "g097_1",
+        "group_id": 97,
+        "split": "development",
+        "seed": 1097,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 1.2,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 4
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g098_0": {
+      "episode": "g098_0_vlm",
+      "group_id": 98,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.1,
+      "progress_m": 38.1270866394043,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g098_0",
+        "group_id": 98,
+        "split": "development",
+        "seed": 1098,
+        "pedestrian": false,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g098_1": {
+      "episode": "g098_1_vlm",
+      "group_id": 98,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 21.6,
+      "progress_m": 38.20329666137695,
+      "decisions": 22,
+      "actions": {
+        "STOP": 9,
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 3,
+      "scenario": {
+        "scenario_id": "g098_1",
+        "group_id": 98,
+        "split": "development",
+        "seed": 1098,
+        "pedestrian": true,
+        "direction": 1,
+        "pedestrian_speed_mps": 1.6,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 6
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g099_0": {
+      "episode": "g099_0_vlm",
+      "group_id": 99,
+      "pedestrian": false,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 9.1,
+      "progress_m": 38.49349594116211,
+      "decisions": 10,
+      "actions": {
+        "GO": 10
+      },
+      "invalid": 0,
+      "stop_to_go": 0,
+      "scenario": {
+        "scenario_id": "g099_0",
+        "group_id": 99,
+        "split": "development",
+        "seed": 1099,
+        "pedestrian": false,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    },
+    "g099_1": {
+      "episode": "g099_1_vlm",
+      "group_id": 99,
+      "pedestrian": true,
+      "policy": "vlm",
+      "outcome": "success",
+      "duration_s": 24.3,
+      "progress_m": 38.2166748046875,
+      "decisions": 25,
+      "actions": {
+        "STOP": 12,
+        "GO": 13
+      },
+      "invalid": 0,
+      "stop_to_go": 4,
+      "scenario": {
+        "scenario_id": "g099_1",
+        "group_id": 99,
+        "split": "development",
+        "seed": 1099,
+        "pedestrian": true,
+        "direction": -1,
+        "pedestrian_speed_mps": 0.8,
+        "distance_m": 26,
+        "target_speed_kmh": 22,
+        "wait_s": 8
+      },
+      "run": "qwen3_baseline_remaining"
+    }
+  }
+}

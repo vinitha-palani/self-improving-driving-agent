@@ -60,3 +60,17 @@ terminal progress agreed within 0.001 m (collision physics can vary slightly).
 Re-running that experiment skipped all eight completed episodes after checksums.
 Two single-decision local VLM smoke episodes completed the image → worker → action
 → simulator → log path. These checks establish integration, not driving quality.
+
+## Qwen3 baseline
+
+`qwen3_pilot.json` and `qwen3_development_remaining.json` reproduce the same
+120 development scenarios with the original prompt and controller, using the pinned
+Qwen3-VL-4B-Instruct 4-bit checkpoint. The worker accepts an explicit model and
+revision; omitted arguments retain the original Qwen2.5 defaults. Offline loading
+requests inference files only, so absent model-card documentation does not prevent
+loading an otherwise complete local checkpoint.
+
+Changing worker source changes the run identity. Historical Qwen2.5 runs remain
+intact, but resuming them requires their recorded source version; do not rewrite
+their manifests to bypass that check. See `analysis/results/qwen3_driving_baseline.md`
+for the paired comparison. No validation or test runs were conducted.
