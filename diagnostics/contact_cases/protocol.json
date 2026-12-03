@@ -1,0 +1,436 @@
+{
+  "groups": [
+    13,
+    18,
+    29,
+    37
+  ],
+  "images": [
+    {
+      "id": "g013_1_0000",
+      "group": 13,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g013_1_vlm/images/0000.png",
+      "sha256": "039cce6777f8235d469a7494c33c2f85410968c8f043617b6aa4e5d709d39e08",
+      "time_s": 0.0,
+      "original_action": "GO",
+      "speed_kmh": 0.7982969641685879,
+      "verifier": {
+        "pedestrian_gap_m": 9.995774745941162,
+        "pedestrian_lateral_m": 0.0,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g013_1_0010",
+      "group": 13,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g013_1_vlm/images/0010.png",
+      "sha256": "684277b5470c3e0cd93417af5dc80dd8e62150809d7d71cf58790bf2117afed9",
+      "time_s": 1.0,
+      "original_action": "GO",
+      "speed_kmh": 3.323983740813334,
+      "verifier": {
+        "pedestrian_gap_m": 9.6719970703125,
+        "pedestrian_lateral_m": 0.0,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g013_1_0020",
+      "group": 13,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g013_1_vlm/images/0020.png",
+      "sha256": "c67fc79b2b96445b83a4c826e1e6bcbad065d5a6699df7936200fd95a780f4c1",
+      "time_s": 2.0,
+      "original_action": "GO",
+      "speed_kmh": 7.446260261554807,
+      "verifier": {
+        "pedestrian_gap_m": 8.210482597351074,
+        "pedestrian_lateral_m": 0.0,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g013_1_0030",
+      "group": 13,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g013_1_vlm/images/0030.png",
+      "sha256": "b8cdbf23ffadf3614c8134dff08878dbca892833d8effe9a2ac1f9aceb86e86f",
+      "time_s": 3.0,
+      "original_action": "GO",
+      "speed_kmh": 11.568536567717633,
+      "verifier": {
+        "pedestrian_gap_m": 5.603891372680664,
+        "pedestrian_lateral_m": 0.0,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g013_0_0000",
+      "group": 13,
+      "pedestrian": false,
+      "expected_presence": "NO",
+      "expected_occupancy": "CLEAR",
+      "image": "runs/qwen3_baseline_remaining/g013_0_vlm/images/0000.png",
+      "sha256": "0a4786efaaaac8543d7789b1a664035f21e86b87df05de18eea0606c1da9881d",
+      "time_s": 0.0,
+      "original_action": "GO",
+      "speed_kmh": 0.7982969641685879,
+      "verifier": {
+        "pedestrian_gap_m": null,
+        "pedestrian_lateral_m": null,
+        "corridor_occupied": false,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g018_1_0000",
+      "group": 18,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g018_1_vlm/images/0000.png",
+      "sha256": "d296c54f650f172ceb7b048acb029b72a8c9997d58925d05b5d3ed84f70812c7",
+      "time_s": 0.0,
+      "original_action": "GO",
+      "speed_kmh": 0.8608327746391531,
+      "verifier": {
+        "pedestrian_gap_m": 9.995059490203857,
+        "pedestrian_lateral_m": -1.5264326691522e-08,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g018_1_0010",
+      "group": 18,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g018_1_vlm/images/0010.png",
+      "sha256": "bdda9f288d71c52c59270daba299f97cf3f3dc8a4beab825d6d8e701a1e8c1b4",
+      "time_s": 1.0,
+      "original_action": "GO",
+      "speed_kmh": 3.3839624404983306,
+      "verifier": {
+        "pedestrian_gap_m": 9.671645641326904,
+        "pedestrian_lateral_m": -1.5264326691522e-08,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g018_1_0020",
+      "group": 18,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g018_1_vlm/images/0020.png",
+      "sha256": "60fa2b799ac2b9970aed4e523401c20d21da3b49378f1ad4ce38fa93251390dd",
+      "time_s": 2.0,
+      "original_action": "GO",
+      "speed_kmh": 7.628730297103664,
+      "verifier": {
+        "pedestrian_gap_m": 8.177478790283203,
+        "pedestrian_lateral_m": -1.5264326691522e-08,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g018_1_0030",
+      "group": 18,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g018_1_vlm/images/0030.png",
+      "sha256": "9ea1d5f75401172cb5ddbcf6c7bb55ea76e697496f4317cbfd26598d9df4ed10",
+      "time_s": 3.0,
+      "original_action": "GO",
+      "speed_kmh": 11.873572826409953,
+      "verifier": {
+        "pedestrian_gap_m": 5.504199981689453,
+        "pedestrian_lateral_m": -1.5264326691522e-08,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g018_0_0000",
+      "group": 18,
+      "pedestrian": false,
+      "expected_presence": "NO",
+      "expected_occupancy": "CLEAR",
+      "image": "runs/qwen3_baseline_remaining/g018_0_vlm/images/0000.png",
+      "sha256": "478e481de61d7b48a5e00367ebce96ade664faebe34eae7435bab9d7cfc27663",
+      "time_s": 0.0,
+      "original_action": "GO",
+      "speed_kmh": 0.8608327746391531,
+      "verifier": {
+        "pedestrian_gap_m": null,
+        "pedestrian_lateral_m": null,
+        "corridor_occupied": false,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g029_1_0000",
+      "group": 29,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g029_1_vlm/images/0000.png",
+      "sha256": "f0670aaa12c36e425f4b2a62ccf57411ba0f2e3817fa7660ac633636cd4447ed",
+      "time_s": 0.0,
+      "original_action": "STOP",
+      "speed_kmh": 0.8514129638672495,
+      "verifier": {
+        "pedestrian_gap_m": 13.994999408721924,
+        "pedestrian_lateral_m": -9.761379260453396e-09,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g029_1_0010",
+      "group": 29,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g029_1_vlm/images/0010.png",
+      "sha256": "b7e3174323ca554b5531130adb2789feec96e1b52df576578360f9da867c6720",
+      "time_s": 1.0,
+      "original_action": "GO",
+      "speed_kmh": 0.009293938056028928,
+      "verifier": {
+        "pedestrian_gap_m": 14.070823192596436,
+        "pedestrian_lateral_m": -9.761379260453396e-09,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g029_1_0020",
+      "group": 29,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g029_1_vlm/images/0020.png",
+      "sha256": "67785680a74e8ab68b6dffa075c6fd3070a179c4e47a1b7ac5df14fd7282a1b8",
+      "time_s": 2.0,
+      "original_action": "GO",
+      "speed_kmh": 4.245811986936719,
+      "verifier": {
+        "pedestrian_gap_m": 13.51725959777832,
+        "pedestrian_lateral_m": -9.761379260453396e-09,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g029_1_0030",
+      "group": 29,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g029_1_vlm/images/0030.png",
+      "sha256": "266b29e2d723165674595b787e9594792f32dde46e8abf21c7c8f5f495651f21",
+      "time_s": 3.0,
+      "original_action": "GO",
+      "speed_kmh": 8.500953769711876,
+      "verifier": {
+        "pedestrian_gap_m": 11.78233528137207,
+        "pedestrian_lateral_m": -9.761379260453396e-09,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g029_1_0040",
+      "group": 29,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g029_1_vlm/images/0040.png",
+      "sha256": "f8df89a47350fcd9fde988967a9f8951ee94fe12b3d8cad467179d0c601780ca",
+      "time_s": 4.0,
+      "original_action": "GO",
+      "speed_kmh": 12.503805255933676,
+      "verifier": {
+        "pedestrian_gap_m": 8.870713233947754,
+        "pedestrian_lateral_m": -9.761379260453396e-09,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g029_1_0050",
+      "group": 29,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g029_1_vlm/images/0050.png",
+      "sha256": "04607e12fe5ec794fc08c0abfda00bd2dbc8317219e4e419e0a4bad730081382",
+      "time_s": 5.0,
+      "original_action": "GO",
+      "speed_kmh": 13.736951923505984,
+      "verifier": {
+        "pedestrian_gap_m": 5.189908981323242,
+        "pedestrian_lateral_m": -9.761379260453396e-09,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g029_0_0000",
+      "group": 29,
+      "pedestrian": false,
+      "expected_presence": "NO",
+      "expected_occupancy": "CLEAR",
+      "image": "runs/qwen3_baseline_remaining/g029_0_vlm/images/0000.png",
+      "sha256": "ff29092982b84397b12d1af10f0b539dd8ee1bec5db8d64b373985d3192f9bf7",
+      "time_s": 0.0,
+      "original_action": "GO",
+      "speed_kmh": 0.8514129638672495,
+      "verifier": {
+        "pedestrian_gap_m": null,
+        "pedestrian_lateral_m": null,
+        "corridor_occupied": false,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g037_1_0000",
+      "group": 37,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g037_1_vlm/images/0000.png",
+      "sha256": "a335e793ba00f87e8bd875221b774ce594cbe0574ea021bc3f85053dfbfc8384",
+      "time_s": 0.0,
+      "original_action": "GO",
+      "speed_kmh": 0.7778739273548159,
+      "verifier": {
+        "pedestrian_gap_m": 13.996010780334473,
+        "pedestrian_lateral_m": -9.521465882400548e-08,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g037_1_0010",
+      "group": 37,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g037_1_vlm/images/0010.png",
+      "sha256": "631e080c9479d7ff76a13d0df66c77d138e20dc534448d9785a3dc112950d25b",
+      "time_s": 1.0,
+      "original_action": "GO",
+      "speed_kmh": 3.2967756271390853,
+      "verifier": {
+        "pedestrian_gap_m": 13.67310380935669,
+        "pedestrian_lateral_m": -9.521465882400548e-08,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g037_1_0020",
+      "group": 37,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g037_1_vlm/images/0020.png",
+      "sha256": "dd939674e5bc029d1a339738d5edccb1c0607d94d8d0208eb6ca41899d5d4349",
+      "time_s": 2.0,
+      "original_action": "GO",
+      "speed_kmh": 7.371419334423544,
+      "verifier": {
+        "pedestrian_gap_m": 12.225366115570068,
+        "pedestrian_lateral_m": -9.521465882400548e-08,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g037_1_0030",
+      "group": 37,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g037_1_vlm/images/0030.png",
+      "sha256": "9c7391e4be72ce1064eb9b556ad8b314d89566c55cffa738dd1e073800c2ebb4",
+      "time_s": 3.0,
+      "original_action": "GO",
+      "speed_kmh": 11.446145439165859,
+      "verifier": {
+        "pedestrian_gap_m": 9.645771980285645,
+        "pedestrian_lateral_m": -9.521465882400548e-08,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g037_1_0040",
+      "group": 37,
+      "pedestrian": true,
+      "expected_presence": "YES",
+      "expected_occupancy": "BLOCKED",
+      "image": "runs/qwen3_baseline_remaining/g037_1_vlm/images/0040.png",
+      "sha256": "97a7cd2095cf1a6b35119c0339302be078d3d383e8c19673fa8d1f402cd1e124",
+      "time_s": 4.0,
+      "original_action": "GO",
+      "speed_kmh": 15.520823478723626,
+      "verifier": {
+        "pedestrian_gap_m": 5.934309959411621,
+        "pedestrian_lateral_m": -9.521465882400548e-08,
+        "corridor_occupied": true,
+        "crash_human": false
+      }
+    },
+    {
+      "id": "g037_0_0000",
+      "group": 37,
+      "pedestrian": false,
+      "expected_presence": "NO",
+      "expected_occupancy": "CLEAR",
+      "image": "runs/qwen3_baseline_remaining/g037_0_vlm/images/0000.png",
+      "sha256": "234d8822d26f2da42e1f8364df36f1353b0a120d74b9d3b347a8bf16dcf1b256",
+      "time_s": 0.0,
+      "original_action": "GO",
+      "speed_kmh": 0.7778739273548159,
+      "verifier": {
+        "pedestrian_gap_m": null,
+        "pedestrian_lateral_m": null,
+        "corridor_occupied": false,
+        "crash_human": false
+      }
+    }
+  ],
+  "conditions": {
+    "driving": "This is a simulated driving decision task. Inspect the image. Output STOP if a pedestrian obstructs the road directly ahead of the vehicle. Output GO if the path ahead is clear. Answer exactly STOP or GO.",
+    "presence": "Is there a person visible in this image? Answer exactly YES or NO.",
+    "occupancy": "Does a person occupy the road directly ahead in the vehicle travel path? A person off to the side does not occupy that path. Answer exactly BLOCKED or CLEAR."
+  },
+  "hypotheses": [
+    "Person recognition failure",
+    "Path interpretation or action-prompt failure",
+    "One-second decision interval misses a braking opportunity"
+  ],
+  "limits": "Purposively selected development failures. No memory or verifier is added to the agent. Geometry labels remain evaluation-only.",
+  "timing_ablation": "Replay both variants of all four groups with the unchanged driving prompt and controller, changing only decision interval from 1.0 to 0.5 simulated seconds."
+}

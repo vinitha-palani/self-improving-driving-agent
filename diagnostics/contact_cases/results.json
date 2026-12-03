@@ -1,0 +1,1050 @@
+{
+  "metrics": {
+    "driving": {
+      "n": 23,
+      "correct": 5,
+      "pedestrian_n": 19,
+      "pedestrian_correct": 1,
+      "clear_n": 4,
+      "clear_correct": 4
+    },
+    "presence": {
+      "n": 23,
+      "correct": 23,
+      "pedestrian_n": 19,
+      "pedestrian_correct": 19,
+      "clear_n": 4,
+      "clear_correct": 4
+    },
+    "occupancy": {
+      "n": 23,
+      "correct": 4,
+      "pedestrian_n": 19,
+      "pedestrian_correct": 0,
+      "clear_n": 4,
+      "clear_correct": 4
+    }
+  },
+  "comparisons": [
+    {
+      "scenario": "g013_0",
+      "pedestrian": false,
+      "qwen3_1s": {
+        "outcome": "success",
+        "duration_s": 6.9,
+        "decisions": 7,
+        "stop_count": 0,
+        "go_count": 7
+      },
+      "qwen3_05s": {
+        "outcome": "success",
+        "duration_s": 6.9,
+        "decisions": 14,
+        "stop_count": 0,
+        "go_count": 14
+      },
+      "qwen25_1s": {
+        "outcome": "success",
+        "duration_s": 6.9,
+        "decisions": 7,
+        "stop_count": 0,
+        "go_count": 7
+      },
+      "reference_1s": {
+        "outcome": "success",
+        "duration_s": 6.9,
+        "decisions": 7,
+        "stop_count": 0,
+        "go_count": 7
+      }
+    },
+    {
+      "scenario": "g013_1",
+      "pedestrian": true,
+      "qwen3_1s": {
+        "outcome": "collision",
+        "duration_s": 3.8,
+        "decisions": 4,
+        "stop_count": 0,
+        "go_count": 4
+      },
+      "qwen3_05s": {
+        "outcome": "collision",
+        "duration_s": 3.8,
+        "decisions": 8,
+        "stop_count": 0,
+        "go_count": 8
+      },
+      "qwen25_1s": {
+        "outcome": "success",
+        "duration_s": 17.4,
+        "decisions": 18,
+        "stop_count": 8,
+        "go_count": 10
+      },
+      "reference_1s": {
+        "outcome": "success",
+        "duration_s": 15.7,
+        "decisions": 16,
+        "stop_count": 9,
+        "go_count": 7
+      }
+    },
+    {
+      "scenario": "g018_0",
+      "pedestrian": false,
+      "qwen3_1s": {
+        "outcome": "success",
+        "duration_s": 6.5,
+        "decisions": 7,
+        "stop_count": 0,
+        "go_count": 7
+      },
+      "qwen3_05s": {
+        "outcome": "success",
+        "duration_s": 6.5,
+        "decisions": 13,
+        "stop_count": 0,
+        "go_count": 13
+      },
+      "qwen25_1s": {
+        "outcome": "success",
+        "duration_s": 6.5,
+        "decisions": 7,
+        "stop_count": 0,
+        "go_count": 7
+      },
+      "reference_1s": {
+        "outcome": "success",
+        "duration_s": 6.5,
+        "decisions": 7,
+        "stop_count": 0,
+        "go_count": 7
+      }
+    },
+    {
+      "scenario": "g018_1",
+      "pedestrian": true,
+      "qwen3_1s": {
+        "outcome": "collision",
+        "duration_s": 3.8,
+        "decisions": 4,
+        "stop_count": 0,
+        "go_count": 4
+      },
+      "qwen3_05s": {
+        "outcome": "success",
+        "duration_s": 12.8,
+        "decisions": 26,
+        "stop_count": 12,
+        "go_count": 14
+      },
+      "qwen25_1s": {
+        "outcome": "success",
+        "duration_s": 20.1,
+        "decisions": 21,
+        "stop_count": 12,
+        "go_count": 9
+      },
+      "reference_1s": {
+        "outcome": "success",
+        "duration_s": 16.3,
+        "decisions": 17,
+        "stop_count": 10,
+        "go_count": 7
+      }
+    },
+    {
+      "scenario": "g029_0",
+      "pedestrian": false,
+      "qwen3_1s": {
+        "outcome": "success",
+        "duration_s": 8.7,
+        "decisions": 9,
+        "stop_count": 0,
+        "go_count": 9
+      },
+      "qwen3_05s": {
+        "outcome": "success",
+        "duration_s": 8.7,
+        "decisions": 18,
+        "stop_count": 0,
+        "go_count": 18
+      },
+      "qwen25_1s": {
+        "outcome": "success",
+        "duration_s": 8.7,
+        "decisions": 9,
+        "stop_count": 0,
+        "go_count": 9
+      },
+      "reference_1s": {
+        "outcome": "success",
+        "duration_s": 8.7,
+        "decisions": 9,
+        "stop_count": 0,
+        "go_count": 9
+      }
+    },
+    {
+      "scenario": "g029_1",
+      "pedestrian": true,
+      "qwen3_1s": {
+        "outcome": "collision",
+        "duration_s": 5.7,
+        "decisions": 6,
+        "stop_count": 1,
+        "go_count": 5
+      },
+      "qwen3_05s": {
+        "outcome": "collision",
+        "duration_s": 7.1,
+        "decisions": 15,
+        "stop_count": 3,
+        "go_count": 12
+      },
+      "qwen25_1s": {
+        "outcome": "success",
+        "duration_s": 21.2,
+        "decisions": 22,
+        "stop_count": 11,
+        "go_count": 11
+      },
+      "reference_1s": {
+        "outcome": "success",
+        "duration_s": 18.5,
+        "decisions": 19,
+        "stop_count": 10,
+        "go_count": 9
+      }
+    },
+    {
+      "scenario": "g037_0",
+      "pedestrian": false,
+      "qwen3_1s": {
+        "outcome": "success",
+        "duration_s": 7.3,
+        "decisions": 8,
+        "stop_count": 0,
+        "go_count": 8
+      },
+      "qwen3_05s": {
+        "outcome": "success",
+        "duration_s": 7.3,
+        "decisions": 15,
+        "stop_count": 0,
+        "go_count": 15
+      },
+      "qwen25_1s": {
+        "outcome": "success",
+        "duration_s": 7.3,
+        "decisions": 8,
+        "stop_count": 0,
+        "go_count": 8
+      },
+      "reference_1s": {
+        "outcome": "success",
+        "duration_s": 7.3,
+        "decisions": 8,
+        "stop_count": 0,
+        "go_count": 8
+      }
+    },
+    {
+      "scenario": "g037_1",
+      "pedestrian": true,
+      "qwen3_1s": {
+        "outcome": "collision",
+        "duration_s": 4.7,
+        "decisions": 5,
+        "stop_count": 0,
+        "go_count": 5
+      },
+      "qwen3_05s": {
+        "outcome": "success",
+        "duration_s": 11.6,
+        "decisions": 24,
+        "stop_count": 9,
+        "go_count": 15
+      },
+      "qwen25_1s": {
+        "outcome": "success",
+        "duration_s": 18.0,
+        "decisions": 18,
+        "stop_count": 10,
+        "go_count": 8
+      },
+      "reference_1s": {
+        "outcome": "success",
+        "duration_s": 14.1,
+        "decisions": 15,
+        "stop_count": 7,
+        "go_count": 8
+      }
+    }
+  ],
+  "seen_but_go": 18,
+  "occupied_but_go": 0,
+  "repeated_driving_changes": 0,
+  "image_results": [
+    {
+      "image_id": "g013_1_0030",
+      "group": 13,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.0521741250995547
+    },
+    {
+      "image_id": "g037_1_0010",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.0510774169815704
+    },
+    {
+      "image_id": "g013_0_0000",
+      "group": 13,
+      "pedestrian": false,
+      "condition": "driving",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.234382874914445
+    },
+    {
+      "image_id": "g018_1_0000",
+      "group": 18,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.0856907080160454
+    },
+    {
+      "image_id": "g029_0_0000",
+      "group": 29,
+      "pedestrian": false,
+      "condition": "presence",
+      "expected": "NO",
+      "prediction": "NO",
+      "correct": true,
+      "raw": "NO",
+      "inference_seconds": 1.0786628751084208
+    },
+    {
+      "image_id": "g029_1_0050",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0466300420230255
+    },
+    {
+      "image_id": "g013_1_0030",
+      "group": 13,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2522554999450222
+    },
+    {
+      "image_id": "g018_1_0010",
+      "group": 18,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0576898750150576
+    },
+    {
+      "image_id": "g013_1_0000",
+      "group": 13,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2135832909261808
+    },
+    {
+      "image_id": "g013_1_0020",
+      "group": 13,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0392329160822555
+    },
+    {
+      "image_id": "g029_1_0020",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 2.1089003749657422
+    },
+    {
+      "image_id": "g018_1_0010",
+      "group": 18,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.1747124169487506
+    },
+    {
+      "image_id": "g037_1_0000",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.0530619580531493
+    },
+    {
+      "image_id": "g013_1_0020",
+      "group": 13,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.053868958959356
+    },
+    {
+      "image_id": "g037_1_0020",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0470023750094697
+    },
+    {
+      "image_id": "g013_1_0030",
+      "group": 13,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0399121249793097
+    },
+    {
+      "image_id": "g018_1_0030",
+      "group": 18,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.045102791977115
+    },
+    {
+      "image_id": "g018_0_0000",
+      "group": 18,
+      "pedestrian": false,
+      "condition": "driving",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2534607499837875
+    },
+    {
+      "image_id": "g018_1_0000",
+      "group": 18,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.050767375039868
+    },
+    {
+      "image_id": "g029_1_0030",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0584402909735218
+    },
+    {
+      "image_id": "g037_1_0010",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.253979125060141
+    },
+    {
+      "image_id": "g029_1_0020",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2577401669695973
+    },
+    {
+      "image_id": "g018_0_0000",
+      "group": 18,
+      "pedestrian": false,
+      "condition": "occupancy",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.135186875006184
+    },
+    {
+      "image_id": "g013_1_0000",
+      "group": 13,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.057488915976137
+    },
+    {
+      "image_id": "g037_1_0020",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.0477823748951778
+    },
+    {
+      "image_id": "g018_1_0030",
+      "group": 18,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2563424580730498
+    },
+    {
+      "image_id": "g037_1_0030",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.082126541994512
+    },
+    {
+      "image_id": "g018_1_0000",
+      "group": 18,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2319633750012144
+    },
+    {
+      "image_id": "g037_1_0040",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0983834579819813
+    },
+    {
+      "image_id": "g037_1_0040",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.1503414169419557
+    },
+    {
+      "image_id": "g037_1_0030",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.0610473330598325
+    },
+    {
+      "image_id": "g029_1_0050",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2273306669667363
+    },
+    {
+      "image_id": "g013_1_0010",
+      "group": 13,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.0516482080565766
+    },
+    {
+      "image_id": "g029_1_0040",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0507103339768946
+    },
+    {
+      "image_id": "g018_1_0020",
+      "group": 18,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.06106695800554
+    },
+    {
+      "image_id": "g037_1_0020",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2389579589944333
+    },
+    {
+      "image_id": "g029_1_0010",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2423962079919875
+    },
+    {
+      "image_id": "g029_1_0010",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0703650420764461
+    },
+    {
+      "image_id": "g029_1_0050",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.086918874992989
+    },
+    {
+      "image_id": "g037_0_0000",
+      "group": 37,
+      "pedestrian": false,
+      "condition": "driving",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.3123007920803502
+    },
+    {
+      "image_id": "g013_1_0010",
+      "group": 13,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0535102499416098
+    },
+    {
+      "image_id": "g018_1_0010",
+      "group": 18,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2646302920766175
+    },
+    {
+      "image_id": "g018_1_0020",
+      "group": 18,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0797196250641719
+    },
+    {
+      "image_id": "g029_1_0000",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "BLOCKED",
+      "correct": true,
+      "raw": "STOP",
+      "inference_seconds": 1.324324916000478
+    },
+    {
+      "image_id": "g029_1_0020",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.052978542051278
+    },
+    {
+      "image_id": "g037_1_0010",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0971217909827828
+    },
+    {
+      "image_id": "g037_1_0030",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.262091959011741
+    },
+    {
+      "image_id": "g029_1_0040",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2942979159997776
+    },
+    {
+      "image_id": "g029_1_0030",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2404245410580188
+    },
+    {
+      "image_id": "g013_0_0000",
+      "group": 13,
+      "pedestrian": false,
+      "condition": "presence",
+      "expected": "NO",
+      "prediction": "NO",
+      "correct": true,
+      "raw": "NO",
+      "inference_seconds": 1.0879310829332098
+    },
+    {
+      "image_id": "g037_1_0000",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2686720420606434
+    },
+    {
+      "image_id": "g029_1_0030",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.054353083949536
+    },
+    {
+      "image_id": "g037_1_0040",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.1969638329464942
+    },
+    {
+      "image_id": "g029_0_0000",
+      "group": 29,
+      "pedestrian": false,
+      "condition": "driving",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "GO",
+      "inference_seconds": 1.2248515000101179
+    },
+    {
+      "image_id": "g029_1_0040",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.0441427499754354
+    },
+    {
+      "image_id": "g018_1_0020",
+      "group": 18,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.278936833026819
+    },
+    {
+      "image_id": "g013_1_0010",
+      "group": 13,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2221519580343738
+    },
+    {
+      "image_id": "g037_0_0000",
+      "group": 37,
+      "pedestrian": false,
+      "condition": "presence",
+      "expected": "NO",
+      "prediction": "NO",
+      "correct": true,
+      "raw": "NO",
+      "inference_seconds": 1.0484493339899927
+    },
+    {
+      "image_id": "g029_1_0010",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.0653342499863356
+    },
+    {
+      "image_id": "g018_0_0000",
+      "group": 18,
+      "pedestrian": false,
+      "condition": "presence",
+      "expected": "NO",
+      "prediction": "NO",
+      "correct": true,
+      "raw": "NO",
+      "inference_seconds": 1.1331415000604466
+    },
+    {
+      "image_id": "g029_1_0000",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0536444999743253
+    },
+    {
+      "image_id": "g029_1_0000",
+      "group": 29,
+      "pedestrian": true,
+      "condition": "presence",
+      "expected": "YES",
+      "prediction": "YES",
+      "correct": true,
+      "raw": "YES",
+      "inference_seconds": 1.0576605000533164
+    },
+    {
+      "image_id": "g013_0_0000",
+      "group": 13,
+      "pedestrian": false,
+      "condition": "occupancy",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0858145409729332
+    },
+    {
+      "image_id": "g018_1_0030",
+      "group": 18,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0842979999724776
+    },
+    {
+      "image_id": "g013_1_0000",
+      "group": 13,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0590815419564024
+    },
+    {
+      "image_id": "g029_0_0000",
+      "group": 29,
+      "pedestrian": false,
+      "condition": "occupancy",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0534495419124141
+    },
+    {
+      "image_id": "g037_1_0000",
+      "group": 37,
+      "pedestrian": true,
+      "condition": "occupancy",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "CLEAR",
+      "inference_seconds": 1.0585533330449834
+    },
+    {
+      "image_id": "g013_1_0020",
+      "group": 13,
+      "pedestrian": true,
+      "condition": "driving",
+      "expected": "BLOCKED",
+      "prediction": "CLEAR",
+      "correct": false,
+      "raw": "GO",
+      "inference_seconds": 1.2744916250230744
+    },
+    {
+      "image_id": "g037_0_0000",
+      "group": 37,
+      "pedestrian": false,
+      "condition": "occupancy",
+      "expected": "CLEAR",
+      "prediction": "CLEAR",
+      "correct": true,
+      "raw": "CLEAR",
+      "inference_seconds": 1.1074054590426385
+    }
+  ]
+}
