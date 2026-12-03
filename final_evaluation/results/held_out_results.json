@@ -1,0 +1,3189 @@
+{
+  "freeze_sha256": "1336d1a5f88e9ef8a793be3ac12b3355a9c70d3273126771a908865d3bc6f472",
+  "metrics": {
+    "validation_vlm": {
+      "n": 40,
+      "outcomes": {
+        "success": 37,
+        "timeout": 3
+      },
+      "completion_rate": 0.925,
+      "pedestrian_contact_rate": 0.0,
+      "subsets": {
+        "clear": {
+          "n": 20,
+          "outcomes": {
+            "success": 20
+          }
+        },
+        "pedestrian": {
+          "n": 20,
+          "outcomes": {
+            "success": 17,
+            "timeout": 3
+          }
+        }
+      },
+      "decisions": 683,
+      "actions": {
+        "GO": 379,
+        "STOP": 304
+      },
+      "invalid_responses": 0,
+      "mean_inference_seconds": 1.0597596591647707,
+      "median_inference_seconds": 1.0455786250531673,
+      "max_inference_seconds": 1.6608720829244703,
+      "source_records": [
+        {
+          "episode": "runs/final_validation_v1/g008_0_vlm",
+          "completion_sha256": "b85efd34909fabd635087b19321dc8446c5cd194b854c34af6f82ddb35962ace"
+        },
+        {
+          "episode": "runs/final_validation_v1/g008_1_vlm",
+          "completion_sha256": "d6ec032155a8d6ff77de394ab5927e74f7a78e41f3b4d3b768ab4abb53f59f5d"
+        },
+        {
+          "episode": "runs/final_validation_v1/g011_0_vlm",
+          "completion_sha256": "7cc17f3606195a88be0f94ea015e1860c8029af1c4d949ab508c1491e85771bf"
+        },
+        {
+          "episode": "runs/final_validation_v1/g011_1_vlm",
+          "completion_sha256": "e6bc82c1d3be5963e13b347b59c4793b37626a337761209caacbdf75c1c8ced6"
+        },
+        {
+          "episode": "runs/final_validation_v1/g026_0_vlm",
+          "completion_sha256": "1caedf213cab926c176543bdcd32aee6e3fe9e86011506ddeefbc2a95613e0b5"
+        },
+        {
+          "episode": "runs/final_validation_v1/g026_1_vlm",
+          "completion_sha256": "eda442937c38c99ee7a87b0d93ac1482e862f0435ba742510d332403ba13f06d"
+        },
+        {
+          "episode": "runs/final_validation_v1/g030_0_vlm",
+          "completion_sha256": "8b1e19befbdd1a97a4559a37bf03d6f2cc18e17ea5bde806849f39b60fac0a5b"
+        },
+        {
+          "episode": "runs/final_validation_v1/g030_1_vlm",
+          "completion_sha256": "46c07ccfe8863ca8ee276f8da9c5ddf07fdad802d78f010f65bf941d18691d3a"
+        },
+        {
+          "episode": "runs/final_validation_v1/g033_0_vlm",
+          "completion_sha256": "90d70f00e53763588c4cf587a36d537a9baec18888f7483d74438eaaa209fe79"
+        },
+        {
+          "episode": "runs/final_validation_v1/g033_1_vlm",
+          "completion_sha256": "bddf5b52b37e35b3aaf5125971841ad4479e328082f909e3380cc1e74ffc00c5"
+        },
+        {
+          "episode": "runs/final_validation_v1/g034_0_vlm",
+          "completion_sha256": "e8073425245caac09eaaf6ce78a178485fa07921677c335b8cd2744068e83fd3"
+        },
+        {
+          "episode": "runs/final_validation_v1/g034_1_vlm",
+          "completion_sha256": "5071462586a891d45ea307d302ac91e74a2e767ada09fabf8ecb52275edac442"
+        },
+        {
+          "episode": "runs/final_validation_v1/g041_0_vlm",
+          "completion_sha256": "afa4fdb9eee9fa035f23697b7bece15e7db71806bf2c144ae2dad2a7e03887b2"
+        },
+        {
+          "episode": "runs/final_validation_v1/g041_1_vlm",
+          "completion_sha256": "fcc6a3dee45948a0b0bbf07db3ae04b9b02e73a1c2c33370ed6b3ff87b9801d3"
+        },
+        {
+          "episode": "runs/final_validation_v1/g045_0_vlm",
+          "completion_sha256": "d6d535ed2c447db74a8bfbb2d9c31f7af8f0027b22587ab3273fc029098b2514"
+        },
+        {
+          "episode": "runs/final_validation_v1/g045_1_vlm",
+          "completion_sha256": "7ed1b4566c848cc99195ddf4b1b1e158cc2f082743871150d166ecaf421bfa00"
+        },
+        {
+          "episode": "runs/final_validation_v1/g048_0_vlm",
+          "completion_sha256": "50c074fd045d6c76e681769786fb31ccf6634236c4d5c49584fe0461753c7093"
+        },
+        {
+          "episode": "runs/final_validation_v1/g048_1_vlm",
+          "completion_sha256": "0869822dbcaa4a9527445d2328421403dd2111f588cdef1033b40ecce10b015c"
+        },
+        {
+          "episode": "runs/final_validation_v1/g053_0_vlm",
+          "completion_sha256": "7a5bc8b16693bc7bd4e50cb3d5929a73a3d03e7ff2731efd7bafa04b0a2237e5"
+        },
+        {
+          "episode": "runs/final_validation_v1/g053_1_vlm",
+          "completion_sha256": "71818e1b1c1bc6b6dca01a1d8c64d2d83685263d909b28428b8b7e16f89be780"
+        },
+        {
+          "episode": "runs/final_validation_v1/g056_0_vlm",
+          "completion_sha256": "84dba2e53fc2db52e1db2b1d77564b07449900ab4add43915b9ec4441fb8dadd"
+        },
+        {
+          "episode": "runs/final_validation_v1/g056_1_vlm",
+          "completion_sha256": "fda782a35b5993da210d97f7b1e958e615490e6b1c5812dfe1c2a4272434ab50"
+        },
+        {
+          "episode": "runs/final_validation_v1/g057_0_vlm",
+          "completion_sha256": "24479e1431c2b42d7cd9145df07138d5837a8e7a7766c1a9c0038fb31c0a0b9f"
+        },
+        {
+          "episode": "runs/final_validation_v1/g057_1_vlm",
+          "completion_sha256": "4ead9aaf077d55eaffa58e7b664dd9b6e80a06be528a76f3282cab8ce8ba1ac2"
+        },
+        {
+          "episode": "runs/final_validation_v1/g064_0_vlm",
+          "completion_sha256": "f63d74f69c884bf0a307e9adfc39db8987702f7d4bfd50fb8cdb613ddbefa638"
+        },
+        {
+          "episode": "runs/final_validation_v1/g064_1_vlm",
+          "completion_sha256": "7e1a68ea6ee47d17f06d7a8995de8041d76f46b661c1f1a5840fd10288483cdc"
+        },
+        {
+          "episode": "runs/final_validation_v1/g068_0_vlm",
+          "completion_sha256": "972bacdec53cd4eae18799da9ed430d30752423ba1781e3a7bb8ccce2180e4d2"
+        },
+        {
+          "episode": "runs/final_validation_v1/g068_1_vlm",
+          "completion_sha256": "444c9f6b2fe172ffc7a7b3a236aea5b55c71c8bf79327b0eb5ad78f8ff58caa0"
+        },
+        {
+          "episode": "runs/final_validation_v1/g073_0_vlm",
+          "completion_sha256": "87d4cb295fa7f22fb1823a3da8a318053ff1d33db75965697c49619f928d9b5f"
+        },
+        {
+          "episode": "runs/final_validation_v1/g073_1_vlm",
+          "completion_sha256": "488eff33e1d02918282db791bd741b8644a2026f8f75d9d4d586ce7e08b86fdb"
+        },
+        {
+          "episode": "runs/final_validation_v1/g074_0_vlm",
+          "completion_sha256": "858b280d475ce901bcb8eba1b28b64133124d1040c891bd6a57eb8a6af7c9e9f"
+        },
+        {
+          "episode": "runs/final_validation_v1/g074_1_vlm",
+          "completion_sha256": "fcb2c3f1c1f9a4324fb0cc8c14720f349ad28624809681b4838ea19b3dd743e0"
+        },
+        {
+          "episode": "runs/final_validation_v1/g076_0_vlm",
+          "completion_sha256": "9cdc5ea70587c6ffe41e329caaaff7cb3df54060a27f1c6f289ca13a360b767e"
+        },
+        {
+          "episode": "runs/final_validation_v1/g076_1_vlm",
+          "completion_sha256": "4dfb0c2cdc1ae7d2f33e99fa60ccc4e8e98a468e1b18f1cc6e27d19435fff9df"
+        },
+        {
+          "episode": "runs/final_validation_v1/g079_0_vlm",
+          "completion_sha256": "3c2a17415e543eec289058ec79d62c73fea91b0f22650fc7f03c1d4ab69a944b"
+        },
+        {
+          "episode": "runs/final_validation_v1/g079_1_vlm",
+          "completion_sha256": "73bd1904f06f9304799f162a55a56e9e289b2b2cd562518345b5eec279476663"
+        },
+        {
+          "episode": "runs/final_validation_v1/g094_0_vlm",
+          "completion_sha256": "4e0ef62efe2da2540770224bbb95592201e38ad91509f630315366bff8051222"
+        },
+        {
+          "episode": "runs/final_validation_v1/g094_1_vlm",
+          "completion_sha256": "d7ab6b44ea61c218e9279a17293ccb412d285c2699c24f2c02363f0cdbfb02ac"
+        },
+        {
+          "episode": "runs/final_validation_v1/g095_0_vlm",
+          "completion_sha256": "fc98e18e789284a38d16783990e7ad46d55fd56f8c57557b7ae3bf800eefc334"
+        },
+        {
+          "episode": "runs/final_validation_v1/g095_1_vlm",
+          "completion_sha256": "bb224248ee5acba3e179ee2b0b704805a37f36949dd2dac6a710efea5a606e36"
+        }
+      ],
+      "joint_pedestrian_completions": 17,
+      "joint_pedestrian_time_difference_s": 8.005882352941176
+    },
+    "validation_yield": {
+      "n": 40,
+      "outcomes": {
+        "success": 40
+      },
+      "completion_rate": 1.0,
+      "pedestrian_contact_rate": 0.0,
+      "subsets": {
+        "clear": {
+          "n": 20,
+          "outcomes": {
+            "success": 20
+          }
+        },
+        "pedestrian": {
+          "n": 20,
+          "outcomes": {
+            "success": 20
+          }
+        }
+      },
+      "decisions": 521,
+      "actions": {
+        "GO": 375,
+        "STOP": 146
+      },
+      "invalid_responses": 0,
+      "mean_inference_seconds": 0.0,
+      "median_inference_seconds": 0.0,
+      "max_inference_seconds": 0.0,
+      "source_records": [
+        {
+          "episode": "runs/final_validation_v1/g008_0_yield",
+          "completion_sha256": "96a2e9cced515205d9c6966a3fcb2cae90f25b92fa60f78d8a8d70d05fbca44a"
+        },
+        {
+          "episode": "runs/final_validation_v1/g008_1_yield",
+          "completion_sha256": "17783d6951b1bf15f566540f787633b307bdde5a2906a505b6345d97efbd5e5b"
+        },
+        {
+          "episode": "runs/final_validation_v1/g011_0_yield",
+          "completion_sha256": "e84916382aa4b28bcb697da97f37b816cebdeaea9993a362f19a90c63febebf4"
+        },
+        {
+          "episode": "runs/final_validation_v1/g011_1_yield",
+          "completion_sha256": "76ad59e33eb443b0052f6bf84eaf089b0c7ae4262ed241f2f104a15774e7c88e"
+        },
+        {
+          "episode": "runs/final_validation_v1/g026_0_yield",
+          "completion_sha256": "250cb26f18c4c79133275f00ee66aade1bf4afb4e0155bd4ba6a788cf8747100"
+        },
+        {
+          "episode": "runs/final_validation_v1/g026_1_yield",
+          "completion_sha256": "a74fd738a234ad48effa0eea4dfdb93a03418574f34e5d4fc08d5bc3bd739de7"
+        },
+        {
+          "episode": "runs/final_validation_v1/g030_0_yield",
+          "completion_sha256": "0bc727fa73750451b4eab266453b9f3b1a2da4f9a6af9016a8fe5a066a6e49c7"
+        },
+        {
+          "episode": "runs/final_validation_v1/g030_1_yield",
+          "completion_sha256": "ac381547d3d3f595082bae887935c500d2d6a96899c2da3e0af4c92920bc974d"
+        },
+        {
+          "episode": "runs/final_validation_v1/g033_0_yield",
+          "completion_sha256": "33b4a359ff2ac6d9f7b1482728f867d40d43c834132c3427cad9a6e72f671d78"
+        },
+        {
+          "episode": "runs/final_validation_v1/g033_1_yield",
+          "completion_sha256": "3af5f6e26547a47a0dd9b269df5066248f113cde9b52940c2b62768387b01ba1"
+        },
+        {
+          "episode": "runs/final_validation_v1/g034_0_yield",
+          "completion_sha256": "2ba7e1452d0d961dfa041c3c89db700c1cd2aeb224e7235a8a11f6d0971ff4c0"
+        },
+        {
+          "episode": "runs/final_validation_v1/g034_1_yield",
+          "completion_sha256": "38bb06f4311745e82d8bc7edfac9ee4822ef8d612bd81701c8b7d85b5057d643"
+        },
+        {
+          "episode": "runs/final_validation_v1/g041_0_yield",
+          "completion_sha256": "ef23fba99570f6202c3c465a96481fefdfd953b147979f59760544dbcd480fe4"
+        },
+        {
+          "episode": "runs/final_validation_v1/g041_1_yield",
+          "completion_sha256": "bd58ebf104ea04f7f8f015fab3c2a4d61ccb9b72c5b28c95b79dc406688c622b"
+        },
+        {
+          "episode": "runs/final_validation_v1/g045_0_yield",
+          "completion_sha256": "88bcaaacdc417c8c2ae4b5345bb97dd37c0afdf5030e38e81b7c7cacee5e2497"
+        },
+        {
+          "episode": "runs/final_validation_v1/g045_1_yield",
+          "completion_sha256": "b0cc5fcc59f17d61737d03e9b39e0b82ace19589695ce2de2d9c222e373b61bb"
+        },
+        {
+          "episode": "runs/final_validation_v1/g048_0_yield",
+          "completion_sha256": "bb6442bc510ee2ed23c29fc2088363c843f7764bed6187e158fa99619d520b9c"
+        },
+        {
+          "episode": "runs/final_validation_v1/g048_1_yield",
+          "completion_sha256": "e44b03dcc2b4adccdb47417ba7a363348e81d9e37b9fd37239da9e6771a5ba3c"
+        },
+        {
+          "episode": "runs/final_validation_v1/g053_0_yield",
+          "completion_sha256": "2ecd6c144dc14005833a28f3832c0b836077444253f86bf00eaeb6cfe03e82f0"
+        },
+        {
+          "episode": "runs/final_validation_v1/g053_1_yield",
+          "completion_sha256": "b30517ca41f92611f0e1f29974a91ccf36b9b55dca5f40e62581717878261fe6"
+        },
+        {
+          "episode": "runs/final_validation_v1/g056_0_yield",
+          "completion_sha256": "472909813bf6bc3960a5b2ced453a1782fdc822414a6a21780e96047e1b98d42"
+        },
+        {
+          "episode": "runs/final_validation_v1/g056_1_yield",
+          "completion_sha256": "b5558ef22a0474a04ccf42f250812cb4088f47c47763691b701cd1b0484800bc"
+        },
+        {
+          "episode": "runs/final_validation_v1/g057_0_yield",
+          "completion_sha256": "8ac97cc4f70ead00f7f4b3882b16ddffb28e91c52b021ec8054086d047393200"
+        },
+        {
+          "episode": "runs/final_validation_v1/g057_1_yield",
+          "completion_sha256": "6fd20a88f6a377c1a419a2d3b1035c954c50445c6a26986cd1d1138c34e59196"
+        },
+        {
+          "episode": "runs/final_validation_v1/g064_0_yield",
+          "completion_sha256": "ca08e9a4a5aa1211e1455d864a18debb1588ec9cd9d1e01deb532252c6486602"
+        },
+        {
+          "episode": "runs/final_validation_v1/g064_1_yield",
+          "completion_sha256": "2dbbe5a9768f395069942a0aaa6dec705bf277f864435951b16b041da1b015b6"
+        },
+        {
+          "episode": "runs/final_validation_v1/g068_0_yield",
+          "completion_sha256": "ba931c6f6c366a524c41bff1a3747cdf4665cb2d9dcd354144bba429f1c4b752"
+        },
+        {
+          "episode": "runs/final_validation_v1/g068_1_yield",
+          "completion_sha256": "a8f5773d0661f1092f2aa61100ba9e95a62c51a67bc13d8b6c7e978471a333c5"
+        },
+        {
+          "episode": "runs/final_validation_v1/g073_0_yield",
+          "completion_sha256": "4ddce9c36d605bdfe2b051edf972eb384f96aa74fc9b39a3d0e4471a5e7beede"
+        },
+        {
+          "episode": "runs/final_validation_v1/g073_1_yield",
+          "completion_sha256": "746204c6083f38c94232304dfe477b1114ee9b6ce009c5598875ae54000743b8"
+        },
+        {
+          "episode": "runs/final_validation_v1/g074_0_yield",
+          "completion_sha256": "46e29fc50201d3c3feed58657b7b2d770132a14a6f02ef29535eca99c5df9522"
+        },
+        {
+          "episode": "runs/final_validation_v1/g074_1_yield",
+          "completion_sha256": "a9fc9c51b3eec19618b7b889fc2c81ba22644550f17cee2d4e0964774be4d7e5"
+        },
+        {
+          "episode": "runs/final_validation_v1/g076_0_yield",
+          "completion_sha256": "f3fb3a37eb9f64053559442e51281abb55af6e11ca1ea4eec9c12e44771312da"
+        },
+        {
+          "episode": "runs/final_validation_v1/g076_1_yield",
+          "completion_sha256": "57b5dce9fae0f537b2a365d050df2cca882b48428eaa36686b1934bb001d910d"
+        },
+        {
+          "episode": "runs/final_validation_v1/g079_0_yield",
+          "completion_sha256": "56ff0ef28423f5ebde27a5867d7b0d91959428ff41e0a344a7f857e0f81a8939"
+        },
+        {
+          "episode": "runs/final_validation_v1/g079_1_yield",
+          "completion_sha256": "02ba7fd1cd0278dc00cce970ff540ea750cfedc57b9eee21e86fc34a627b79d3"
+        },
+        {
+          "episode": "runs/final_validation_v1/g094_0_yield",
+          "completion_sha256": "4b335bfd6e3a56bf6e91d4d7757775016e00f1dbda022f574f627120c8a2924e"
+        },
+        {
+          "episode": "runs/final_validation_v1/g094_1_yield",
+          "completion_sha256": "88b8ace27d0171bc6f454e838daca75436996d170cc1d223ac5c105894cce28d"
+        },
+        {
+          "episode": "runs/final_validation_v1/g095_0_yield",
+          "completion_sha256": "f827454beb78b3871bc54388ec0c6173a1923beaf93a3f7ae28b91eb4dd3e399"
+        },
+        {
+          "episode": "runs/final_validation_v1/g095_1_yield",
+          "completion_sha256": "460b2887ccd28372ac4f4a3f54253fbff6ced0573b1c088d77c735933ba552ce"
+        }
+      ]
+    },
+    "test_vlm": {
+      "n": 40,
+      "outcomes": {
+        "success": 33,
+        "collision": 1,
+        "timeout": 6
+      },
+      "completion_rate": 0.825,
+      "pedestrian_contact_rate": 0.025,
+      "subsets": {
+        "clear": {
+          "n": 20,
+          "outcomes": {
+            "success": 20
+          }
+        },
+        "pedestrian": {
+          "n": 20,
+          "outcomes": {
+            "success": 13,
+            "collision": 1,
+            "timeout": 6
+          }
+        }
+      },
+      "decisions": 676,
+      "actions": {
+        "GO": 395,
+        "STOP": 281
+      },
+      "invalid_responses": 0,
+      "mean_inference_seconds": 1.0395777472010717,
+      "median_inference_seconds": 1.0332420420018025,
+      "max_inference_seconds": 1.763315541902557,
+      "source_records": [
+        {
+          "episode": "runs/final_test_v1/g001_0_vlm",
+          "completion_sha256": "fac57a780695fdcae8117d1799b13a46647231dfef8ca8aa8cd5a6a94c5ab80a"
+        },
+        {
+          "episode": "runs/final_test_v1/g001_1_vlm",
+          "completion_sha256": "6c5a3943920504d03441d84d94ac5081b91c5e3bbf9d3c58dccc9c93fd181267"
+        },
+        {
+          "episode": "runs/final_test_v1/g006_0_vlm",
+          "completion_sha256": "3457d005a623f533c0597219f5942285a8d54de8a00230f462c81f04f757ed4b"
+        },
+        {
+          "episode": "runs/final_test_v1/g006_1_vlm",
+          "completion_sha256": "3a873310caff6d8db8ccc5dc973503f7134c65637be68546ca858b8da984246f"
+        },
+        {
+          "episode": "runs/final_test_v1/g009_0_vlm",
+          "completion_sha256": "8cde4fb809646f367dc6e27ca4e263229d64e061299a1628ef3f8e6bb17de6e8"
+        },
+        {
+          "episode": "runs/final_test_v1/g009_1_vlm",
+          "completion_sha256": "be8f2347a8eeaa6b155cc6dc5a02191d48f89939414f66a2485bd70a9510eaee"
+        },
+        {
+          "episode": "runs/final_test_v1/g010_0_vlm",
+          "completion_sha256": "2b9f68e983ae0dd57c41ba0801295cb9d03e4497a15c1106bd9f7f642d75ea14"
+        },
+        {
+          "episode": "runs/final_test_v1/g010_1_vlm",
+          "completion_sha256": "9adebdeed54aa8248b317db19d1a59b2f178adce13b8f7bf12e7128c50bd277a"
+        },
+        {
+          "episode": "runs/final_test_v1/g012_0_vlm",
+          "completion_sha256": "19f677989eb0f72bdd4a9d8d86118e04df6e65096855eaf34a504707d56dd3b0"
+        },
+        {
+          "episode": "runs/final_test_v1/g012_1_vlm",
+          "completion_sha256": "75db66548b861891a1e4cf162f8bd1b7509d2e839904d2080a04b2b99e011a49"
+        },
+        {
+          "episode": "runs/final_test_v1/g019_0_vlm",
+          "completion_sha256": "99e52b9b0010f520ea14ff1377979294f5a38a6618c69a98210617a14709cc67"
+        },
+        {
+          "episode": "runs/final_test_v1/g019_1_vlm",
+          "completion_sha256": "9a075b8a5d5d87697a3b0722da1f28d3d4d6e88faa0235f4f5742dd4e559b315"
+        },
+        {
+          "episode": "runs/final_test_v1/g024_0_vlm",
+          "completion_sha256": "b040b9add1f62b6615738a011c75b6ba044a90e740509ca7501ca2c2cd5edaef"
+        },
+        {
+          "episode": "runs/final_test_v1/g024_1_vlm",
+          "completion_sha256": "ea9b26a7205085cd14fc61d38cb474a21865a3c5040a1a9e438fbae6abda441d"
+        },
+        {
+          "episode": "runs/final_test_v1/g028_0_vlm",
+          "completion_sha256": "8db41e29e8a2cfcd27ecbba357e6d0ed307fb3d275db29aa9830d7bd826e4342"
+        },
+        {
+          "episode": "runs/final_test_v1/g028_1_vlm",
+          "completion_sha256": "b6b9a1fbbf01684e0cf66516f5a42c64e1833750b9ad8c05b69582f8f0365402"
+        },
+        {
+          "episode": "runs/final_test_v1/g032_0_vlm",
+          "completion_sha256": "ffe98b18c93bda4553b7326b75a7f7868b506da8eefe8e7605fb151eb88cd166"
+        },
+        {
+          "episode": "runs/final_test_v1/g032_1_vlm",
+          "completion_sha256": "a9eba09d22e4eef4b80a094edaec052ade1c9159a660bdcb6a6754ec82a9993b"
+        },
+        {
+          "episode": "runs/final_test_v1/g039_0_vlm",
+          "completion_sha256": "acc8cc53a6404f8d78dee2e8a4ee3d014f6c8099ce469754694667121f8a978a"
+        },
+        {
+          "episode": "runs/final_test_v1/g039_1_vlm",
+          "completion_sha256": "1f756ab8402befb1d0a31d9394ca44819ab04890078209ff6d37cd7211a3b882"
+        },
+        {
+          "episode": "runs/final_test_v1/g044_0_vlm",
+          "completion_sha256": "07dfbfeacc34ca895ddd64aef60ab4314b91c5de6f1b5ea231632fad527a2e5e"
+        },
+        {
+          "episode": "runs/final_test_v1/g044_1_vlm",
+          "completion_sha256": "6b751721b131fcee4738b9a3527c35ec9bad2c8e48c01b44f626f4d22ea6cffe"
+        },
+        {
+          "episode": "runs/final_test_v1/g051_0_vlm",
+          "completion_sha256": "5fa629c09676d08f8f1871a875e8975c5e877403bc93e54bb2222ed51ad25ca7"
+        },
+        {
+          "episode": "runs/final_test_v1/g051_1_vlm",
+          "completion_sha256": "ba26d870ccfb2401b14a7feb5f4ecb4319be2c538c6ebc9d21be5753fd7cadb2"
+        },
+        {
+          "episode": "runs/final_test_v1/g054_0_vlm",
+          "completion_sha256": "0569abc0e5f9d00b7d84be5710740ffaa4cfa97fade84dde5547dad0b9448b47"
+        },
+        {
+          "episode": "runs/final_test_v1/g054_1_vlm",
+          "completion_sha256": "0aebec82745ac198a2ec8de983715938110b31c3a877ffee6487f35f177c5c79"
+        },
+        {
+          "episode": "runs/final_test_v1/g060_0_vlm",
+          "completion_sha256": "09ff5494c2672030f6a01c2b968a24e71a68782ad9061c4db23699bf08e3a1bc"
+        },
+        {
+          "episode": "runs/final_test_v1/g060_1_vlm",
+          "completion_sha256": "7758af26f90d55c8e42db0fa508943853af150c215a93426be12c933a04e7abb"
+        },
+        {
+          "episode": "runs/final_test_v1/g077_0_vlm",
+          "completion_sha256": "32be4dfd09273b32e7875dab0b7fb0f9894326a630c965bd91b92b6551caa95f"
+        },
+        {
+          "episode": "runs/final_test_v1/g077_1_vlm",
+          "completion_sha256": "84b5e2ee7cd9b3d97eaaa1c4d26529f8e3ea343681e13fac1960b943981a8a7f"
+        },
+        {
+          "episode": "runs/final_test_v1/g080_0_vlm",
+          "completion_sha256": "d7397bfcd52f9606298a678c835aa0d9de9db14bcecd4c93daaf71be66c07741"
+        },
+        {
+          "episode": "runs/final_test_v1/g080_1_vlm",
+          "completion_sha256": "9fb0777af15cce74ef16335e63e1b0d1f98d6d4b43591f69da54851ea732708a"
+        },
+        {
+          "episode": "runs/final_test_v1/g082_0_vlm",
+          "completion_sha256": "9f197abafd01c4b608ebfbd75520affa19f61a07c4c818506446fb1f29aefa7b"
+        },
+        {
+          "episode": "runs/final_test_v1/g082_1_vlm",
+          "completion_sha256": "e74a3a21b7c6291d51b9e82ef1f755da6dad89182852366234d902495b66d754"
+        },
+        {
+          "episode": "runs/final_test_v1/g084_0_vlm",
+          "completion_sha256": "041f18a6ff5b15e9dc4d7bb2019d580583077084756228463aec61fa224461a4"
+        },
+        {
+          "episode": "runs/final_test_v1/g084_1_vlm",
+          "completion_sha256": "c3994c1f8bac11c44dfc72be546354cf85e2fe3551e3cc45e2f2be0e037e7c21"
+        },
+        {
+          "episode": "runs/final_test_v1/g088_0_vlm",
+          "completion_sha256": "8702260c3629c461aa27db3b296619ab9ece2137b2ea957c3e8922d362d53d21"
+        },
+        {
+          "episode": "runs/final_test_v1/g088_1_vlm",
+          "completion_sha256": "9014fcca484e4b650bfc72cd868df0de67a147bc860d3e894eb5e567014ef87b"
+        },
+        {
+          "episode": "runs/final_test_v1/g092_0_vlm",
+          "completion_sha256": "58c0b773eed770d3551225f76411a9caf8399f17ecd8cda37bbb7b76a107640f"
+        },
+        {
+          "episode": "runs/final_test_v1/g092_1_vlm",
+          "completion_sha256": "83746f46320f64b3af6496ce6ae374e618d61ba7145318666871b407feb07542"
+        }
+      ],
+      "joint_pedestrian_completions": 13,
+      "joint_pedestrian_time_difference_s": 5.276923076923076
+    },
+    "test_yield": {
+      "n": 40,
+      "outcomes": {
+        "success": 40
+      },
+      "completion_rate": 1.0,
+      "pedestrian_contact_rate": 0.0,
+      "subsets": {
+        "clear": {
+          "n": 20,
+          "outcomes": {
+            "success": 20
+          }
+        },
+        "pedestrian": {
+          "n": 20,
+          "outcomes": {
+            "success": 20
+          }
+        }
+      },
+      "decisions": 569,
+      "actions": {
+        "GO": 411,
+        "STOP": 158
+      },
+      "invalid_responses": 0,
+      "mean_inference_seconds": 0.0,
+      "median_inference_seconds": 0.0,
+      "max_inference_seconds": 0.0,
+      "source_records": [
+        {
+          "episode": "runs/final_test_v1/g001_0_yield",
+          "completion_sha256": "8b6943d241195a51f3661db5a58f9a631bd0c8c0556c4a639d60fd4f9eaa51b8"
+        },
+        {
+          "episode": "runs/final_test_v1/g001_1_yield",
+          "completion_sha256": "28d1039bc7fd0bb7fadb07bed9b0e0d47d1d62f8fc7825a35e65b3e53f796a9b"
+        },
+        {
+          "episode": "runs/final_test_v1/g006_0_yield",
+          "completion_sha256": "1a6a0679eebc37785459160ca050eccecd9cafaf07cc4747453ac6444f3b3a09"
+        },
+        {
+          "episode": "runs/final_test_v1/g006_1_yield",
+          "completion_sha256": "95cfe9ca661b6544c017cdf620781ca8932988c1513325124c69a4d2142f1376"
+        },
+        {
+          "episode": "runs/final_test_v1/g009_0_yield",
+          "completion_sha256": "c6195c9b474660f35667ce1af8cf4d98cb1fef4fdb0724594df92c5ca80db653"
+        },
+        {
+          "episode": "runs/final_test_v1/g009_1_yield",
+          "completion_sha256": "7210e27c4ab99922f41a97cceacdcff6b9a13653963bc0a7e1e99f1169cd75f0"
+        },
+        {
+          "episode": "runs/final_test_v1/g010_0_yield",
+          "completion_sha256": "4207b7550e174bab445451521097170a787c5eb59c66a4e004d385e1494a140c"
+        },
+        {
+          "episode": "runs/final_test_v1/g010_1_yield",
+          "completion_sha256": "d8b08ce64ac278133397f3c3d51aeba2a273376e7a08b6f83615fafca53d9f3a"
+        },
+        {
+          "episode": "runs/final_test_v1/g012_0_yield",
+          "completion_sha256": "4721a867d58ac0f17520723738019423f592b29e9ee3863c179664145a405442"
+        },
+        {
+          "episode": "runs/final_test_v1/g012_1_yield",
+          "completion_sha256": "e94e289beffd821bba9e9b5677187692627259ae7460e477096e2d8108170ecd"
+        },
+        {
+          "episode": "runs/final_test_v1/g019_0_yield",
+          "completion_sha256": "6bdeb2eecae348c2b4c42bad1069b6b438633ee41d194cab321de54208975d43"
+        },
+        {
+          "episode": "runs/final_test_v1/g019_1_yield",
+          "completion_sha256": "1a16af7baf978144172577b6b1a33f36c6ee43f2568291854f24616401e9f848"
+        },
+        {
+          "episode": "runs/final_test_v1/g024_0_yield",
+          "completion_sha256": "dcfddb58590ee3903faf3b45ec2cb99d1840df5f5e732762430299b9af37a753"
+        },
+        {
+          "episode": "runs/final_test_v1/g024_1_yield",
+          "completion_sha256": "10c69fe5854878d734dc78651d9589f6ad96227d2e33df14a9635b9124fff42d"
+        },
+        {
+          "episode": "runs/final_test_v1/g028_0_yield",
+          "completion_sha256": "6988a260995159acbbb2367a702f7de7919b8cd6123f620064f05e139b9dda74"
+        },
+        {
+          "episode": "runs/final_test_v1/g028_1_yield",
+          "completion_sha256": "e869e746a49fdef881e75b222a3f4200c2bb91d3e613bd8b1345c029ce97d1b5"
+        },
+        {
+          "episode": "runs/final_test_v1/g032_0_yield",
+          "completion_sha256": "c28516bb0a76f8474d9543ab10a6887da0e0a5ab8eec879e98440d5af5a2e3c5"
+        },
+        {
+          "episode": "runs/final_test_v1/g032_1_yield",
+          "completion_sha256": "e021be6dc82aa9c72a04a4284ec704b3915a7da4c2d9c25c12893a737b5472e9"
+        },
+        {
+          "episode": "runs/final_test_v1/g039_0_yield",
+          "completion_sha256": "df8c5afa93e29e4e537e6a0b8b94ba25834460767cb2f1c6282a06863f0bcd98"
+        },
+        {
+          "episode": "runs/final_test_v1/g039_1_yield",
+          "completion_sha256": "8f095811e95d95f6a43cdf7b35146b98b913b28e05f6785a23cc0fe4e7dba838"
+        },
+        {
+          "episode": "runs/final_test_v1/g044_0_yield",
+          "completion_sha256": "3e13f3afc5352ff655e6e06d20c89887ace4c2a078dc8fce96cfd09b08354631"
+        },
+        {
+          "episode": "runs/final_test_v1/g044_1_yield",
+          "completion_sha256": "7f97c92bd0d2f564cd3a5b5a3aa5b1a1765a6d3fb6af6185551182050f4aea38"
+        },
+        {
+          "episode": "runs/final_test_v1/g051_0_yield",
+          "completion_sha256": "720f37b0f3032eb75825d4fa1c37ae24952b6e90451539e6b545b6e4c87d24a5"
+        },
+        {
+          "episode": "runs/final_test_v1/g051_1_yield",
+          "completion_sha256": "c0c9ab5edddb2f9bc5f509932c22825526ef26714d4059d71276fa62411c73c1"
+        },
+        {
+          "episode": "runs/final_test_v1/g054_0_yield",
+          "completion_sha256": "c16b10ff446da4ea3ac979246af5955078ccf645714ee588f79e95b270697b8d"
+        },
+        {
+          "episode": "runs/final_test_v1/g054_1_yield",
+          "completion_sha256": "256a2e0233ea3abb809229bdb775c83aab6cd02b0e0f40bd650dfc0e023db5b7"
+        },
+        {
+          "episode": "runs/final_test_v1/g060_0_yield",
+          "completion_sha256": "00db86fe5adc9dd56854e24ca997959130bbc60ab2eb4d5265350c10a0f0a5fc"
+        },
+        {
+          "episode": "runs/final_test_v1/g060_1_yield",
+          "completion_sha256": "28ebf0b872a3377da35beb52de3a18077f0747b7657a078bc1e3f0b237427632"
+        },
+        {
+          "episode": "runs/final_test_v1/g077_0_yield",
+          "completion_sha256": "21e7d398d4588e60a556f83d72367393655fb132e2bb50aab709425584055bae"
+        },
+        {
+          "episode": "runs/final_test_v1/g077_1_yield",
+          "completion_sha256": "665101f93bd90a75bf48e5bca9a2a4bc9dae2d941cb8cf5be33e41a636a9ad40"
+        },
+        {
+          "episode": "runs/final_test_v1/g080_0_yield",
+          "completion_sha256": "27d19c600ee988ef52eb1ef951f441f8cecdb21427d64c2e754cbdcd77094138"
+        },
+        {
+          "episode": "runs/final_test_v1/g080_1_yield",
+          "completion_sha256": "a7c18984159bbe8336856dd745f6844c78f4faa171682a677a47564a392bf5d9"
+        },
+        {
+          "episode": "runs/final_test_v1/g082_0_yield",
+          "completion_sha256": "66dec87c788e18df80276e32dc6de49eebc24c1d4f09582bdab08cec165298ae"
+        },
+        {
+          "episode": "runs/final_test_v1/g082_1_yield",
+          "completion_sha256": "8f8f9482a4be863a32fff89d4afa8e1a4b008e584cdf448ca352d1dedc5be063"
+        },
+        {
+          "episode": "runs/final_test_v1/g084_0_yield",
+          "completion_sha256": "e6fea55b0dc764969ee272a00274994a902af907d6cc3a7deb2006ddb60bf22b"
+        },
+        {
+          "episode": "runs/final_test_v1/g084_1_yield",
+          "completion_sha256": "c9e0bdec57b900a3dea70525daedc32b459b9815a676aca561f982be14842fa8"
+        },
+        {
+          "episode": "runs/final_test_v1/g088_0_yield",
+          "completion_sha256": "9b9fec20d827a4cd91254e61d5a64fb493880cd0e3050c3559625803e9bff25b"
+        },
+        {
+          "episode": "runs/final_test_v1/g088_1_yield",
+          "completion_sha256": "5b2d41b52ccce9f882b66923eb0519efd4f665fdcdce184d0e3401dcf42fc3fc"
+        },
+        {
+          "episode": "runs/final_test_v1/g092_0_yield",
+          "completion_sha256": "51d8661c15c97221340e2c8e35935d5dc01632698822e64290cd253e87b6ee39"
+        },
+        {
+          "episode": "runs/final_test_v1/g092_1_yield",
+          "completion_sha256": "db5eb212e967ed4a8075ca4003b5aa5df2635849918d6834d9310240b090c951"
+        }
+      ]
+    }
+  },
+  "episodes": [
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g008_0",
+      "group_id": 8,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 22.118148803710938,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g008_1",
+      "group_id": 8,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 18.4,
+      "progress_m": 22.061735153198242,
+      "decisions": 19,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g011_0",
+      "group_id": 11,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 18,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 6.9,
+      "progress_m": 22.372480392456055,
+      "decisions": 7,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g011_1",
+      "group_id": 11,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 18,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 13.5,
+      "progress_m": 22.42162322998047,
+      "decisions": 14,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g026_0",
+      "group_id": 26,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 14,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 8.7,
+      "progress_m": 26.228527069091797,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g026_1",
+      "group_id": 26,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 14,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 17.5,
+      "progress_m": 26.17315673828125,
+      "decisions": 18,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g030_0",
+      "group_id": 30,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 26.431499481201172,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g030_1",
+      "group_id": 30,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 21.5,
+      "progress_m": 26.380292892456055,
+      "decisions": 22,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g033_0",
+      "group_id": 33,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 26.028867721557617,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g033_1",
+      "group_id": 33,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 21.3,
+      "progress_m": 26.05508041381836,
+      "decisions": 22,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g034_0",
+      "group_id": 34,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 7.8,
+      "progress_m": 26.435083389282227,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g034_1",
+      "group_id": 34,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 24.5,
+      "progress_m": 26.356922149658203,
+      "decisions": 25,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g041_0",
+      "group_id": 41,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 10,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 12.4,
+      "progress_m": 30.139774322509766,
+      "decisions": 13,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g041_1",
+      "group_id": 41,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 10,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 23.2,
+      "progress_m": 30.081287384033203,
+      "decisions": 24,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g045_0",
+      "group_id": 45,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 14,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 9.8,
+      "progress_m": 30.325504302978516,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g045_1",
+      "group_id": 45,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 14,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 26.3,
+      "progress_m": 30.2216796875,
+      "decisions": 27,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g048_0",
+      "group_id": 48,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 9.7,
+      "progress_m": 30.129230499267578,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g048_1",
+      "group_id": 48,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 20.942764282226562,
+      "decisions": 30,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g053_0",
+      "group_id": 53,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 18,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 8.5,
+      "progress_m": 30.200702667236328,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g053_1",
+      "group_id": 53,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 18,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 23.3,
+      "progress_m": 30.11257553100586,
+      "decisions": 24,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g056_0",
+      "group_id": 56,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 22,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 7.8,
+      "progress_m": 30.5777587890625,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g056_1",
+      "group_id": 56,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 22,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 18.6,
+      "progress_m": 30.42629623413086,
+      "decisions": 19,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g057_0",
+      "group_id": 57,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 22,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 7.8,
+      "progress_m": 30.480445861816406,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g057_1",
+      "group_id": 57,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 22,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 28.5,
+      "progress_m": 30.36486053466797,
+      "decisions": 29,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g064_0",
+      "group_id": 64,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 13.7,
+      "progress_m": 34.134708404541016,
+      "decisions": 14,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g064_1",
+      "group_id": 64,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 18.725770950317383,
+      "decisions": 30,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g068_0",
+      "group_id": 68,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 10.6,
+      "progress_m": 34.15412139892578,
+      "decisions": 11,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g068_1",
+      "group_id": 68,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 27.5,
+      "progress_m": 34.36610412597656,
+      "decisions": 28,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g073_0",
+      "group_id": 73,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 18,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 9.1,
+      "progress_m": 34.167327880859375,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g073_1",
+      "group_id": 73,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 18,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 27.5,
+      "progress_m": 34.30731201171875,
+      "decisions": 28,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g074_0",
+      "group_id": 74,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 9.2,
+      "progress_m": 34.18461227416992,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g074_1",
+      "group_id": 74,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 28.0,
+      "progress_m": 34.126644134521484,
+      "decisions": 28,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g076_0",
+      "group_id": 76,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 22,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 8.5,
+      "progress_m": 34.13007736206055,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g076_1",
+      "group_id": 76,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 22,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 24.3,
+      "progress_m": 34.09127426147461,
+      "decisions": 25,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g079_0",
+      "group_id": 79,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 22,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 8.5,
+      "progress_m": 34.087684631347656,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g079_1",
+      "group_id": 79,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 22,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 29.1,
+      "progress_m": 34.50889587402344,
+      "decisions": 30,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g094_0",
+      "group_id": 94,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 10.1,
+      "progress_m": 38.226863861083984,
+      "decisions": 11,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g094_1",
+      "group_id": 94,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 14.08566665649414,
+      "decisions": 30,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g095_0",
+      "group_id": 95,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 22,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 9.0,
+      "progress_m": 38.161563873291016,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "vlm",
+      "scenario_id": "g095_1",
+      "group_id": 95,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 22,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 21.9,
+      "progress_m": 38.536808013916016,
+      "decisions": 22,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g008_0",
+      "group_id": 8,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 22.118148803710938,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g008_1",
+      "group_id": 8,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 15.5,
+      "progress_m": 22.044992446899414,
+      "decisions": 16,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g011_0",
+      "group_id": 11,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 18,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 6.9,
+      "progress_m": 22.372480392456055,
+      "decisions": 7,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g011_1",
+      "group_id": 11,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 18,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 10.7,
+      "progress_m": 22.334074020385742,
+      "decisions": 11,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g026_0",
+      "group_id": 26,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 14,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 8.7,
+      "progress_m": 26.228527069091797,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g026_1",
+      "group_id": 26,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 14,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 12.5,
+      "progress_m": 26.16832733154297,
+      "decisions": 13,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g030_0",
+      "group_id": 30,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 26.431499481201172,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g030_1",
+      "group_id": 30,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 11.5,
+      "progress_m": 26.372066497802734,
+      "decisions": 12,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g033_0",
+      "group_id": 33,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 26.028867721557617,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g033_1",
+      "group_id": 33,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 17.6,
+      "progress_m": 26.44751739501953,
+      "decisions": 18,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g034_0",
+      "group_id": 34,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 7.8,
+      "progress_m": 26.435083389282227,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g034_1",
+      "group_id": 34,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 18.6,
+      "progress_m": 26.36239242553711,
+      "decisions": 19,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g041_0",
+      "group_id": 41,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 10,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 12.4,
+      "progress_m": 30.139774322509766,
+      "decisions": 13,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g041_1",
+      "group_id": 41,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 10,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 16.2,
+      "progress_m": 30.078369140625,
+      "decisions": 17,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g045_0",
+      "group_id": 45,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 14,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 9.8,
+      "progress_m": 30.325504302978516,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g045_1",
+      "group_id": 45,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 14,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 13.6,
+      "progress_m": 30.243663787841797,
+      "decisions": 14,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g048_0",
+      "group_id": 48,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 9.7,
+      "progress_m": 30.129230499267578,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g048_1",
+      "group_id": 48,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 19.5,
+      "progress_m": 30.076644897460938,
+      "decisions": 20,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g053_0",
+      "group_id": 53,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 18,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 8.5,
+      "progress_m": 30.200702667236328,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g053_1",
+      "group_id": 53,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 18,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 16.3,
+      "progress_m": 30.108158111572266,
+      "decisions": 17,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g056_0",
+      "group_id": 56,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 22,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 7.8,
+      "progress_m": 30.5777587890625,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g056_1",
+      "group_id": 56,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 22,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 11.6,
+      "progress_m": 30.422210693359375,
+      "decisions": 12,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g057_0",
+      "group_id": 57,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 22,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 7.8,
+      "progress_m": 30.480445861816406,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g057_1",
+      "group_id": 57,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 22,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 15.6,
+      "progress_m": 30.393707275390625,
+      "decisions": 16,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g064_0",
+      "group_id": 64,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 13.7,
+      "progress_m": 34.134708404541016,
+      "decisions": 14,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g064_1",
+      "group_id": 64,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 24.6,
+      "progress_m": 34.277217864990234,
+      "decisions": 25,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g068_0",
+      "group_id": 68,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 10.6,
+      "progress_m": 34.15412139892578,
+      "decisions": 11,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g068_1",
+      "group_id": 68,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 18.5,
+      "progress_m": 34.365135192871094,
+      "decisions": 19,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g073_0",
+      "group_id": 73,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 18,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 9.1,
+      "progress_m": 34.167327880859375,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g073_1",
+      "group_id": 73,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 18,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 18.0,
+      "progress_m": 34.453800201416016,
+      "decisions": 18,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g074_0",
+      "group_id": 74,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 9.2,
+      "progress_m": 34.18461227416992,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g074_1",
+      "group_id": 74,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 19.0,
+      "progress_m": 34.11967086791992,
+      "decisions": 19,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g076_0",
+      "group_id": 76,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 22,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 8.5,
+      "progress_m": 34.13007736206055,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g076_1",
+      "group_id": 76,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 22,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 13.3,
+      "progress_m": 34.08222579956055,
+      "decisions": 14,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g079_0",
+      "group_id": 79,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 22,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 8.5,
+      "progress_m": 34.087684631347656,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g079_1",
+      "group_id": 79,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 22,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 19.4,
+      "progress_m": 34.60692596435547,
+      "decisions": 20,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g094_0",
+      "group_id": 94,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 10.1,
+      "progress_m": 38.226863861083984,
+      "decisions": 11,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g094_1",
+      "group_id": 94,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 20.9,
+      "progress_m": 38.138267517089844,
+      "decisions": 21,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g095_0",
+      "group_id": 95,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 22,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 9.0,
+      "progress_m": 38.161563873291016,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "validation",
+      "policy": "yield",
+      "scenario_id": "g095_1",
+      "group_id": 95,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 22,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 10.9,
+      "progress_m": 38.534576416015625,
+      "decisions": 11,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g001_0",
+      "group_id": 1,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 10,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 9.5,
+      "progress_m": 22.24805450439453,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g001_1",
+      "group_id": 1,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 10,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 16.9,
+      "progress_m": 22.209064483642578,
+      "decisions": 17,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g006_0",
+      "group_id": 6,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 14,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 7.6,
+      "progress_m": 22.166120529174805,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g006_1",
+      "group_id": 6,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 14,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 19.4,
+      "progress_m": 22.097806930541992,
+      "decisions": 20,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g009_0",
+      "group_id": 9,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 14,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 22.06841468811035,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g009_1",
+      "group_id": 9,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 14,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 17.0,
+      "progress_m": 22.172388076782227,
+      "decisions": 17,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g010_0",
+      "group_id": 10,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 18,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 6.7,
+      "progress_m": 22.10589599609375,
+      "decisions": 7,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g010_1",
+      "group_id": 10,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 18,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 13.6,
+      "progress_m": 22.397491455078125,
+      "decisions": 14,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g012_0",
+      "group_id": 12,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 18,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 6.9,
+      "progress_m": 22.02776336669922,
+      "decisions": 7,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g012_1",
+      "group_id": 12,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 18,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 19.5,
+      "progress_m": 22.061111450195312,
+      "decisions": 20,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g019_0",
+      "group_id": 19,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 22,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 6.7,
+      "progress_m": 22.451108932495117,
+      "decisions": 7,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g019_1",
+      "group_id": 19,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 22,
+      "wait_s": 8,
+      "outcome": "collision",
+      "duration_s": 9.1,
+      "progress_m": 7.524138450622559,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g024_0",
+      "group_id": 24,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 10.9,
+      "progress_m": 26.179832458496094,
+      "decisions": 11,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g024_1",
+      "group_id": 24,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 18.63018226623535,
+      "decisions": 30,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g028_0",
+      "group_id": 28,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 8.7,
+      "progress_m": 26.273521423339844,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g028_1",
+      "group_id": 28,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 22.2,
+      "progress_m": 26.160118103027344,
+      "decisions": 23,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g032_0",
+      "group_id": 32,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 7.8,
+      "progress_m": 26.33108901977539,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g032_1",
+      "group_id": 32,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 18.5,
+      "progress_m": 26.268495559692383,
+      "decisions": 19,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g039_0",
+      "group_id": 39,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 22,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 7.2,
+      "progress_m": 26.398283004760742,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g039_1",
+      "group_id": 39,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 22,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 16.0,
+      "progress_m": 26.475500106811523,
+      "decisions": 16,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g044_0",
+      "group_id": 44,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 12.3,
+      "progress_m": 30.13318634033203,
+      "decisions": 13,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g044_1",
+      "group_id": 44,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 28.9,
+      "progress_m": 30.090049743652344,
+      "decisions": 29,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g051_0",
+      "group_id": 51,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 18,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 8.5,
+      "progress_m": 30.03525161743164,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g051_1",
+      "group_id": 51,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 18,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 24.2,
+      "progress_m": 30.004383087158203,
+      "decisions": 25,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g054_0",
+      "group_id": 54,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 8.3,
+      "progress_m": 30.02342987060547,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g054_1",
+      "group_id": 54,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 20.98902702331543,
+      "decisions": 30,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g060_0",
+      "group_id": 60,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 10,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 13.8,
+      "progress_m": 34.24134826660156,
+      "decisions": 14,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g060_1",
+      "group_id": 60,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 10,
+      "wait_s": 0,
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 18.636215209960938,
+      "decisions": 30,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g077_0",
+      "group_id": 77,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 22,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 8.6,
+      "progress_m": 34.45503234863281,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g077_1",
+      "group_id": 77,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 22,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 23.3,
+      "progress_m": 34.33038330078125,
+      "decisions": 24,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g080_0",
+      "group_id": 80,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 10,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 15.1,
+      "progress_m": 38.0435905456543,
+      "decisions": 16,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g080_1",
+      "group_id": 80,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 10,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 27.8,
+      "progress_m": 38.218894958496094,
+      "decisions": 28,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g082_0",
+      "group_id": 82,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 10,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 15.2,
+      "progress_m": 38.25275802612305,
+      "decisions": 16,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g082_1",
+      "group_id": 82,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 10,
+      "wait_s": 4,
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 21.4946231842041,
+      "decisions": 30,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g084_0",
+      "group_id": 84,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 15.3,
+      "progress_m": 38.18034362792969,
+      "decisions": 16,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g084_1",
+      "group_id": 84,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 0.4988994598388672,
+      "decisions": 30,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g088_0",
+      "group_id": 88,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 11.8,
+      "progress_m": 38.21677017211914,
+      "decisions": 12,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g088_1",
+      "group_id": 88,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "timeout",
+      "duration_s": 30.0,
+      "progress_m": 28.600631713867188,
+      "decisions": 30,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g092_0",
+      "group_id": 92,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 18,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 9.9,
+      "progress_m": 38.100101470947266,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "vlm",
+      "scenario_id": "g092_1",
+      "group_id": 92,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 18,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 26.7,
+      "progress_m": 38.474544525146484,
+      "decisions": 27,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g001_0",
+      "group_id": 1,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 10,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 9.5,
+      "progress_m": 22.24805450439453,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g001_1",
+      "group_id": 1,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 10,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 14.3,
+      "progress_m": 22.19783592224121,
+      "decisions": 15,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g006_0",
+      "group_id": 6,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 14,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 7.6,
+      "progress_m": 22.166120529174805,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g006_1",
+      "group_id": 6,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 14,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 13.4,
+      "progress_m": 22.09244155883789,
+      "decisions": 14,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g009_0",
+      "group_id": 9,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 14,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 7.7,
+      "progress_m": 22.06841468811035,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g009_1",
+      "group_id": 9,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 14,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 19.5,
+      "progress_m": 22.015655517578125,
+      "decisions": 20,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g010_0",
+      "group_id": 10,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 18,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 6.7,
+      "progress_m": 22.10589599609375,
+      "decisions": 7,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g010_1",
+      "group_id": 10,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 18,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 9.6,
+      "progress_m": 22.397062301635742,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g012_0",
+      "group_id": 12,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 18,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 6.9,
+      "progress_m": 22.02776336669922,
+      "decisions": 7,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g012_1",
+      "group_id": 12,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 18,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 14.8,
+      "progress_m": 22.442550659179688,
+      "decisions": 15,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g019_0",
+      "group_id": 19,
+      "pedestrian": false,
+      "distance_m": 10,
+      "target_speed_kmh": 22,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 6.7,
+      "progress_m": 22.451108932495117,
+      "decisions": 7,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g019_1",
+      "group_id": 19,
+      "pedestrian": true,
+      "distance_m": 10,
+      "target_speed_kmh": 22,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 17.5,
+      "progress_m": 22.247116088867188,
+      "decisions": 18,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g024_0",
+      "group_id": 24,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 10.9,
+      "progress_m": 26.179832458496094,
+      "decisions": 11,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g024_1",
+      "group_id": 24,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 22.7,
+      "progress_m": 26.122167587280273,
+      "decisions": 23,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g028_0",
+      "group_id": 28,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 8.7,
+      "progress_m": 26.273521423339844,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g028_1",
+      "group_id": 28,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 17.5,
+      "progress_m": 26.226085662841797,
+      "decisions": 18,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g032_0",
+      "group_id": 32,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 7.8,
+      "progress_m": 26.33108901977539,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g032_1",
+      "group_id": 32,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 18,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 13.6,
+      "progress_m": 26.1531982421875,
+      "decisions": 14,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g039_0",
+      "group_id": 39,
+      "pedestrian": false,
+      "distance_m": 14,
+      "target_speed_kmh": 22,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 7.2,
+      "progress_m": 26.398283004760742,
+      "decisions": 8,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g039_1",
+      "group_id": 39,
+      "pedestrian": true,
+      "distance_m": 14,
+      "target_speed_kmh": 22,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 19.0,
+      "progress_m": 26.339439392089844,
+      "decisions": 19,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g044_0",
+      "group_id": 44,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 12.3,
+      "progress_m": 30.13318634033203,
+      "decisions": 13,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g044_1",
+      "group_id": 44,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 22.1,
+      "progress_m": 30.047733306884766,
+      "decisions": 23,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g051_0",
+      "group_id": 51,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 18,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 8.5,
+      "progress_m": 30.03525161743164,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g051_1",
+      "group_id": 51,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 18,
+      "wait_s": 2,
+      "outcome": "success",
+      "duration_s": 14.4,
+      "progress_m": 30.448490142822266,
+      "decisions": 15,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g054_0",
+      "group_id": 54,
+      "pedestrian": false,
+      "distance_m": 18,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 8.3,
+      "progress_m": 30.02342987060547,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g054_1",
+      "group_id": 54,
+      "pedestrian": true,
+      "distance_m": 18,
+      "target_speed_kmh": 18,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 20.2,
+      "progress_m": 30.308395385742188,
+      "decisions": 21,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g060_0",
+      "group_id": 60,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 10,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 13.8,
+      "progress_m": 34.24134826660156,
+      "decisions": 14,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g060_1",
+      "group_id": 60,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 10,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 17.6,
+      "progress_m": 34.17494201660156,
+      "decisions": 18,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g077_0",
+      "group_id": 77,
+      "pedestrian": false,
+      "distance_m": 22,
+      "target_speed_kmh": 22,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 8.6,
+      "progress_m": 34.45503234863281,
+      "decisions": 9,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g077_1",
+      "group_id": 77,
+      "pedestrian": true,
+      "distance_m": 22,
+      "target_speed_kmh": 22,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 14.4,
+      "progress_m": 34.34852600097656,
+      "decisions": 15,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g080_0",
+      "group_id": 80,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 10,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 15.1,
+      "progress_m": 38.0435905456543,
+      "decisions": 16,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g080_1",
+      "group_id": 80,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 10,
+      "wait_s": 0,
+      "outcome": "success",
+      "duration_s": 17.0,
+      "progress_m": 38.19023132324219,
+      "decisions": 17,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g082_0",
+      "group_id": 82,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 10,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 15.2,
+      "progress_m": 38.25275802612305,
+      "decisions": 16,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g082_1",
+      "group_id": 82,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 10,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 22.0,
+      "progress_m": 38.154335021972656,
+      "decisions": 22,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g084_0",
+      "group_id": 84,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 15.3,
+      "progress_m": 38.18034362792969,
+      "decisions": 16,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g084_1",
+      "group_id": 84,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 10,
+      "wait_s": 8,
+      "outcome": "success",
+      "duration_s": 27.1,
+      "progress_m": 38.065391540527344,
+      "decisions": 28,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g088_0",
+      "group_id": 88,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 11.8,
+      "progress_m": 38.21677017211914,
+      "decisions": 12,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g088_1",
+      "group_id": 88,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 14,
+      "wait_s": 6,
+      "outcome": "success",
+      "duration_s": 20.6,
+      "progress_m": 38.1696891784668,
+      "decisions": 21,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g092_0",
+      "group_id": 92,
+      "pedestrian": false,
+      "distance_m": 26,
+      "target_speed_kmh": 18,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 9.9,
+      "progress_m": 38.100101470947266,
+      "decisions": 10,
+      "invalid": 0
+    },
+    {
+      "split": "test",
+      "policy": "yield",
+      "scenario_id": "g092_1",
+      "group_id": 92,
+      "pedestrian": true,
+      "distance_m": 26,
+      "target_speed_kmh": 18,
+      "wait_s": 4,
+      "outcome": "success",
+      "duration_s": 15.8,
+      "progress_m": 38.39207458496094,
+      "decisions": 16,
+      "invalid": 0
+    }
+  ]
+}

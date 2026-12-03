@@ -1,0 +1,6 @@
+{
+  "split": "validation",
+  "episodes": 80,
+  "freeze_sha256": "1336d1a5f88e9ef8a793be3ac12b3355a9c70d3273126771a908865d3bc6f472",
+  "all_checksums_verified": true
+}
