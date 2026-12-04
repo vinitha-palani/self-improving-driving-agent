@@ -24,3 +24,6 @@ vlm-tests/*.json
 vlm-tests/images/
 
 benchmarks/*.png
+
+# Consolidated handoff snapshots
+Project_Handoff_*/
