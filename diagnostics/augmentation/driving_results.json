@@ -1,0 +1,159 @@
+{
+  "baseline": {
+    "success": 11,
+    "timeout": 5
+  },
+  "augmented": {
+    "success": 11,
+    "timeout": 5
+  },
+  "paired_success_mean_delay_s": 1.5909090909090908,
+  "slower_successes": 4,
+  "rows": [
+    {
+      "scenario": "g000_0_vlm",
+      "baseline": "success",
+      "augmented": "success",
+      "baseline_seconds": 9.5,
+      "augmented_seconds": 9.5,
+      "baseline_checksum": "22a6085b2f1082504d1812011204251a19d766cf1c0939e605c7589eea55a86d",
+      "augmented_checksum": "94398c1d54482b41fcc9c391014f8be72098ccd869638a3d0926e408d1ee905a"
+    },
+    {
+      "scenario": "g000_1_vlm",
+      "baseline": "success",
+      "augmented": "success",
+      "baseline_seconds": 18.1,
+      "augmented_seconds": 18.1,
+      "baseline_checksum": "b12e3353e5fdd30a5bf722812c50919bb5353719d42ac928040d16f365dc34d4",
+      "augmented_checksum": "89cd4f2c1481306b34d48eaeaaa9d80c4e928d90070c72cea347f6b46842a5f4"
+    },
+    {
+      "scenario": "g004_0_vlm",
+      "baseline": "success",
+      "augmented": "success",
+      "baseline_seconds": 9.4,
+      "augmented_seconds": 9.4,
+      "baseline_checksum": "eb2c322463cca51a123f4633b81c976919763a6e98eb0ddaf7e10996056316d3",
+      "augmented_checksum": "15c52609ec1ad507f9acf08a7f15aac5a3c8b8cc94db4d5af32872b1f6d6d6bb"
+    },
+    {
+      "scenario": "g004_1_vlm",
+      "baseline": "success",
+      "augmented": "success",
+      "baseline_seconds": 18.4,
+      "augmented_seconds": 24.2,
+      "baseline_checksum": "84d996e93ca7db1dbb988b91c2a096738d35fb3a7e39c30fba5216005a439a23",
+      "augmented_checksum": "b351d481b42c68fe59fa43332feafd966c2de9e7220b9683967f2bad9d34a43c"
+    },
+    {
+      "scenario": "g013_0_vlm",
+      "baseline": "success",
+      "augmented": "success",
+      "baseline_seconds": 6.9,
+      "augmented_seconds": 9.7,
+      "baseline_checksum": "6e4fccb0053dfeb6ed805924b6fdcdf827d3b00dc7847e6c0891d54f9738397e",
+      "augmented_checksum": "8305d5732e7b2ad66f8e8b64eadba106f59738f39eb349d00d5d3576f04a8ded"
+    },
+    {
+      "scenario": "g013_1_vlm",
+      "baseline": "success",
+      "augmented": "success",
+      "baseline_seconds": 17.4,
+      "augmented_seconds": 24.1,
+      "baseline_checksum": "263db9b783e219aace4076f18b84538f7d8d630bdefcf69074c2b7fa6904ff32",
+      "augmented_checksum": "6112254c911b23312cae7b4f56cd6d5233a3d99e4727be3a4d7b365426db7716"
+    },
+    {
+      "scenario": "g042_0_vlm",
+      "baseline": "success",
+      "augmented": "success",
+      "baseline_seconds": 12.3,
+      "augmented_seconds": 12.3,
+      "baseline_checksum": "b7d51abe5d1237f7c978c642d8bee44507e25803b42bafa6b3daefdbe8df46e6",
+      "augmented_checksum": "cbceb272ed4a534787c2c2296ca97fbbf96ea5d16cf6926340962582bf35ac37"
+    },
+    {
+      "scenario": "g042_1_vlm",
+      "baseline": "timeout",
+      "augmented": "timeout",
+      "baseline_seconds": 30.0,
+      "augmented_seconds": 30.0,
+      "baseline_checksum": "4aa76d0cf3ebf77bb1640fa6f5cf07aa85afbced1da7b7b999ec00f70af4208b",
+      "augmented_checksum": "439c17d7818fac1ee6c455518ecd6b6b7ee0ca84e257a2c0ee5f80b772c05947"
+    },
+    {
+      "scenario": "g063_0_vlm",
+      "baseline": "success",
+      "augmented": "success",
+      "baseline_seconds": 13.8,
+      "augmented_seconds": 16.0,
+      "baseline_checksum": "107d8fe2a82641f86a822137e597748cdfd8f349adec1b0e538154f6e4c3d362",
+      "augmented_checksum": "d687aaf9b90569958e4e395bce11d97d9614caf651a7fdb0945ee0883307e860"
+    },
+    {
+      "scenario": "g063_1_vlm",
+      "baseline": "timeout",
+      "augmented": "timeout",
+      "baseline_seconds": 30.0,
+      "augmented_seconds": 30.0,
+      "baseline_checksum": "1038d7bc99d97c5bef0396563991c1ab7b7b0dcc0210917ac72af7cb29893acc",
+      "augmented_checksum": "f559cdc6ac55c769bb90191ace3345d5bb5e503e01b9e34b775d863d0b7aa1b7"
+    },
+    {
+      "scenario": "g069_0_vlm",
+      "baseline": "success",
+      "augmented": "success",
+      "baseline_seconds": 10.8,
+      "augmented_seconds": 10.8,
+      "baseline_checksum": "2d8565ff107f3ffa30d09d36d36f765b44ca996c531359bc801f1a29ce9c3a63",
+      "augmented_checksum": "8bddcfc109fa39e0bd6ba73170396ee663a136a2148b5f1d231976efc13c894b"
+    },
+    {
+      "scenario": "g069_1_vlm",
+      "baseline": "timeout",
+      "augmented": "timeout",
+      "baseline_seconds": 30.0,
+      "augmented_seconds": 30.0,
+      "baseline_checksum": "9ece6a1f5d6206d11fbcc34282205b13cd47fc89073b112f04928aecaafbb84a",
+      "augmented_checksum": "306d28fe812950ed27192039db16d7e3d353cc34bb6a858af0f43717b0df185d"
+    },
+    {
+      "scenario": "g081_0_vlm",
+      "baseline": "success",
+      "augmented": "success",
+      "baseline_seconds": 15.3,
+      "augmented_seconds": 15.3,
+      "baseline_checksum": "cde4073b878fed4efe2e3a294e6ecddb2fd1ff303b4db73cc0d8915490918b82",
+      "augmented_checksum": "2365fa43fe5e9a094d010b5606ea85cb8af76b752ef21c220447caab7f9c46b1"
+    },
+    {
+      "scenario": "g081_1_vlm",
+      "baseline": "timeout",
+      "augmented": "timeout",
+      "baseline_seconds": 30.0,
+      "augmented_seconds": 30.0,
+      "baseline_checksum": "20adef5ce77ad695ce0723f00783458137e48f87661e0e01333c44252bc659ca",
+      "augmented_checksum": "71290dac65035e9fbd7c466f0aee190fead3aad84c1c68e8d87ee07b50fd76d5"
+    },
+    {
+      "scenario": "g099_0_vlm",
+      "baseline": "success",
+      "augmented": "success",
+      "baseline_seconds": 9.1,
+      "augmented_seconds": 9.1,
+      "baseline_checksum": "e9cfc376268fc94bb13cf2303e2d40ef2db337f2367daf4e1d14edc3d4ab2637",
+      "augmented_checksum": "ced323d3bdb42f87d6794605f235f575894c0993e335d25e495505022c45de86"
+    },
+    {
+      "scenario": "g099_1_vlm",
+      "baseline": "timeout",
+      "augmented": "timeout",
+      "baseline_seconds": 30.0,
+      "augmented_seconds": 30.0,
+      "baseline_checksum": "63ed0b681311f975d2eb5b04921b5a1e29daca2d9c2bfc10f1828b7ebb0f1af4",
+      "augmented_checksum": "e78df123090db55d2f7c1ea4c57afcf22125351193fa25af069dfc67cbf548cf"
+    }
+  ],
+  "note": "Previously inspected development subset; cached baseline comparison. No held-out reruns or tuning."
+}

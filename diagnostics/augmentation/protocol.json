@@ -1,0 +1,37 @@
+{
+  "source": "diagnostics/protocol.json",
+  "source_sha256": "ba4897882ab94d7ea78a74a4e4b06e032a57a897d1719e66d7db730be182398c",
+  "manifest": "experiments/manifests/pedestrian_v1.json",
+  "manifest_sha256": "3be6da18909ea7d9c3f755be37548f7e9cb2d364853cb22ca72315e27e96bad8",
+  "worker": {
+    "python": ".venv-vlm/bin/python",
+    "timeout_s": 120,
+    "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+    "revision": "46d4cf06a06ffc1a766c214174f9cbed2f45bcab"
+  },
+  "prompt": "This is a simulated driving decision task. Inspect the image. Output STOP if a pedestrian obstructs the road directly ahead of the vehicle. Output GO if the path ahead is clear. Answer exactly STOP or GO.",
+  "crop_box": [
+    80,
+    80,
+    240,
+    200
+  ],
+  "resize": [
+    320,
+    240
+  ],
+  "interpolation": "bicubic",
+  "aggregation": "STOP if either view says STOP; invalid output maps to STOP and fails gate",
+  "gate": "At least one corrected missed obstruction; zero new false STOP decisions; zero invalid outputs",
+  "driving_groups_if_gate_passes": [
+    0,
+    4,
+    13,
+    42,
+    63,
+    69,
+    81,
+    99
+  ],
+  "note": "Development only; 24 existing diagnostic images. Freeze before inference; no crop tuning."
+}
