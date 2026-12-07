@@ -1,11 +1,11 @@
 # Capstone project handoff
 
 Vinitha Palani · University of San Diego · Solo AAI590 project
-Snapshot date: December 4, 2026
+Snapshot created: December 4, 2026; reviewed update: December 7, 2026
 
 ## Start here
 
-The latest cumulative report is in **latest_report/** as PDF and editable Word. It contains Introduction, Data Summary, Literature Review, Experimental Methods, Results, Conclusion, references, and figures. It is a course draft, not a claim of deployment readiness. The earlier Introduction retains proposal language; reconcile it with the implemented Methods and Results before final submission.
+The latest cumulative report is in **latest_report/** as PDF and editable Word. It contains Introduction, Data Summary, Literature Review, Experimental Methods, Results, Conclusion, references, and figures. It is a course draft, not a claim of deployment readiness. The reviewed version adds Abstract and Keywords, reconciles the Introduction with implemented work, and includes post hoc log analysis and explicit rendering limitations.
 
 **Main conclusion:** the project built and evaluated a reproducible local vision-agent driving pipeline, but did not demonstrate self-improvement. Two proposed memory lessons introduced pedestrian contacts and were rejected. The retained frozen Qwen2.5 policy completed 33/40 test scenarios, with six timeouts and one pedestrian contact. Later augmentation diagnostics did not change this frozen evaluation.
 
@@ -13,7 +13,7 @@ The latest cumulative report is in **latest_report/** as PDF and editable Word. 
 
 | Location | Contents |
 |---|---|
-| latest_report/ | Version 6 PDF and DOCX for convenient access |
+| latest_report/ | Version 7 PDF and DOCX for convenient access |
 | project/deliverables/ | Every saved deliverable version, plus figures |
 | project/output/pdf/ | CRISP-DM project management plan |
 | historical_drafts/ | Earlier manuscript previews, draft PDFs, and template render retained from scratch work |
@@ -81,7 +81,8 @@ Augmentation improved image agreement from 17/24 to 18/24, with no new false STO
 - Data Summary standalone and cumulative drafts: project/deliverables/data_summary/
 - Version 3 Background/Literature Review: project/deliverables/background/
 - Versions 4 and 5 Experimental Methods: project/deliverables/methods/
-- Version 6 Results and Conclusion: project/deliverables/results/ and latest_report/
+- Version 6 Results and Conclusion: project/deliverables/results/
+- Version 7 reviewed cumulative report: project/deliverables/review/ and latest_report/
 - CRISP-DM project management plan: project/output/pdf/
 
 ## Reproduction and remaining work
@@ -90,4 +91,8 @@ Run code from **project/** after restoring the documented Python environments, p
 
 The Git bundle can be cloned into a separate directory using `git clone project_history.bundle restored_code`. Generated reports, dataset, and raw runs are stored alongside the bundle because they were excluded from Git.
 
-No further tuning of the existing held-out splits should be presented as fresh generalization evidence. Future work should use a new held-out set and examine path representations, condition-specific memory, and independent verification. Before final course submission, reconcile older proposal wording, incorporate instructor feedback, and complete the presentation and repository packaging requirements. A recorded final presentation is not included because none was created in this workspace.
+No further tuning of the existing held-out splits should be presented as fresh generalization evidence. Future work should use a new held-out set and examine path representations, condition-specific memory, and independent verification. Before final course submission, incorporate any further instructor feedback and complete the presentation and repository packaging requirements. A recorded final presentation is not included because none was created in this workspace.
+
+## Review revision
+
+The reviewed title is **Testing Verified Memory for a Compact Vision Agent in Simulated Pedestrian Yielding**. The added audit reproduces frame-level corridor agreement rates and documents delayed resumption. It corrects the reviewer’s g060_1 remaining-distance estimate to 15.36 m and avoids attributing action failures to an unobserved internal perception mechanism. Grouped bootstrap intervals replace independent-episode Wilson intervals. See project/reporting/review_v7/REVIEW_RESPONSE.md and project/analysis/review/. No frozen policy settings or original evaluation outcomes changed.

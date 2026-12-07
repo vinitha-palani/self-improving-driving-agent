@@ -1,5 +1,6 @@
 """Create a self-contained artifact/evidence snapshot, excluding installed dependencies."""
 from pathlib import Path
+import argparse
 import hashlib
 import json
 import shutil
@@ -7,11 +8,14 @@ import subprocess
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'Project_Handoff_2026-12-04'
-if OUT.exists():
-    raise SystemExit(f'Refusing to overwrite existing handoff: {OUT}')
-OUT.mkdir()
+parser=argparse.ArgumentParser()
+parser.add_argument('--refresh',action='store_true',help='Refresh the existing snapshot while preserving historical reports')
+args=parser.parse_args()
+if OUT.exists() and not args.refresh:
+    raise SystemExit(f'Refusing to overwrite existing handoff: {OUT}; use --refresh intentionally')
+OUT.mkdir(exist_ok=True)
 project=OUT/'project'
-project.mkdir()
+project.mkdir(exist_ok=True)
 tracked=subprocess.check_output(['git','ls-files','-z'],cwd=ROOT).decode().split('\0')
 for rel in filter(None,tracked):
     src=ROOT/rel
@@ -26,20 +30,24 @@ for src in (ROOT/'tmp').rglob('*'):
     if src.is_file() and src.suffix.lower() in {'.pdf','.docx','.md'}:
         target=OUT/'historical_drafts'/src.relative_to(ROOT/'tmp')
         target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,target)
-latest=OUT/'latest_report';latest.mkdir()
+latest=OUT/'latest_report';latest.mkdir(exist_ok=True)
+# Previous latest reports remain preserved under project/deliverables.
+for old in latest.glob('Palani_Report_v6_Results_Conclusion.*'):
+    preserved=project/'deliverables/results'/old.name
+    if preserved.is_file() and old.read_bytes()==preserved.read_bytes():old.unlink()
 for ext in ['pdf','docx']:
-    shutil.copy2(ROOT/f'deliverables/results/Palani_Report_v6_Results_Conclusion.{ext}',latest)
+    shutil.copy2(ROOT/f'deliverables/review/Palani_Report_v7_Reviewed.{ext}',latest)
 shutil.copy2(ROOT/'handoff/PROJECT_SUMMARY.md',OUT/'START_HERE.md')
 # Bundled Git history supports restoring code without copying private local Git config.
 subprocess.run(['git','bundle','create',str(OUT/'project_history.bundle'),'--all'],cwd=ROOT,check=True)
 revision=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
 meta=subprocess.check_output(['git','-C',str(ROOT/'metadrive-src'),'rev-parse','HEAD'],text=True).strip()
-(OUT/'SNAPSHOT.json').write_text(json.dumps(dict(date='2026-12-04',project_commit=revision,metadrive_commit=meta,
+(OUT/'SNAPSHOT.json').write_text(json.dumps(dict(date='2026-12-07',project_commit=revision,metadrive_commit=meta,
  exclusions=['virtual environments','downloaded model weights','third-party MetaDrive checkout','temporary render images and caches','local environment-variable dump'],
  note='Restore runtime dependencies before running code; see project READMEs and requirements-installed files.'),indent=2)+'\n')
 records=[]
 for p in sorted(OUT.rglob('*')):
-    if not p.is_file():continue
+    if not p.is_file() or p.name=='FILE_MANIFEST.json':continue
     h=hashlib.sha256()
     with p.open('rb') as f:
         for chunk in iter(lambda:f.read(1024*1024),b''):h.update(chunk)

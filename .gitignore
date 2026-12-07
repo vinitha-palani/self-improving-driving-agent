@@ -27,3 +27,12 @@ benchmarks/*.png
 
 # Consolidated handoff snapshots
 Project_Handoff_*/
+
+# Additional local installations, model files and private review input
+.venv-tests/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bundle
+reporting/review_v7/project_review_received.md
