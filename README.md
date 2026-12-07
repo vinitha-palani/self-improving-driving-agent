@@ -14,6 +14,10 @@ The task tests yielding and resuming motion on straight roads. A pedestrian star
 
 The final benchmark does **not** cover dense city traffic, intersections, cows or dogs, pedestrians emerging from occlusion, or physical vehicles. Earlier dense-traffic demos are exploratory utilities, not the evaluated benchmark.
 
+![Camera view of a pedestrian ahead in the MetaDrive simulation](docs/images/metadrive-pedestrian.png)
+
+*Simulator camera view. The final benchmark tests pedestrian yielding on simple straight roads.*
+
 ## System architecture
 
 ```mermaid
@@ -67,6 +71,10 @@ The corrected collection contains **200 synthetic scenarios, 400 scripted collec
 The [scenario manifest](experiments/manifests/pedestrian_v1.json) is committed and checksum-pinned. The [dataset documentation](dataset_pipeline/README.md) describes schema, checks, and EDA. Raw data are excluded from Git; the full local handoff preserves them. Generating data again creates a new run, not a guarantee of pixel-identical animation.
 
 ## Results
+
+![Held-out episode outcomes for the frozen vision agent and geometric reference](docs/images/held-out-outcomes.png)
+
+*40 episodes per split. The reference uses privileged simulator coordinates unavailable to the visual agent.*
 
 | Model / split | Completed | Pedestrian contacts | Timeouts |
 |---|---:|---:|---:|
